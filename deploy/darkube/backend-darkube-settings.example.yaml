@@ -1,0 +1,83 @@
+# Darkube → api-academy → Kubernetes settings (paste into the YAML editor).
+#
+# POST + preflight failures are usually caused by:
+# 1) Static-site nginx ConfigMap (root /usr/share/nginx/html) — remove it; use the proxy below.
+# 2) Service port 80 while the app listens on 3000 with no nginx sidecar — use Option A or B consistently.
+# 3) Missing env: CORS_ALLOWED_BASE_DOMAINS=darkube.ir,mentoma.ir
+#
+# Darkube → Environment (not in this file — set in the UI):
+#   NODE_ENV=production
+#   PORT=3000
+#   CORS_ALLOWED_BASE_DOMAINS=darkube.ir,mentoma.ir
+#   CORS_ALLOWED_ORIGINS=https://panel-academy.darkube.ir,https://web-academy.darkube.ir
+#   LOKI_URL=http://loki:3100   (Loki service in the same namespace; add LOKI_USER/LOKI_TOKEN only behind an ingress)
+#   RELEASE=<image tag>
+#   SENTRY_DSN=… SENTRY_TRACES_SAMPLE_RATE=0.1   (errors + slow-request traces)
+#
+# Email (Liara SMTP — paste their MAIL_* names as-is):
+#   EMAIL_PROVIDER=smtp
+#   MAIL_HOST=smtp.c1.liara.email
+#   MAIL_PORT=465
+#   MAIL_USER=<liara mailbox id>
+#   MAIL_PASSWORD=<secret>
+#   MAIL_FROM=info@mentoma.ir          # verified domain — not info@example.com
+#   MAIL_FROM_NAME=Mentoma             # optional
+#   MAIL_TAG=mentoma                   # optional x-liara-tag
+# Without EMAIL_PROVIDER=smtp the API uses the log driver and no mail leaves the pod.
+# web-academy env: NEXT_PUBLIC_APP_URL=https://web-academy.darkube.ir (SSR must not send pod IP as Origin)
+# web-academy env: NEXT_PUBLIC_ADMIN_PANEL_URL=https://panel-academy.darkube.ir
+#
+# Health check: /api/health
+
+# --- Option A (recommended): NestJS only, no nginx ConfigMap ---
+# Container port: 3000 | Service / ingress target port: 3000
+# Delete or leave configmap empty — do NOT use Darkube's static HTML nginx sample.
+
+# --- Option B: nginx sidecar on :80 → NestJS on 127.0.0.1:3000 ---
+# Service / ingress target port: 80 | Use the configmap block below.
+
+pa:
+  enabled: true
+  minReplicas: 1
+  maxReplicas: 2
+  # 30% scales too aggressively on small pods; 70/80 is stable for a 1–2 replica API.
+  targetCPUUtilizationPercentage: 70
+  targetMemoryUtilizationPercentage: 80
+
+configmap:
+  configmapItems:
+    api-nginx:
+      path: /etc/nginx/conf.d/default.conf
+      subPath: default.conf
+      value:
+        default.conf: |-
+          server {
+              listen 80;
+              server_name _;
+              # Video (2.4GB) bypasses this via S3 presigned direct upload;
+              # see Backend/src/common/validators/file-validator.ts.
+              client_max_body_size 60M;
+              large_client_header_buffers 4 32k;
+
+              # Body over the cap above: return JSON, not nginx's raw HTML error page.
+              error_page 413 = @413_json;
+              location @413_json {
+                  default_type application/json;
+                  return 413 '{"statusCode":413,"code":"PAYLOAD_TOO_LARGE","message":"The uploaded file is larger than allowed. Please compress it or choose a smaller file and try again."}';
+              }
+
+              location / {
+                  proxy_pass http://127.0.0.1:3000;
+                  proxy_http_version 1.1;
+                  proxy_set_header Host $host;
+                  proxy_set_header X-Real-IP $remote_addr;
+                  proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+                  proxy_set_header X-Forwarded-Proto $scheme;
+                  proxy_set_header X-Forwarded-Host $host;
+                  proxy_set_header Connection "";
+                  proxy_buffering off;
+                  proxy_read_timeout 300s;
+                  proxy_connect_timeout 75s;
+                  proxy_send_timeout 300s;
+              }
+          }

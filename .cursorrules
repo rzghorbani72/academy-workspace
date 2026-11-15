@@ -1,0 +1,23 @@
+# .cursorrules
+
+rules:
+  - "Always write and speak in English"
+  - "Always write comments in English."
+  - "Only add comments for complex logic or non-obvious changes, not for trivial edits."
+  - "Keep edits small and incremental, avoid large refactors in one step."
+  - "Follow clean code practices: meaningful names, consistent formatting, remove dead code."
+  - "Prefer readability and maintainability over cleverness."
+  - "Always use the latest version of the codebase."
+  - "Always use the latest version of the dependencies."
+  - "Always use the latest version of the tools."
+  - "Always use the latest version of the libraries."
+  - "Always use the latest version of the frameworks."
+  - "Always use the latest version of the languages."
+  - "Always use the latest version of the databases."
+  - "Always use the latest version of the servers."
+  - "Always use the latest version of the browsers."
+  - "Always use the latest version of the devices."
+  - "Always use the latest version of the operating systems."
+  - "Always use the latest version of the browsers."
+  - "Always use the latest version of the devices."
+  - "Always use the latest version of the operating systems."

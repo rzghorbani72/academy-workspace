@@ -1,0 +1,5 @@
+[     806ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://mehromah.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[     894ms] [LOG] [HMR] connected @ http://mehromah.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[    1026ms] [WARNING] Image with src "http://localhost:3000/v1/images/fetch-image-by-id/cmtk3c9f50003t3lbft77st2d" is smaller than 40x40. Consider removing the "placeholder" property to improve performance. @ http://mehromah.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[   35176ms] [LOG] [Fast Refresh] rebuilding @ http://mehromah.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[   35727ms] [LOG] [Fast Refresh] done in 651ms @ http://mehromah.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788

@@ -1,0 +1,55 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e5]:
+      - link "منتوما" [ref=e6] [cursor=pointer]:
+        - /url: https://mentoma.ir
+      - heading "راه‌اندازی رایگان وبسایت" [level=1] [ref=e10]
+      - generic [ref=e12]:
+        - generic [ref=e13]:
+          - generic [ref=e14]: نام و نام خانوادگی
+          - textbox "نام و نام خانوادگی" [ref=e16]: مدیر آزمایشی
+        - generic [ref=e17]:
+          - generic [ref=e18]: شماره تلفن
+          - textbox "شماره تلفن" [ref=e20]:
+            - /placeholder: ۰۹۱۲ *** ** **
+            - text: ۰۹۳۹۰۰۰۱۰۰۱
+        - generic [ref=e21]:
+          - generic [ref=e22]:
+            - generic [ref=e23]: رمز عبور
+            - generic [ref=e24]:
+              - textbox "رمز عبور" [active] [ref=e25]: Passw0rd!
+              - button "رمز عبور" [ref=e26] [cursor=pointer]
+          - generic [ref=e30]:
+            - generic [ref=e31]: حداقل ۶ کاراکتر
+            - generic [ref=e36]: شامل حروف انگلیسی باشد
+            - generic [ref=e41]: شامل عدد باشد
+            - generic [ref=e46]: شامل نماد باشد
+        - paragraph [ref=e51]:
+          - text: با ایجاد حساب، با
+          - link "شرایط خدمات" [ref=e52] [cursor=pointer]:
+            - /url: /terms
+          - text: و
+          - link "سیاست حریم خصوصی" [ref=e53] [cursor=pointer]:
+            - /url: /privacy
+          - text: موافقت می‌کنید.
+        - generic [ref=e58]:
+          - checkbox "من ربات نیستم" [ref=e60] [cursor=pointer]
+          - generic [ref=e63]: من ربات نیستم
+        - button "راه‌اندازی رایگان وبسایت" [disabled] [ref=e64]
+      - paragraph [ref=e65]:
+        - text: قبلاً حساب کاربری دارید؟
+        - link "ورود" [ref=e66] [cursor=pointer]:
+          - /url: /login
+    - complementary [aria-hidden] [ref=e67]:
+      - generic [ref=e70]:
+        - heading [level=2] [ref=e71]:
+          - text: یک پنل ساده برای همه‌ی
+          - generic [ref=e72]:
+            - generic [ref=e73]: کلاس‌ها
+            - generic [ref=e74]: معلم‌ها
+            - generic [ref=e75]: دانشجوها
+            - generic [ref=e76]: شهریه‌ها
+        - paragraph [ref=e77]: کلاس زنده، حضور و غیاب، آزمون و شهریه را بدون نیاز به برنامه‌نویس اداره کن.
+  - region "Notifications Alt+T"
+  - button "Open Next.js Dev Tools" [ref=e83] [cursor=pointer]
+  - alert [ref=e87]

@@ -1,0 +1,52 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e6] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=e7]
+    - generic [ref=e11]:
+      - button "Open issues overlay" [ref=e12]:
+        - generic [ref=e13]:
+          - generic [aria-hidden] [ref=e14]: "1"
+          - generic [ref=e15]: "2"
+        - generic [ref=e16]:
+          - text: Issue
+          - generic [aria-hidden] [ref=e17]: s
+      - button "Collapse issues badge" [ref=e18]
+  - alert [ref=e21]
+  - generic [ref=e76]:
+    - generic [ref=e77]:
+      - heading "آکادمی خود را انتخاب کنید" [level=1] [ref=e81]
+      - paragraph [ref=e82]: شما به چندین آکادمی دسترسی دارید. کدام یک را می‌خواهید مدیریت کنید؟
+    - generic [ref=e83]:
+      - button "م مهر و ماه آموز mehr" [ref=e84] [cursor=pointer]:
+        - generic [ref=e85]: م
+        - generic [ref=e86]:
+          - paragraph [ref=e87]: مهر و ماه آموز
+          - paragraph [ref=e88]: mehr
+      - button "ج جیران jiran" [ref=e91] [cursor=pointer]:
+        - generic [ref=e92]: ج
+        - generic [ref=e93]:
+          - paragraph [ref=e94]: جیران
+          - paragraph [ref=e95]: jiran
+      - button "T testi testi" [ref=e98] [cursor=pointer]:
+        - generic [ref=e99]: T
+        - generic [ref=e100]:
+          - paragraph [ref=e101]: testi
+          - paragraph [ref=e102]: testi
+      - button "H howto howto" [ref=e105] [cursor=pointer]:
+        - generic [ref=e106]: H
+        - generic [ref=e107]:
+          - paragraph [ref=e108]: howto
+          - paragraph [ref=e109]: howto
+      - button "S sina sina" [ref=e112] [cursor=pointer]:
+        - generic [ref=e113]: S
+        - generic [ref=e114]:
+          - paragraph [ref=e115]: sina
+          - paragraph [ref=e116]: sina
+      - button "Y yes yes" [ref=e119] [cursor=pointer]:
+        - generic [ref=e120]: "Y"
+        - generic [ref=e121]:
+          - paragraph [ref=e122]: "yes"
+          - paragraph [ref=e123]: "yes"
+    - paragraph [ref=e126]:
+      - generic [ref=e129]: بعداً هر زمان خواستید، از نام آکادمی در بالای پنل می‌توانید آکادمی را عوض کنید.
+    - button "بازگشت به ورود" [ref=e130] [cursor=pointer]
+  - region "Notifications Alt+T"

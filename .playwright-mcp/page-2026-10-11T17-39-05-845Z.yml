@@ -1,0 +1,101 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - main [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e8]:
+          - link "صفحه اصلی" [ref=e9] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e10]: منتوما
+          - navigation [ref=e12]:
+            - link "تعرفه و پلن‌ها" [ref=e13] [cursor=pointer]:
+              - /url: /pricing
+            - link "درباره ما" [ref=e14] [cursor=pointer]:
+              - /url: /about
+            - link "تماس با ما" [ref=e15] [cursor=pointer]:
+              - /url: /contact
+            - link "امکانات" [ref=e16] [cursor=pointer]:
+              - /url: /#site
+          - generic [ref=e17]:
+            - button "حالت روشن و تاریک" [ref=e18] [cursor=pointer]
+            - link "ورود به منتوما" [ref=e21] [cursor=pointer]:
+              - /url: http://localhost:4000/login
+            - link "آکادمی‌ات را رایگان بساز" [ref=e22] [cursor=pointer]:
+              - /url: http://localhost:4000/register
+        - main [ref=e23]:
+          - generic [ref=e25]:
+            - generic [ref=e26]:
+              - heading "ما باور داریم دانش نباید پشت دیوار تکنولوژی بماند" [level=1] [ref=e27]
+              - paragraph [ref=e28]: منتوما را ساختیم تا هر متخصصی، فقط با دانشش و بدون دانش فنی، یک کسب‌وکار آموزشی واقعی بسازد.
+              - generic [ref=e29]:
+                - link "آکادمی‌ات را رایگان بساز" [ref=e30] [cursor=pointer]:
+                  - /url: http://localhost:4000/register
+                - link "دیدن نمونه‌ها" [ref=e31] [cursor=pointer]:
+                  - /url: /academies
+            - generic [ref=e32]:
+              - img "مدیر آکادمی در حال کار با پنل روی لپ‌تاپ" [ref=e34]
+              - generic [ref=e35]:
+                - generic [ref=e36]: کارمزد ۰٪ روی فروش
+                - generic [ref=e40]: ۱۴ روز رایگان، بدون کارت
+          - region [ref=e44]:
+            - heading "از یک دردِ آشنا شروع شد" [level=2] [ref=e45]
+            - generic [ref=e46]:
+              - generic [ref=e47]:
+                - paragraph [ref=e48]: زمانی که صرف شد
+                - paragraph [ref=e49]: ماه‌ها
+                - paragraph [ref=e50]: ما خودمان مدرس بودیم. می‌خواستیم دوره‌هایمان را آنلاین بفروشیم، اما هر مسیری یا گران بود، یا کند، یا نیازمند یک تیم فنی. ماه‌ها صرف ساختن چیزی شد که باید چند دقیقه طول می‌کشید.
+              - generic [ref=e54]:
+                - paragraph [ref=e55]: زمانی که باید می‌گرفت
+                - paragraph [ref=e56]: چند دقیقه
+                - paragraph [ref=e57]: "پس تصمیم گرفتیم ابزاری بسازیم که خودمان آرزویش را داشتیم: ساده، سریع و کاملاً در اختیار خودِ مدرس. این شد منتوما."
+          - region [ref=e58]:
+            - heading "چیزهایی که برایمان مهم است" [level=2] [ref=e59]
+            - paragraph [ref=e60]: سه اصلی که هر تصمیم محصولی را با آن می‌سنجیم.
+            - generic [ref=e61]:
+              - article [ref=e62]:
+                - img "دانشجو پشت لپ‌تاپ در حال دیدن کلاس آنلاین مدرس" [ref=e63]
+                - generic [ref=e64]:
+                  - heading "سادگی بی‌رحمانه" [level=3] [ref=e68]
+                  - paragraph [ref=e69]: پیچیدگی را ما به عهده می‌گیریم تا تو فقط آموزش بدهی.
+              - article [ref=e70]:
+                - heading "مدرس در مرکز" [level=3] [ref=e76]
+                - paragraph [ref=e77]: آکادمی، برند و دانشجوها همیشه متعلق به خودِ توست.
+              - article [ref=e78]:
+                - heading "رشد واقعی" [level=3] [ref=e84]
+                - paragraph [ref=e85]: ابزارهایی که نه فقط برای انتشار، که برای درآمد ساخته شده‌اند.
+          - generic [ref=e87]:
+            - heading "به ماموریت ما بپیوند" [level=2] [ref=e89]
+            - paragraph [ref=e90]: همین امروز آکادمی‌ات را بساز و ۱۴ روز رایگان تستش کن.
+            - link "آکادمی‌ات را رایگان بساز" [ref=e92] [cursor=pointer]:
+              - /url: http://localhost:4000/register
+            - paragraph [ref=e93]: ۱۴ روز رایگان، بدون کارت بانکی. پول فروش کامل مال خودته.
+        - generic [ref=e95]:
+          - generic [ref=e96]:
+            - generic [ref=e97]:
+              - generic [ref=e98]: منتوما
+              - paragraph [ref=e100]: سایت، دوره، دانشجو، فروش و کلاس آنلاین؛ آکادمی‌ات را از یک پنل بچرخان.
+              - generic [ref=e101]:
+                - link [ref=e103] [cursor=pointer]:
+                  - /url: https://trustseal.enamad.ir/?id=7370484&Code=JQB9S5hD9i2hI9kLvZiyE3UH0Znbj14F
+                  - img "نماد اعتماد الکترونیکی" [ref=e104]
+                - generic [ref=e105]: مجوز رسمی
+            - navigation [ref=e106]:
+              - link "محصول" [ref=e107] [cursor=pointer]:
+                - /url: /#site
+              - link "قیمت‌ها" [ref=e108] [cursor=pointer]:
+                - /url: /pricing
+              - link "سؤالات متداول" [ref=e109] [cursor=pointer]:
+                - /url: /#faq
+              - link "وبلاگ" [ref=e110] [cursor=pointer]:
+                - /url: /blog
+              - link "قوانین و حریم خصوصی" [ref=e111] [cursor=pointer]:
+                - /url: /terms
+              - link "تماس" [ref=e112] [cursor=pointer]:
+                - /url: /contact
+              - link "ورود" [ref=e113] [cursor=pointer]:
+                - /url: http://localhost:4000/login
+          - generic [ref=e114]:
+            - generic [ref=e115]: ساخته‌شده با ❤ برای مدرس‌ها و آموزشگاه‌ها
+            - generic [ref=e116]: © ۱۴۰۴ منتوما
+    - region "Notifications Alt+T"
+  - button "Open Next.js Dev Tools" [ref=e122] [cursor=pointer]
+  - alert [ref=e126]

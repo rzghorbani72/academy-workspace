@@ -1,0 +1,127 @@
+# Multi-app folder layout: ../Backend, ../AdminPanel, ../edusphere (siblings of this deploy/ folder).
+# From this directory: cp .env.example .env && edit .env
+# Run: docker compose --env-file .env up -d --build
+# DB migrations: from ../Backend with DATABASE_URL pointing at Postgres (see comments in .env.example)
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: ${POSTGRES_DB:-mentoma}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - mentory-network
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "pg_isready -U ${POSTGRES_USER:-postgres} -d ${POSTGRES_DB:-mentoma}",
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  api:
+    build:
+      context: ../Backend
+      dockerfile: Dockerfile
+      target: production
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      DATABASE_URL: ${DATABASE_URL:?set DATABASE_URL in .env}
+    ports:
+      - "${API_PUBLISH_PORT:-3000}:3000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - mentory-network
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "require('http').get('http://127.0.0.1:3000/api/health', (res) => process.exit(res.statusCode === 200 ? 0 : 1)).on('error', () => process.exit(1))",
+        ]
+      interval: 30s
+      timeout: 10s
+      start_period: 50s
+      retries: 3
+
+  admin:
+    build:
+      context: ../AdminPanel
+      dockerfile: Dockerfile
+      args:
+        NPM_REGISTRY: ${NPM_REGISTRY:-https://repo.hmirror.ir/npm}
+        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-/api}
+        NEXT_PUBLIC_HOST: ${NEXT_PUBLIC_HOST:-http://localhost:4000}
+        NEXT_PUBLIC_BACKEND_API_URL: ${NEXT_PUBLIC_BACKEND_API_URL:-http://api:3000/v1}
+        BACKEND_API_URL: ${BACKEND_API_URL:-http://api:3000/v1}
+    restart: unless-stopped
+    ports:
+      - "${ADMIN_PUBLISH_PORT:-4000}:4000"
+    depends_on:
+      api:
+        condition: service_healthy
+    networks:
+      - mentory-network
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "require('http').get('http://127.0.0.1:4000/', (res) => process.exit(res.statusCode && res.statusCode < 500 ? 0 : 1)).on('error', () => process.exit(1))",
+        ]
+      interval: 30s
+      timeout: 10s
+      start_period: 90s
+      retries: 3
+
+  edusphere:
+    build:
+      context: ../edusphere
+      dockerfile: Dockerfile
+      args:
+        NPM_REGISTRY: ${NPM_REGISTRY:-https://repo.hmirror.ir/npm}
+        NEXT_PUBLIC_BACKEND_ORIGIN: ${NEXT_PUBLIC_BACKEND_ORIGIN:-http://localhost:3000}
+        NEXT_PUBLIC_BACKEND_API_PATH: ${NEXT_PUBLIC_BACKEND_API_PATH:-/api}
+        NEXT_PUBLIC_APP_URL: ${NEXT_PUBLIC_APP_URL:-http://localhost:5000}
+    restart: unless-stopped
+    ports:
+      - "${EDUSPHERE_PUBLISH_PORT:-5000}:5000"
+    depends_on:
+      api:
+        condition: service_healthy
+    networks:
+      - mentory-network
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "require('http').get('http://127.0.0.1:5000/', (res) => process.exit(res.statusCode && res.statusCode < 500 ? 0 : 1)).on('error', () => process.exit(1))",
+        ]
+      interval: 30s
+      timeout: 10s
+      start_period: 90s
+      retries: 3
+
+volumes:
+  postgres_data:
+
+networks:
+  mentory-network:
+    driver: bridge

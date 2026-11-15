@@ -1,0 +1,253 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - main [ref=f1e4]:
+      - generic [ref=f1e5]:
+        - generic [ref=f1e10] [cursor=pointer]:
+          - link "آکادمی دوره‌های برنامه‌نویسی فول‌استک" [ref=f1e11]:
+            - /url: /
+            - generic [ref=f1e12]:
+              - generic [ref=f1e13]: آکادمی
+              - generic [ref=f1e14]: دوره‌های برنامه‌نویسی فول‌استک
+          - navigation "ناوبری اصلی" [ref=f1e15]:
+            - link "خانه" [ref=f1e16]:
+              - /url: /
+            - link "دوره‌ها" [ref=f1e17]:
+              - /url: /courses
+            - link "وبلاگ" [ref=f1e18]:
+              - /url: /blog
+            - link "تماس با ما" [ref=f1e19]:
+              - /url: /contact
+          - generic [ref=f1e20]:
+            - link "شروع یادگیری" [ref=f1e22]:
+              - /url: /courses
+            - link "ورود" [ref=f1e25]:
+              - /url: /auth/login
+        - generic [ref=f1e30] [cursor=pointer]:
+          - generic [ref=f1e31]:
+            - heading [level=1] [ref=f1e32]:
+              - text: کد بزن مثل کسی که
+              - emphasis [ref=f1e33]: فردا استخدام
+              - text: می‌شود.
+            - paragraph [ref=f1e34]: دوره‌های ویدیویی فول‌استک با پروژهٔ واقعی و تمرین‌هایی که خط‌به‌خط بازبینی می‌شوند.
+            - generic [ref=f1e35]:
+              - link "شروع یادگیری" [ref=f1e37]:
+                - /url: /courses
+              - link "ساخت حساب کاربری" [ref=f1e40]:
+                - /url: /auth/register
+            - generic [ref=f1e43]:
+              - generic [ref=f1e44]:
+                - term [ref=f1e45]: هر وقت خواستی ببین
+                - definition [ref=f1e46]: ویدیویی
+              - generic [ref=f1e47]:
+                - term [ref=f1e48]: یک محصول کامل می‌سازی
+                - definition [ref=f1e49]: پروژه‌محور
+              - generic [ref=f1e50]:
+                - term [ref=f1e51]: روی تمرین‌هایت
+                - definition [ref=f1e52]: بازبینی کد
+              - generic [ref=f1e53]:
+                - term [ref=f1e54]: به نسخه‌های بعدی هم
+                - definition [ref=f1e55]: دسترسی دائمی
+          - generic [ref=f1e64]:
+            - generic [ref=f1e65]:
+              - generic [ref=f1e66]: فهرست جلسه‌ها
+              - generic [ref=f1e67]: پیش‌نمایش رایگان
+            - generic [ref=f1e68]:
+              - generic [ref=f1e72]:
+                - generic [ref=f1e73]: این دوره برای چه کسی است؟
+                - text: جلسهٔ معرفی
+              - generic [ref=f1e74]: ۱۴:۳۲
+            - list [ref=f1e77]:
+              - listitem [ref=f1e78]:
+                - generic [ref=f1e82]: نصب ابزارها و اولین پروژه
+                - generic [ref=f1e83]: ۱۲:۴۰
+              - listitem [ref=f1e84]:
+                - generic [ref=f1e88]: ساختار یک اپ واقعی
+                - generic [ref=f1e89]: ۱۸:۰۵
+              - listitem [ref=f1e90]:
+                - generic [ref=f1e94]: اتصال به پایگاه داده
+                - generic [ref=f1e95]: ۲۱:۳۰
+              - listitem [ref=f1e96]:
+                - generic [ref=f1e100]: دیپلوی روی سرور
+                - generic [ref=f1e101]: ۱۵:۵۰
+            - list [ref=f1e102]:
+              - listitem [ref=f1e103]:
+                - generic [ref=f1e106]: جلسهٔ اول رایگان و بدون ثبت‌نام
+              - listitem [ref=f1e107]:
+                - generic [ref=f1e110]: دسترسی دائمی به دوره
+              - listitem [ref=f1e111]:
+                - generic [ref=f1e114]: بازبینی کد روی هر تمرین
+        - generic [ref=f1e118] [cursor=pointer]:
+          - generic [ref=f1e119]: جاوااسکریپت مدرن
+          - generic [ref=f1e122]: ری‌اکت و نکست
+          - generic [ref=f1e125]: تایپ‌اسکریپت
+          - generic [ref=f1e128]: نود و پستگرس
+          - generic [ref=f1e131]: تست و یکپارچه‌سازی
+          - generic [ref=f1e134]: معماری فرانت‌اند
+          - generic [ref=f1e137]: جاوااسکریپت مدرن
+          - generic [ref=f1e140]: ری‌اکت و نکست
+          - generic [ref=f1e143]: تایپ‌اسکریپت
+          - generic [ref=f1e146]: نود و پستگرس
+          - generic [ref=f1e149]: تست و یکپارچه‌سازی
+          - generic [ref=f1e152]: معماری فرانت‌اند
+        - generic [ref=f1e158] [cursor=pointer]:
+          - heading "چه چیزی این دوره‌ها را متفاوت می‌کند" [level=2] [ref=f1e160]
+          - generic [ref=f1e161]:
+            - generic [ref=f1e162]:
+              - paragraph [ref=f1e163]: مسیر روشن
+              - generic [ref=f1e164]:
+                - heading "دیگر ویدیوی پراکنده تماشا نمی‌کنی" [level=3] [ref=f1e165]
+                - paragraph [ref=f1e166]: "ویدیوهای جسته‌گریخته کسی را استخدام‌شدنی نمی‌کنند. هر دوره ترتیب عمدی دارد: هر جلسه روی جلسهٔ قبل بنا می‌شود، پس چیزی از قلم نمی‌افتد."
+                - paragraph [ref=f1e167]:
+                  - generic [ref=f1e171]: هر جلسه روی جلسهٔ قبل
+            - generic [ref=f1e172]:
+              - paragraph [ref=f1e173]: چرا، نه فقط چه
+              - generic [ref=f1e174]:
+                - heading "واقعاً می‌فهمی چه خبر است" [level=3] [ref=f1e175]
+                - paragraph [ref=f1e176]: هر آموزشی می‌تواند بگوید چه تایپ کن. اینجا می‌گویم چرا کار می‌کند؛ تا وقتی به مسئله‌ای رسیدی که قبلاً ندیده‌ای، خودت بتوانی حلش کنی.
+                - paragraph [ref=f1e177]:
+                  - generic [ref=f1e181]: توضیح خط‌به‌خط کد
+            - generic [ref=f1e182]:
+              - paragraph [ref=f1e183]: پروژهٔ واقعی
+              - generic [ref=f1e184]:
+                - heading "چیزی می‌سازی که نشان‌دادنی باشد" [level=3] [ref=f1e185]
+                - paragraph [ref=f1e186]: محصولی می‌نویسیم که احراز هویت، پرداخت، دیپلوی و مانیتورینگ دارد، همان‌طور که یک تیم حرفه‌ای می‌نویسد. آخرش چیزی در نمونه‌کارت داری که به آن افتخار کنی.
+                - paragraph [ref=f1e187]:
+                  - generic [ref=f1e191]: دیپلوی روی سرور واقعی
+        - generic [ref=f1e196] [cursor=pointer]:
+          - heading "دوره‌ها، به ترتیب پیشنهادی" [level=2] [ref=f1e198]
+          - generic [ref=f1e199]:
+            - generic [ref=f1e200]: از پایه تا پروژهٔ پایانی
+            - generic [ref=f1e201]: هر دوره روی دورهٔ قبل بنا می‌شود.
+          - generic [ref=f1e202]:
+            - article [ref=f1e203]:
+              - link "نمونهٔ پیش‌نمایش ضبط‌شده مقدماتی مهارت‌های پایه، ترم پاییز مریم رضایی ۲۴ ساعت ۱۲ جلسه ۲٬۴۰۰٬۰۰۰ تومان ۴٫۸" [ref=f1e204]:
+                - /url: "#courses"
+                - generic [ref=f1e205]:
+                  - generic [ref=f1e206]: نمونهٔ پیش‌نمایش
+                  - generic [ref=f1e207]:
+                    - generic [ref=f1e208]: ضبط‌شده
+                    - generic [ref=f1e209]: مقدماتی
+                - generic [ref=f1e210]:
+                  - heading "مهارت‌های پایه، ترم پاییز" [level=3] [ref=f1e211]
+                  - paragraph [ref=f1e212]:
+                    - generic [aria-hidden] [ref=f1e213]: م‌ر
+                    - text: مریم رضایی
+                  - paragraph [ref=f1e214]:
+                    - generic [ref=f1e215]: ۲۴ ساعت
+                    - generic [ref=f1e216]: ۱۲ جلسه
+                  - generic [ref=f1e218]:
+                    - generic [ref=f1e219]: ۲٬۴۰۰٬۰۰۰ تومان
+                    - generic [ref=f1e220]: ۴٫۸
+            - article [ref=f1e223]:
+              - link "نمونهٔ پیش‌نمایش ضبط‌شده متوسط دورهٔ تکمیلی با پروژهٔ پایانی امیرحسین کریمی ۳۶ ساعت ۱۸ جلسه ۳٬۹۰۰٬۰۰۰ تومان ۴٫۹" [ref=f1e224]:
+                - /url: "#courses"
+                - generic [ref=f1e225]:
+                  - generic [ref=f1e226]: نمونهٔ پیش‌نمایش
+                  - generic [ref=f1e227]:
+                    - generic [ref=f1e228]: ضبط‌شده
+                    - generic [ref=f1e229]: متوسط
+                - generic [ref=f1e230]:
+                  - heading "دورهٔ تکمیلی با پروژهٔ پایانی" [level=3] [ref=f1e231]
+                  - paragraph [ref=f1e232]:
+                    - generic [aria-hidden] [ref=f1e233]: ا‌ک
+                    - text: امیرحسین کریمی
+                  - paragraph [ref=f1e234]:
+                    - generic [ref=f1e235]: ۳۶ ساعت
+                    - generic [ref=f1e236]: ۱۸ جلسه
+                  - generic [ref=f1e238]:
+                    - generic [ref=f1e239]: ۳٬۹۰۰٬۰۰۰ تومان
+                    - generic [ref=f1e240]: ۴٫۹
+            - article [ref=f1e243]:
+              - link "نمونهٔ پیش‌نمایش ضبط‌شده پیشرفته کارگاه فشردهٔ آخر هفته نگار احمدی ۱۲ ساعت ۶ جلسه رایگان ۵٫۰" [ref=f1e244]:
+                - /url: "#courses"
+                - generic [ref=f1e245]:
+                  - generic [ref=f1e246]: نمونهٔ پیش‌نمایش
+                  - generic [ref=f1e247]:
+                    - generic [ref=f1e248]: ضبط‌شده
+                    - generic [ref=f1e249]: پیشرفته
+                - generic [ref=f1e250]:
+                  - heading "کارگاه فشردهٔ آخر هفته" [level=3] [ref=f1e251]
+                  - paragraph [ref=f1e252]:
+                    - generic [aria-hidden] [ref=f1e253]: ن‌ا
+                    - text: نگار احمدی
+                  - paragraph [ref=f1e254]:
+                    - generic [ref=f1e255]: ۱۲ ساعت
+                    - generic [ref=f1e256]: ۶ جلسه
+                  - generic [ref=f1e258]:
+                    - generic [ref=f1e259]: رایگان
+                    - generic [ref=f1e260]: ۵٫۰
+          - generic [ref=f1e263]:
+            - link "دیدن همهٔ دوره‌ها" [ref=f1e264]:
+              - /url: /courses
+            - paragraph [ref=f1e266]: نمی‌دانی از کجا شروع کنی؟ فهرست دوره‌ها را به ترتیب پیشنهادی چیده‌ام.
+        - generic [ref=f1e271] [cursor=pointer]:
+          - generic [ref=f1e273]:
+            - heading "پرسش‌های پرتکرار" [level=2] [ref=f1e274]
+            - paragraph [ref=f1e275]: اگر پاسخ سؤالتان اینجا نبود، از صفحهٔ تماس با ما بپرسید.
+          - generic [ref=f1e276]:
+            - group [ref=f1e277]:
+              - generic "هیچ پیش‌زمینه‌ای ندارم؛ از کجا شروع کنم؟" [ref=f1e278]
+              - generic [ref=f1e284]: از مینی‌دورهٔ رایگان گیت و بعد «جاوااسکریپت، از صفر تا تسلط». ایستگاه اول مسیر فول‌استک هم همین است و پیش‌نیاز دیگری ندارد.
+            - group [ref=f1e285]:
+              - generic "تمرین‌ها را چه کسی می‌خواند و چه زمانی؟" [ref=f1e286]
+            - group [ref=f1e290]:
+              - generic "دسترسی تا چه زمانی است؟" [ref=f1e291]
+            - group [ref=f1e295]:
+              - generic "جلسه‌های زنده اجباری است؟" [ref=f1e296]
+            - group [ref=f1e300]:
+              - generic "شهریه قسطی می‌شود؟" [ref=f1e301]
+            - group [ref=f1e305]:
+              - generic "اگر سبک تدریس به من نخورد؟" [ref=f1e306]
+            - group [ref=f1e310]:
+              - generic "گواهی پایان دوره می‌دهید؟" [ref=f1e311]
+        - generic [ref=f1e319] [cursor=pointer]:
+          - figure "چطور درس می‌دهم و چه چیزی را درس نمی‌دهم ویدیوی معرفی ۳:۴۰" [ref=f1e321]:
+            - paragraph [ref=f1e322]: معرفی مدرس
+            - generic [ref=f1e329]:
+              - generic [ref=f1e330]:
+                - generic [ref=f1e331]: چطور درس می‌دهم و چه چیزی را درس نمی‌دهم
+                - text: ویدیوی معرفی
+              - generic [ref=f1e332]: ۳:۴۰
+          - generic [ref=f1e333]:
+            - heading "مدرس این دوره‌ها" [level=2] [ref=f1e334]
+            - paragraph [ref=f1e335]: سال‌ها در تیم‌های محصول نرم‌افزار کد نوشته‌ام و حالا درس می‌دهم. هدفم فقط یاد دادن کد زدن نیست؛ می‌خواهم مثل یک مهندس فکر کنی و مهارتی بسازی که کهنه نشود.
+        - generic [ref=f1e340] [cursor=pointer]:
+          - heading "تماشا را تمام کن. ساختن را شروع کن." [level=2] [ref=f1e341]
+          - paragraph [ref=f1e342]: جلسهٔ اول هر دوره بلافاصله و رایگان باز می‌شود؛ ببین، بعد تصمیم بگیر.
+          - link "ساخت حساب کاربری" [ref=f1e344]:
+            - /url: /auth/register
+          - paragraph [ref=f1e346]: دسترسی دائمی به همهٔ بازنگری‌های بعدی
+        - generic [ref=f1e350] [cursor=pointer]:
+          - generic [ref=f1e351]:
+            - generic [ref=f1e352]:
+              - paragraph [ref=f1e353]: آکادمی
+              - paragraph [ref=f1e354]: دوره‌های ویدیویی برنامه‌نویسی فول‌استک، پروژه‌محور و به‌روز. تدریس به زبان ساده، بدون حاشیه.
+            - navigation "آموزش" [ref=f1e355]:
+              - heading "آموزش" [level=2] [ref=f1e356]
+              - list [ref=f1e357]:
+                - listitem [ref=f1e358]:
+                  - link "همهٔ دوره‌ها" [ref=f1e359]:
+                    - /url: /courses
+                - listitem [ref=f1e360]:
+                  - link "وبلاگ" [ref=f1e361]:
+                    - /url: /blog
+            - navigation "حساب کاربری" [ref=f1e362]:
+              - heading "حساب کاربری" [level=2] [ref=f1e363]
+              - list [ref=f1e364]:
+                - listitem [ref=f1e365]:
+                  - link "ورود" [ref=f1e366]:
+                    - /url: /auth/login
+                - listitem [ref=f1e367]:
+                  - link "ثبت‌نام" [ref=f1e368]:
+                    - /url: /auth/register
+                - listitem [ref=f1e369]:
+                  - link "حساب من" [ref=f1e370]:
+                    - /url: /account
+          - generic [ref=f1e371]:
+            - generic [ref=f1e372]: © ۱۴۰۵ آکادمی. تمام حقوق محفوظ است.
+            - generic [ref=f1e373]:
+              - text: © ۱۴۰۵ · قدرت‌گرفته از
+              - link "منتوما" [ref=f1e374]:
+                - /url: https://mentoma.ir
+    - region "Notifications Alt+T"
+  - button "Open Next.js Dev Tools" [ref=f1e380] [cursor=pointer]

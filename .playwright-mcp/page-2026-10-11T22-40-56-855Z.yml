@@ -1,0 +1,241 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - region "کد تخفیف فعال" [ref=e4]:
+        - generic [ref=e5]:
+          - paragraph [ref=e6]:
+            - text: کد
+            - button "کپی کد FULL" [ref=e10] [cursor=pointer]:
+              - generic [ref=e11]: FULL
+            - text: را برای تخفیف کامل هنگام پرداخت وارد کنید
+          - generic [ref=e19]: معتبر تا ۳۰ مهر ۱۴۰۵
+      - banner [ref=e22]:
+        - generic [ref=e25]:
+          - link "مهر و ماه آموز آزمایشگاه قدرت و اجرا" [ref=e26] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e28]:
+              - generic [ref=e29]: مهر و ماه آموز
+              - generic [ref=e30]: آزمایشگاه قدرت و اجرا
+          - navigation "ناوبری اصلی" [ref=e31]:
+            - link "خانه" [ref=e32] [cursor=pointer]:
+              - /url: /
+            - link "دوره‌ها" [ref=e33] [cursor=pointer]:
+              - /url: /courses
+            - link "وبلاگ" [ref=e34] [cursor=pointer]:
+              - /url: /blog
+            - link "درباره ما" [ref=e35] [cursor=pointer]:
+              - /url: /about
+            - link "تماس با ما" [ref=e36] [cursor=pointer]:
+              - /url: /contact
+          - link "ورود" [ref=e39] [cursor=pointer]:
+            - /url: /auth/login
+      - main [ref=e40]:
+        - generic [ref=e42]:
+          - generic [ref=e44]:
+            - navigation "breadcrumb" [ref=e45]:
+              - link "فهرست دوره‌ها" [ref=e46] [cursor=pointer]:
+                - /url: /courses
+              - generic [aria-hidden] [ref=e47]: /
+              - generic [ref=e48]: sadasdads
+            - generic [ref=e49]:
+              - generic [ref=e50]: کلاس زنده
+              - generic [ref=e52]: پیشرفته
+              - generic [ref=e53]: "به‌روزرسانی: ۱۳ مهر ۱۴۰۵"
+            - heading "sadasdads" [level=1] [ref=e54]
+            - paragraph [ref=e57]: asdasd asd
+            - generic [ref=e59]:
+              - generic [ref=e60]: ۴
+              - generic [ref=e61]: دانشجویان
+            - generic [ref=e62]:
+              - img "Reza Ghorbani" [ref=e63]
+              - generic [ref=e64]:
+                - generic [ref=e65]: مدرس دوره
+                - generic [ref=e66]: Reza Ghorbani
+          - generic [ref=e67]:
+            - generic [ref=e68]:
+              - img "sadasdads" [ref=e71]
+              - generic [ref=e73]:
+                - tablist [ref=e74]:
+                  - tab "معرفی" [selected] [ref=e75] [cursor=pointer]
+                  - tab "پیام به مدرس" [ref=e76] [cursor=pointer]
+                  - tab "نظرات" [ref=e77] [cursor=pointer]
+                - generic [ref=e79]:
+                  - generic [ref=e80]:
+                    - heading "دربارهٔ این دوره" [level=2] [ref=e81]
+                    - paragraph [ref=e84]: asdasd asd
+                  - generic [ref=e85]:
+                    - generic [ref=e86]:
+                      - generic [ref=e87]: ۰
+                      - generic [ref=e88]: درس
+                    - generic [ref=e89]:
+                      - generic [ref=e90]: پیشرفته
+                      - generic [ref=e91]: سطح
+                - generic [ref=e93]:
+                  - region [ref=e94]:
+                    - generic [ref=e95]:
+                      - heading "یک کلاس را انتخاب کنید" [level=2] [ref=e96]
+                      - paragraph [ref=e97]: کلاس‌هایی با زمان هفتگی مشخص. با رزرو صندلی به تعداد لازم، کلاس شروع می‌شود.
+                      - paragraph [ref=e98]: کلاسی را که زمانش برایت مناسب است انتخاب کن و «ثبت‌نام» را بزن؛ فقط با شماره موبایل و کد تأیید وارد می‌شوی.
+                    - radiogroup "یک کلاس را انتخاب کنید" [ref=e99]:
+                      - 'radio "⁦۰۹:۰۰⁩ تا ⁦۱۰:۳۰⁩ صبح Reza Ghorbani ۱۰۰,۰۰۰ تومان برای هر نفر · هر جلسه ۸,۳۳۳ تومان دوشنبه و سه‌شنبه ۱۲ جلسه بازهٔ برگزاری: ۱۳ مهر ۱۴۰۵ – ۱۹ آبان ۱۴۰۵ ۰ صندلی خالی از ۳ · ۲ از ۱۲ جلسه برگزار شده این کلاس پر شد؛ صندلی خالی نمانده. زمان دیگری می‌خواهید؟ کلاس خصوصی را در روز و ساعت دلخواه خودتان درخواست دهید درخواست کلاس خصوصی جلسه‌های پیش رو" [ref=e100] [cursor=pointer]':
+                        - paragraph [ref=e105]:
+                          - generic [ref=e106]: ⁦۰۹:۰۰⁩
+                          - generic [ref=e107]: تا
+                          - generic [ref=e108]: ⁦۱۰:۳۰⁩
+                        - generic [ref=e109]:
+                          - generic [ref=e110]:
+                            - generic [ref=e111]:
+                              - heading "صبح" [level=3] [ref=e112]
+                              - paragraph [ref=e116]: Reza Ghorbani
+                            - generic [ref=e120]:
+                              - paragraph [ref=e121]: ۱۰۰,۰۰۰ تومان
+                              - generic [ref=e122]: برای هر نفر · هر جلسه ۸,۳۳۳ تومان
+                          - generic [ref=e123]:
+                            - generic [aria-hidden] [ref=e124]:
+                              - generic [ref=e125]: ش
+                              - generic [ref=e126]: ی
+                              - generic [ref=e127]: د
+                              - generic [ref=e128]: س
+                              - generic [ref=e129]: چ
+                              - generic [ref=e130]: پ
+                              - generic [ref=e131]: ج
+                            - generic [ref=e132]: دوشنبه و سه‌شنبه
+                            - generic [ref=e133]: ۱۲ جلسه
+                          - paragraph [ref=e134]: "بازهٔ برگزاری: ۱۳ مهر ۱۴۰۵ – ۱۹ آبان ۱۴۰۵"
+                          - paragraph [ref=e137]: ۰ صندلی خالی از ۳ · ۲ از ۱۲ جلسه برگزار شده
+                          - paragraph [ref=e138]: این کلاس پر شد؛ صندلی خالی نمانده.
+                          - generic [ref=e139]:
+                            - generic [ref=e140]:
+                              - text: زمان دیگری می‌خواهید؟
+                              - generic [ref=e141]: کلاس خصوصی را در روز و ساعت دلخواه خودتان درخواست دهید
+                            - link "درخواست کلاس خصوصی" [ref=e142]:
+                              - /url: "#request-class"
+                          - button "جلسه‌های پیش رو" [ref=e144]
+                      - 'radio "⁦۱۲:۰۰⁩ تا ⁦۱۳:۳۰⁩ ظهر Reza Ghorbani ۱۰۰,۰۰۰ تومان برای هر نفر · هر جلسه ۲۰,۰۰۰ تومان شنبه ۵ جلسه بازهٔ برگزاری: ۲۵ مهر ۱۴۰۵ – ۲۳ آبان ۱۴۰۵ ۳ صندلی خالی از ۳ در انتظار دانشجوی بیشتر برای شروع (۱) زمان دیگری می‌خواهید؟ کلاس خصوصی را در روز و ساعت دلخواه خودتان درخواست دهید درخواست کلاس خصوصی جلسه‌های پیش رو" [checked] [ref=e147] [cursor=pointer]':
+                        - paragraph [ref=e152]:
+                          - generic [ref=e153]: ⁦۱۲:۰۰⁩
+                          - generic [ref=e154]: تا
+                          - generic [ref=e155]: ⁦۱۳:۳۰⁩
+                        - generic [ref=e156]:
+                          - generic [ref=e157]:
+                            - generic [ref=e158]:
+                              - heading "ظهر" [level=3] [ref=e159]
+                              - paragraph [ref=e163]: Reza Ghorbani
+                            - generic [ref=e167]:
+                              - paragraph [ref=e168]: ۱۰۰,۰۰۰ تومان
+                              - generic [ref=e169]: برای هر نفر · هر جلسه ۲۰,۰۰۰ تومان
+                          - generic [ref=e170]:
+                            - generic [aria-hidden] [ref=e171]:
+                              - generic [ref=e172]: ش
+                              - generic [ref=e173]: ی
+                              - generic [ref=e174]: د
+                              - generic [ref=e175]: س
+                              - generic [ref=e176]: چ
+                              - generic [ref=e177]: پ
+                              - generic [ref=e178]: ج
+                            - generic [ref=e179]: شنبه
+                            - generic [ref=e180]: ۵ جلسه
+                          - paragraph [ref=e181]: "بازهٔ برگزاری: ۲۵ مهر ۱۴۰۵ – ۲۳ آبان ۱۴۰۵"
+                          - paragraph [ref=e184]: ۳ صندلی خالی از ۳
+                          - paragraph [ref=e185]: در انتظار دانشجوی بیشتر برای شروع (۱)
+                          - generic [ref=e186]:
+                            - generic [ref=e187]:
+                              - text: زمان دیگری می‌خواهید؟
+                              - generic [ref=e188]: کلاس خصوصی را در روز و ساعت دلخواه خودتان درخواست دهید
+                            - link "درخواست کلاس خصوصی" [ref=e189]:
+                              - /url: "#request-class"
+                          - button "جلسه‌های پیش رو" [ref=e191]
+                  - region [ref=e194]:
+                    - generic [ref=e199]:
+                      - heading "درخواست زمان کلاس" [level=2] [ref=e200]
+                      - paragraph [ref=e201]: هیچ‌کدام از زمان‌های بالا برایت مناسب نیست؟ زمان خودت را پیشنهاد بده؛ مدرس کلاس جدید باز می‌کند یا خصوصی برگزار می‌کند.
+                    - button "برای درخواست زمان کلاس وارد شو" [ref=e204] [cursor=pointer]
+                - generic [ref=e208]:
+                  - generic [ref=e209]:
+                    - heading "سوالات و پاسخ‌ها" [level=2] [ref=e210]
+                    - paragraph [ref=e211]: سوال بعد از بررسی مدرس یا مدیر آکادمی منتشر می‌شود.
+                  - generic [ref=e213]:
+                    - generic [ref=e217]:
+                      - heading "برای پرسیدن سوال وارد شوید" [level=3] [ref=e218]
+                      - paragraph [ref=e219]: فقط هنرجویان واردشده می‌توانند سوال بفرستند. سوال بعد از بررسی مدرس منتشر می‌شود.
+                    - button "ورود" [ref=e220] [cursor=pointer]
+            - complementary [ref=e223]:
+              - generic [ref=e224]:
+                - heading "خلاصه ثبت‌نام" [level=3] [ref=e225]
+                - generic [ref=e226]:
+                  - generic [ref=e227]: کلاس
+                  - generic [ref=e228]: ظهر
+                - generic [ref=e229]:
+                  - generic [ref=e230]: زمان
+                  - generic [ref=e231]: شنبه · ⁦۱۲:۰۰–۱۳:۳۰⁩
+                - generic [ref=e232]:
+                  - generic [ref=e233]: تعداد جلسات
+                  - generic [ref=e234]: ۵
+                - generic [ref=e235]:
+                  - generic [ref=e236]: مبلغ کل
+                  - generic [ref=e237]: ۱۰۰,۰۰۰ تومان
+                - button "ثبت‌نام در این کلاس" [ref=e241] [cursor=pointer]
+          - generic [ref=e242]:
+            - heading "شاید دوست داشته باشید" [level=2] [ref=e243]
+            - generic [ref=e244]:
+              - article [ref=e245]:
+                - link "ضبط‌شده jgjhljbhjbj Reza Ghorbani رایگان جزئیات" [ref=e246] [cursor=pointer]:
+                  - /url: /courses/jgjhljbhjbj
+                  - generic [ref=e247]: ضبط‌شده
+                  - generic [ref=e250]:
+                    - heading "jgjhljbhjbj" [level=3] [ref=e251]
+                    - paragraph [ref=e252]:
+                      - generic [aria-hidden] [ref=e253]: RG
+                      - text: Reza Ghorbani
+                    - generic [ref=e255]:
+                      - generic [ref=e256]: رایگان
+                      - generic [ref=e257]: جزئیات
+              - article [ref=e258]:
+                - link "کلاس زنده sdfasdasd Reza Ghorbani ۱ کلاس هر صندلی از ۳۰,۰۰۰ تومان جزئیات" [ref=e259] [cursor=pointer]:
+                  - /url: /courses/sdfasdasd
+                  - generic [ref=e260]: کلاس زنده
+                  - generic [ref=e264]:
+                    - heading "sdfasdasd" [level=3] [ref=e265]
+                    - paragraph [ref=e266]:
+                      - generic [aria-hidden] [ref=e267]: RG
+                      - text: Reza Ghorbani
+                    - paragraph [ref=e268]:
+                      - generic [ref=e269]: ۱ کلاس
+                    - generic [ref=e271]:
+                      - generic [ref=e272]: هر صندلی از ۳۰,۰۰۰ تومان
+                      - generic [ref=e273]: جزئیات
+      - contentinfo [ref=e275]:
+        - generic [ref=e276]:
+          - generic [ref=e277]:
+            - generic [ref=e278]:
+              - paragraph [ref=e279]: آکادمی
+              - paragraph [ref=e280]: باشگاه تخصصی قدرت و اجرا. برنامه‌نویسی تمرین بر پایهٔ رکورد ثبت‌شده، از سال ۱۳۹۶.
+            - navigation "آموزش" [ref=e281]:
+              - heading "آموزش" [level=2] [ref=e282]
+              - list [ref=e283]:
+                - listitem [ref=e284]:
+                  - link "همهٔ دوره‌ها" [ref=e285] [cursor=pointer]:
+                    - /url: /courses
+                - listitem [ref=e286]:
+                  - link "وبلاگ" [ref=e287] [cursor=pointer]:
+                    - /url: /blog
+            - navigation "حساب کاربری" [ref=e288]:
+              - heading "حساب کاربری" [level=2] [ref=e289]
+              - list [ref=e290]:
+                - listitem [ref=e291]:
+                  - link "ورود" [ref=e292] [cursor=pointer]:
+                    - /url: /auth/login
+                - listitem [ref=e293]:
+                  - link "ثبت‌نام" [ref=e294] [cursor=pointer]:
+                    - /url: /auth/register
+                - listitem [ref=e295]:
+                  - link "حساب من" [ref=e296] [cursor=pointer]:
+                    - /url: /account
+          - generic [ref=e297]:
+            - generic [ref=e298]: © ۱۴۰۵ آکادمی. تمام حقوق محفوظ است.
+            - generic [ref=e299]:
+              - text: © ۱۴۰۵ · قدرت‌گرفته از
+              - link "منتوما" [ref=e300] [cursor=pointer]:
+                - /url: https://mentoma.ir
+    - region "Notifications Alt+T"
+  - button "Open Next.js Dev Tools" [ref=e306] [cursor=pointer]

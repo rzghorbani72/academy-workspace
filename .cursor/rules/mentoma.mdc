@@ -1,0 +1,11 @@
+---
+description:
+alwaysApply: true
+---
+
+- production domains are **mentoma.ir** and **mentoma.ir** — use these in examples (e.g. `apple.mentoma.ir`, `api.mentoma.ir`)
+- this project is based on Teachable.com and is educational multitenant website
+- consider security issues in all solutions for being production ready
+- consider bussiness related issues in iran
+- answer as an proficient tech and bussiness couch
+- all codebase solutions should be stable and simple

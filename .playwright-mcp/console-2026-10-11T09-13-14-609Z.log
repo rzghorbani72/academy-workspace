@@ -1,0 +1,46 @@
+[     767ms] [LOG] %c Console Ninja extension is connected to Next.js browser, background: rgb(30,30,30); color: rgb(255,213,92) see https://tinyurl.com/2vt8jxzw for more info. @ :0
+[     776ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[     834ms] [LOG] [HMR] connected @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[     970ms] [WARNING] Image with src "/_next/static/media/icon.3t7pdbk4gp4-o.png" has a "loader" property that does not implement width. Please implement it or use the "unoptimized" property instead.
+Read more: https://nextjs.org/docs/messages/next-image-missing-loader-width @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[     980ms] [WARNING] Image with src "/landing/site-editor-lg.png" has a "loader" property that does not implement width. Please implement it or use the "unoptimized" property instead.
+Read more: https://nextjs.org/docs/messages/next-image-missing-loader-width @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[     981ms] [WARNING] Image with src "/landing/photos/live-office.webp" has a "loader" property that does not implement width. Please implement it or use the "unoptimized" property instead.
+Read more: https://nextjs.org/docs/messages/next-image-missing-loader-width @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[     982ms] [WARNING] Image with src "/landing/photos/assignment-student.webp" has a "loader" property that does not implement width. Please implement it or use the "unoptimized" property instead.
+Read more: https://nextjs.org/docs/messages/next-image-missing-loader-width @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[     983ms] [WARNING] Image with src "/landing/photos/students-group.webp" has a "loader" property that does not implement width. Please implement it or use the "unoptimized" property instead.
+Read more: https://nextjs.org/docs/messages/next-image-missing-loader-width @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[     984ms] [WARNING] Image with src "/landing/photos/payment-success.webp" has a "loader" property that does not implement width. Please implement it or use the "unoptimized" property instead.
+Read more: https://nextjs.org/docs/messages/next-image-missing-loader-width @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[     988ms] [WARNING] Image with src "/landing/photos/academy-collage-main.webp" has a "loader" property that does not implement width. Please implement it or use the "unoptimized" property instead.
+Read more: https://nextjs.org/docs/messages/next-image-missing-loader-width @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[     988ms] [WARNING] Image with src "/landing/photos/academy-collage-top.webp" has a "loader" property that does not implement width. Please implement it or use the "unoptimized" property instead.
+Read more: https://nextjs.org/docs/messages/next-image-missing-loader-width @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[     989ms] [WARNING] Image with src "/landing/photos/academy-collage-bottom.webp" has a "loader" property that does not implement width. Please implement it or use the "unoptimized" property instead.
+Read more: https://nextjs.org/docs/messages/next-image-missing-loader-width @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[     990ms] [WARNING] Image with src "/landing/photos/teacher-programming.webp" has a "loader" property that does not implement width. Please implement it or use the "unoptimized" property instead.
+Read more: https://nextjs.org/docs/messages/next-image-missing-loader-width @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[     990ms] [WARNING] Image with src "/landing/photos/teacher-design.webp" has a "loader" property that does not implement width. Please implement it or use the "unoptimized" property instead.
+Read more: https://nextjs.org/docs/messages/next-image-missing-loader-width @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[     991ms] [WARNING] Image with src "/landing/photos/teacher-english.webp" has a "loader" property that does not implement width. Please implement it or use the "unoptimized" property instead.
+Read more: https://nextjs.org/docs/messages/next-image-missing-loader-width @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[     992ms] [WARNING] Image with src "/landing/photos/teacher-standing.webp" has a "loader" property that does not implement width. Please implement it or use the "unoptimized" property instead.
+Read more: https://nextjs.org/docs/messages/next-image-missing-loader-width @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[    1000ms] [WARNING] Image with src "/landing/photos/academy-graduate.webp" has a "loader" property that does not implement width. Please implement it or use the "unoptimized" property instead.
+Read more: https://nextjs.org/docs/messages/next-image-missing-loader-width @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[    1004ms] [WARNING] Image with src "/landing/photos/teacher-access.webp" has a "loader" property that does not implement width. Please implement it or use the "unoptimized" property instead.
+Read more: https://nextjs.org/docs/messages/next-image-missing-loader-width @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[    1005ms] [WARNING] Image with src "/landing/photos/zero-commission.webp" has a "loader" property that does not implement width. Please implement it or use the "unoptimized" property instead.
+Read more: https://nextjs.org/docs/messages/next-image-missing-loader-width @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[    1040ms] [WARNING] Image with src "/landing/photos/cta-graduates.webp" has a "loader" property that does not implement width. Please implement it or use the "unoptimized" property instead.
+Read more: https://nextjs.org/docs/messages/next-image-missing-loader-width @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[   30503ms] [ERROR] Failed to load resource: net::ERR_TIMED_OUT @ https://trustseal.enamad.ir/logo.aspx?id=7370484&Code=JQB9S5hD9i2hI9kLvZiyE3UH0Znbj14F:0
+[   46378ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[   46422ms] [LOG] [Fast Refresh] done in 144ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[   52180ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[   52486ms] [LOG] [Fast Refresh] done in 344ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[   52572ms] [LOG] [Fast Refresh] done in 344ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[   52853ms] [LOG] [Fast Refresh] done in 344ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[   53071ms] [WARNING] Image with src "/landing/photos/solo-online-class.webp" has a "loader" property that does not implement width. Please implement it or use the "unoptimized" property instead.
+Read more: https://nextjs.org/docs/messages/next-image-missing-loader-width @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788

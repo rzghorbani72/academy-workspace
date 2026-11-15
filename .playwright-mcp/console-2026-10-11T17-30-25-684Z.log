@@ -1,0 +1,43 @@
+[     954ms] [LOG] %c Console Ninja extension is connected to Next.js browser, background: rgb(30,30,30); color: rgb(255,213,92) see https://tinyurl.com/2vt8jxzw for more info. @ :0
+[     959ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[     990ms] [LOG] [HMR] connected @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[    1053ms] [WARNING] Image with src "/_next/static/media/icon.3t7pdbk4gp4-o.png" has a "loader" property that does not implement width. Please implement it or use the "unoptimized" property instead.
+Read more: https://nextjs.org/docs/messages/next-image-missing-loader-width @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[   30645ms] [ERROR] Failed to load resource: net::ERR_TIMED_OUT @ https://trustseal.enamad.ir/logo.aspx?id=7370484&Code=JQB9S5hD9i2hI9kLvZiyE3UH0Znbj14F:0
+[   81781ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[   81850ms] [LOG] [Fast Refresh] done in 102ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[   81956ms] [LOG] [Fast Refresh] done in 102ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[   82977ms] [ERROR] %o
+
+%s TypeError: Cannot read properties of undefined (reading 'map')
+    at PlatformAboutPage (about://React/Server/file:///home/rayan/Develope/Academy/edusphere/.next/dev/server/chunks/ssr/%5Broot-of-the-server%5D__0m1tj86._.js?195:2488:221)
+    at resolveErrorDev (http://localhost:5000/_next/static/chunks/1q4c_next_dist_compiled_react-server-dom-turbopack_0w2v3oh._.js:1938:150)
+    at processFullStringRow (http://localhost:5000/_next/static/chunks/1q4c_next_dist_compiled_react-server-dom-turbopack_0w2v3oh._.js:2457:29)
+    at processFullBinaryRow (http://localhost:5000/_next/static/chunks/1q4c_next_dist_compiled_react-server-dom-turbopack_0w2v3oh._.js:2416:9)
+    at processBinaryChunk (http://localhost:5000/_next/static/chunks/1q4c_next_dist_compiled_react-server-dom-turbopack_0w2v3oh._.js:2525:221)
+    at progress (http://localhost:5000/_next/static/chunks/1q4c_next_dist_compiled_react-server-dom-turbopack_0w2v3oh._.js:2712:13) The above error occurred in the <PlatformAboutPage> component. It was handled by the <ErrorBoundaryHandler> error boundary. @ :0
+[   83092ms] TypeError: Failed to execute 'measure' on 'Performance': '​PlatformAboutPage' cannot have a negative time stamp.
+    at flushComponentPerformance (http://localhost:5000/_next/static/chunks/1q4c_next_dist_compiled_react-server-dom-turbopack_0w2v3oh._.js:2207:45)
+    at flushComponentPerformance (http://localhost:5000/_next/static/chunks/1q4c_next_dist_compiled_react-server-dom-turbopack_0w2v3oh._.js:2179:31)
+    at flushInitialRenderPerformance (http://localhost:5000/_next/static/chunks/1q4c_next_dist_compiled_react-server-dom-turbopack_0w2v3oh._.js:2369:74)
+[   83295ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[   83349ms] [LOG] [Fast Refresh] done in 155ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  113825ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  114023ms] [LOG] [Fast Refresh] done in 226ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  115922ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  116186ms] [LOG] [Fast Refresh] done in 161ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  116970ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  117067ms] [LOG] [Fast Refresh] done in 166ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  126084ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  126147ms] [LOG] [Fast Refresh] done in 81ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  126291ms] [LOG] [Fast Refresh] done in 81ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  126681ms] TypeError: Failed to execute 'measure' on 'Performance': '​PlatformAboutPage' cannot have a negative time stamp.
+    at flushComponentPerformance (http://localhost:5000/_next/static/chunks/1q4c_next_dist_compiled_react-server-dom-turbopack_0w2v3oh._.js:2207:45)
+    at flushComponentPerformance (http://localhost:5000/_next/static/chunks/1q4c_next_dist_compiled_react-server-dom-turbopack_0w2v3oh._.js:2179:31)
+    at flushInitialRenderPerformance (http://localhost:5000/_next/static/chunks/1q4c_next_dist_compiled_react-server-dom-turbopack_0w2v3oh._.js:2369:74)
+[  126819ms] [LOG] [Fast Refresh] done in 81ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  135129ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  135581ms] [LOG] [Fast Refresh] done in 486ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  135707ms] [LOG] [Fast Refresh] done in 486ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  136488ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  137046ms] [LOG] [Fast Refresh] done in 569ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788

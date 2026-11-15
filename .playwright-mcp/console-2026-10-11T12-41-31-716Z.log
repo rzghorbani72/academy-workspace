@@ -1,0 +1,1419 @@
+[     126ms] [LOG] [Fast Refresh] done in 569ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[     454ms] [LOG] [Client Instrumentation Hook] Slow execution detected: 22ms (Note: Code download overhead is not included in this measurement) @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:683
+[     461ms] [LOG] %c Console Ninja extension is connected to Next.js browser, background: rgb(30,30,30); color: rgb(255,213,92) see https://tinyurl.com/2vt8jxzw for more info. @ :0
+[     478ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[     534ms] [LOG] [HMR] connected @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[     664ms] [WARNING] Image with src "/_next/static/media/icon.3t7pdbk4gp4-o.png" has a "loader" property that does not implement width. Please implement it or use the "unoptimized" property instead.
+Read more: https://nextjs.org/docs/messages/next-image-missing-loader-width @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[     680ms] [WARNING] Image with src "/landing/photos/solo-online-class.webp" has a "loader" property that does not implement width. Please implement it or use the "unoptimized" property instead.
+Read more: https://nextjs.org/docs/messages/next-image-missing-loader-width @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[    4103ms] [ERROR] Failed to load resource: net::ERR_TIMED_OUT @ https://trustseal.enamad.ir/logo.aspx?id=7370484&Code=JQB9S5hD9i2hI9kLvZiyE3UH0Znbj14F:0
+[  192946ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  193329ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  193416ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  193486ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  193555ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  193616ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  193684ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  193754ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  193823ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  193882ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  193947ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  194009ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  194077ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  194177ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  194253ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  194314ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  194378ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  194439ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  194504ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  194567ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  194662ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  194725ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  194782ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  194848ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  194906ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  194977ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  195059ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  195115ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  195177ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  195235ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  195297ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  195391ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  195448ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  195507ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  195563ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  195635ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  195722ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  195779ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  195837ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  195893ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  195959ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  196048ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  196333ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  196397ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  196455ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  196518ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  196580ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  196639ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  196699ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  196758ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  196851ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  196924ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  196982ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  197040ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  197100ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  197168ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  197225ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  197283ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  197340ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  197414ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  197474ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  197530ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  197588ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  197648ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  197750ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  197812ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  197870ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  197928ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  197984ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  198059ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  198128ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  198196ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  198261ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  198320ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  198384ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  198453ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  198516ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  198582ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  198657ms] [ERROR] ./components/panel/platform-contact/platform-contact-page.tsx:63:15
+Error: Expected '</', got 'jsx text'
+  61 |             <ContactChannels />
+  62 |           </div>
+> 63 |         </div>
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 64 |       </section>
+     | ^^^^^^
+  65 |     </LandingShell>
+  66 |   );
+  67 | }
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/panel/platform-contact/platform-contact-page.tsx
+    ./app/(platform)/contact/page.tsx @ :0
+[  198874ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  199100ms] [LOG] [Fast Refresh] done in 271ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  199670ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  199728ms] [LOG] [Fast Refresh] done in 54ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788

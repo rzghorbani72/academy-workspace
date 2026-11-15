@@ -1,0 +1,144 @@
+- generic [active] [ref=f2e1]:
+  - generic [ref=f2e6] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=f2e7]
+    - generic [ref=f2e11]:
+      - button "Open issues overlay" [ref=f2e12]:
+        - generic [ref=f2e13]:
+          - generic [aria-hidden] [ref=f2e14]: "0"
+          - generic [ref=f2e15]: "1"
+        - generic [ref=f2e16]: Issue
+      - button "Collapse issues badge" [ref=f2e17]
+  - alert [ref=f2e20]: ویرایش | پنل منتوما
+  - generic [ref=f2e24]:
+    - region "کد تخفیف پلن" [ref=f2e25]:
+      - paragraph [ref=f2e29]:
+        - text: "کد تخفیف پلن فعال:"
+        - button "کپی کد IRNSA" [ref=f2e30] [cursor=pointer]:
+          - generic [ref=f2e31]: IRNSA
+        - generic [ref=f2e39]: "(تخفیف کامل: ۱۰۰٪)"
+      - link "استفاده در پلن‌ها" [ref=f2e40] [cursor=pointer]:
+        - /url: /plans?voucher=IRNSA
+    - generic [ref=f2e41]:
+      - complementary [ref=f2e42]:
+        - generic [ref=f2e45]:
+          - generic [ref=f2e47]: منتوما
+          - paragraph [ref=f2e48]: پلتفرم آکادمی آنلاین
+        - button "Toggle sidebar" [ref=f2e49] [cursor=pointer]
+        - navigation [ref=f2e53]:
+          - link "داشبورد" [ref=f2e55] [cursor=pointer]:
+            - /url: /dashboard
+          - link "دوره‌ها" [ref=f2e67] [cursor=pointer]:
+            - /url: /courses
+          - link "کاربران" [ref=f2e76] [cursor=pointer]:
+            - /url: /users
+          - link "آکادمی‌های من" [ref=f2e88] [cursor=pointer]:
+            - /url: /academies
+          - button "مالی" [ref=f2e99] [cursor=pointer]
+          - link "وب‌سایت" [ref=f2e112] [cursor=pointer]:
+            - /url: /website
+          - button "رشد" [ref=f2e121] [cursor=pointer]
+          - link "تنظیمات" [ref=f2e133] [cursor=pointer]:
+            - /url: /settings
+          - link "پشتیبانی" [ref=f2e152] [cursor=pointer]:
+            - /url: /support
+      - main [ref=f2e160]:
+        - navigation [ref=f2e162]:
+          - generic [ref=f2e163]:
+            - button "تغییر آکادمی" [ref=f2e164] [cursor=pointer]:
+              - generic [ref=f2e170]:
+                - paragraph [ref=f2e171]: مهر و ماه آموز
+                - generic "فعال"
+            - button "باز کردن سایت آکادمی" [ref=f2e175] [cursor=pointer]
+            - button "استارتر" [ref=f2e181] [cursor=pointer]
+            - link "ارتقای پلن" [ref=f2e185] [cursor=pointer]:
+              - /url: /plans
+            - button "اعلان‌ها" [ref=f2e190] [cursor=pointer]:
+              - generic "۱" [ref=f2e195]
+            - button "Reza Ghorbani Reza Ghorbani" [ref=f2e197] [cursor=pointer]:
+              - img "Reza Ghorbani" [ref=f2e199]
+              - generic [ref=f2e200]: Reza Ghorbani
+        - generic [ref=f2e205]:
+          - generic [ref=f2e533]:
+            - generic [ref=f2e535]:
+              - link "بازگشت به دوره‌ها" [ref=f2e536] [cursor=pointer]:
+                - /url: /courses
+              - generic [ref=f2e543]:
+                - heading "jgjhljbhjbj" [level=1] [ref=f2e544]
+                - generic [ref=f2e545]: منتشر شده
+                - generic [ref=f2e547]: ضبط‌شده
+              - generic [ref=f2e551]:
+                - button "لغو انتشار" [ref=f2e552] [cursor=pointer]
+                - button "اقدامات بیشتر" [ref=f2e558] [cursor=pointer]
+            - generic [ref=f2e566]:
+              - list [ref=f2e567]:
+                - listitem [ref=f2e568]:
+                  - button "۱ مشخصات دوره" [ref=f2e569] [cursor=pointer]:
+                    - generic [ref=f2e570]: ۱
+                    - text: مشخصات دوره
+                - listitem [ref=f2e572]:
+                  - button "۲ محتوا" [ref=f2e573] [cursor=pointer]:
+                    - generic [ref=f2e574]: ۲
+                    - text: محتوا
+                - listitem [ref=f2e576]:
+                  - button "۳ دسترسی" [ref=f2e577] [cursor=pointer]:
+                    - generic [ref=f2e578]: ۳
+                    - text: دسترسی
+                - listitem [ref=f2e580]:
+                  - button "۴ قیمت" [ref=f2e581] [cursor=pointer]:
+                    - generic [ref=f2e582]: ۴
+                    - text: قیمت
+                - listitem [ref=f2e584]:
+                  - button "۵ پیش‌نمایش" [ref=f2e585] [cursor=pointer]:
+                    - generic [ref=f2e586]: ۵
+                    - text: پیش‌نمایش
+              - button "ذخیره" [ref=f2e587] [cursor=pointer]
+            - generic [ref=f2e592]:
+              - paragraph [ref=f2e593]: نام دوره، توضیح آن، نوع دوره، دسته‌بندی و تصویر جلد را مشخص کنید.
+              - generic [ref=f2e594]:
+                - generic [ref=f2e597]:
+                  - generic [ref=f2e603]:
+                    - heading "دربارهٔ دوره" [level=2] [ref=f2e604]
+                    - paragraph [ref=f2e605]: دانشجو این‌ها را در صفحهٔ دوره می‌بیند.
+                  - generic [ref=f2e606]:
+                    - generic [ref=f2e607]: عنوان دوره*
+                    - textbox "عنوان دوره*" [ref=f2e608]:
+                      - /placeholder: عنوان دوره را وارد کنید (حداقل ۲ کاراکتر)
+                      - text: jgjhljbhjbj
+                  - generic [ref=f2e609]:
+                    - generic [ref=f2e610]: توضیحات*
+                    - generic [ref=f2e611]:
+                      - generic [ref=f2e612]:
+                        - combobox "اندازهٔ متن" [ref=f2e613] [cursor=pointer]:
+                          - generic: متن عادی
+                        - combobox [aria-hidden] [ref=f2e616]
+                        - button "پررنگ" [ref=f2e617] [cursor=pointer]
+                        - button "مورب" [ref=f2e620] [cursor=pointer]
+                        - button "زیرخط" [ref=f2e623] [cursor=pointer]
+                        - button "خط‌خورده" [ref=f2e626] [cursor=pointer]
+                        - button "فهرست نقطه‌ای" [ref=f2e630] [cursor=pointer]
+                        - button "فهرست شماره‌دار" [ref=f2e632] [cursor=pointer]
+                        - button "پیوند" [ref=f2e636] [cursor=pointer]
+                      - textbox "توضیحات دوره را وارد کنید" [ref=f2e640]:
+                        - paragraph [ref=f2e641]: trdutdrdrdydytdtrdytd
+                      - generic [ref=f2e642]:
+                        - paragraph [ref=f2e643]: همان‌طور که می‌نویسید قالب‌بندی اعمال می‌شود؛ جهت هر خط خودکار است.
+                        - paragraph [ref=f2e644]: ۲۱/۴٬۰۰۰ — ۳٬۹۷۹ کاراکتر باقی مانده
+                    - paragraph [ref=f2e645]: "دو یا سه جمله کافی است: این دوره برای چه کسی است و چه نتیجه‌ای می‌گیرد."
+                  - generic [ref=f2e646]:
+                    - generic [ref=f2e647]:
+                      - generic [ref=f2e648]: تصویر کاور(اختیاری)
+                      - generic [ref=f2e650] [cursor=pointer]:
+                        - paragraph [ref=f2e655]: تصویر کاور دوره
+                        - paragraph [ref=f2e656]: نسبت ۱۶ به ۹، حداقل ۱۲۸۰ پیکسل عرض
+                    - generic [ref=f2e657]:
+                      - text: سطح
+                      - combobox "سطح" [ref=f2e658] [cursor=pointer]:
+                        - generic: مقدماتی
+                      - combobox [aria-hidden] [ref=f2e661]
+                  - 'button "جزئیات بیشتر (اختیاری): آنچه یاد می‌گیرند، پیش‌نیاز، گواهی‌نامه" [ref=f2e662] [cursor=pointer]'
+                - button "تایید و ادامه" [ref=f2e666] [cursor=pointer]
+          - paragraph [ref=f2e379]:
+            - text: © ۱۴۰۵ · قدرت‌گرفته از
+            - link "منتوما" [ref=f2e380] [cursor=pointer]:
+              - /url: http://localhost:5000
+  - region "Notifications Alt+T"

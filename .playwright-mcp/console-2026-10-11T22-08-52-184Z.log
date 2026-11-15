@@ -1,0 +1,15 @@
+[    1966ms] [LOG] [Client Instrumentation Hook] Slow execution detected: 37ms (Note: Code download overhead is not included in this measurement) @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:683
+[    1978ms] [LOG] %c Console Ninja extension is connected to Next.js browser, background: rgb(30,30,30); color: rgb(255,213,92) see https://tinyurl.com/2vt8jxzw for more info. @ :0
+[    2048ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[    2301ms] [LOG] [HMR] connected @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[    3045ms] [WARNING] Image with src "/templates/zabaneh/1.webp" has a "loader" property that does not implement width. Please implement it or use the "unoptimized" property instead.
+Read more: https://nextjs.org/docs/messages/next-image-missing-loader-width @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[    3438ms] [WARNING] Image with src "http://localhost:5000/templates/zabaneh/1.webp" has "fill" prop and "sizes" prop of "100vw", but image is not rendered at full viewport width. Please adjust "sizes" to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[    3997ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[    4006ms] [LOG] [Fast Refresh] done in 135ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[    4207ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[    4447ms] [LOG] [Fast Refresh] done in 339ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[   44745ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[   44856ms] [LOG] [Fast Refresh] done in 212ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[   51402ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[   51576ms] [LOG] [Fast Refresh] done in 275ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788

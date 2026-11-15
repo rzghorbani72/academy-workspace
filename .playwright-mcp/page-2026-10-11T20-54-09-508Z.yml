@@ -1,0 +1,168 @@
+- generic [ref=f4e1]:
+  - generic [ref=f4e6] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=f4e7]
+    - generic [ref=f4e11]:
+      - button "Open issues overlay" [ref=f4e12]:
+        - generic [ref=f4e23]:
+          - generic [aria-hidden] [ref=f4e24]: "0"
+          - generic [ref=f4e25]: "1"
+        - generic [ref=f4e26]: Issue
+      - button "Collapse issues badge" [ref=f4e16]
+  - alert [ref=f4e19]
+  - generic [ref=f4e27]:
+    - region "کد تخفیف پلن" [ref=f4e28]:
+      - paragraph [ref=f4e32]:
+        - text: "کد تخفیف پلن فعال:"
+        - button "کپی کد IRNSA" [ref=f4e33] [cursor=pointer]:
+          - generic [ref=f4e34]: IRNSA
+        - generic [ref=f4e42]: "(تخفیف کامل: ۱۰۰٪)"
+      - link "استفاده در پلن‌ها" [ref=f4e43] [cursor=pointer]:
+        - /url: /plans?voucher=IRNSA
+    - generic [ref=f4e44]:
+      - complementary [ref=f4e45]:
+        - generic [ref=f4e48]:
+          - generic [ref=f4e50]: منتوما
+          - paragraph [ref=f4e51]: پلتفرم آکادمی آنلاین
+        - button "Toggle sidebar" [ref=f4e52] [cursor=pointer]
+        - navigation [ref=f4e56]:
+          - link "داشبورد" [ref=f4e58] [cursor=pointer]:
+            - /url: /dashboard
+          - link "دوره‌ها" [ref=f4e70] [cursor=pointer]:
+            - /url: /courses
+          - link "کاربران" [ref=f4e79] [cursor=pointer]:
+            - /url: /users
+          - link "آکادمی‌های من" [ref=f4e91] [cursor=pointer]:
+            - /url: /academies
+          - button "مالی" [ref=f4e102] [cursor=pointer]
+          - link "وب‌سایت" [ref=f4e115] [cursor=pointer]:
+            - /url: /website
+          - button "رشد" [ref=f4e124] [cursor=pointer]
+          - link "تنظیمات" [ref=f4e136] [cursor=pointer]:
+            - /url: /settings
+          - link "پشتیبانی" [ref=f4e155] [cursor=pointer]:
+            - /url: /support
+      - main [ref=f4e163]:
+        - navigation [ref=f4e165]:
+          - generic [ref=f4e166]:
+            - button "تغییر آکادمی" [ref=f4e167] [cursor=pointer]:
+              - generic [ref=f4e173]:
+                - paragraph [ref=f4e174]: مهر و ماه آموز
+                - generic "فعال"
+            - button "باز کردن سایت آکادمی" [ref=f4e178] [cursor=pointer]
+            - button "استارتر" [ref=f4e184] [cursor=pointer]
+            - link "ارتقای پلن" [ref=f4e188] [cursor=pointer]:
+              - /url: /plans
+            - button "اعلان‌ها" [ref=f4e193] [cursor=pointer]:
+              - generic "۱" [ref=f4e198]
+            - button "Reza Ghorbani Reza Ghorbani" [ref=f4e200] [cursor=pointer]:
+              - img "Reza Ghorbani" [ref=f4e202]
+              - generic [ref=f4e203]: Reza Ghorbani
+        - generic [ref=f4e208]:
+          - generic [ref=f4e210]:
+            - generic [ref=f4e212]:
+              - link "بازگشت به دوره‌ها" [ref=f4e213] [cursor=pointer]:
+                - /url: /courses
+              - generic [ref=f4e220]:
+                - heading "jgjhljbhjbj" [level=1] [ref=f4e221]
+                - generic [ref=f4e222]: منتشر شده
+                - generic [ref=f4e224]: ضبط‌شده
+              - generic [ref=f4e228]:
+                - button "لغو انتشار" [ref=f4e229] [cursor=pointer]
+                - button "اقدامات بیشتر" [ref=f4e235] [cursor=pointer]
+            - generic [ref=f4e243]:
+              - list [ref=f4e244]:
+                - listitem [ref=f4e245]:
+                  - button [ref=f4e246] [cursor=pointer]
+                - listitem [ref=f4e251]:
+                  - button [ref=f4e252] [cursor=pointer]
+                - listitem [ref=f4e257]:
+                  - button "۳ دسترسی" [ref=f4e258] [cursor=pointer]:
+                    - generic [ref=f4e259]: ۳
+                    - text: دسترسی
+                - listitem [ref=f4e261]:
+                  - button "۴ قیمت" [ref=f4e262] [cursor=pointer]:
+                    - generic [ref=f4e263]: ۴
+                    - text: قیمت
+                - listitem [ref=f4e265]:
+                  - button "۵ پیش‌نمایش" [ref=f4e266] [cursor=pointer]:
+                    - generic [ref=f4e267]: ۵
+                    - text: پیش‌نمایش
+              - button "ذخیره" [ref=f4e268] [cursor=pointer]
+            - generic [ref=f4e273]:
+              - paragraph [ref=f4e274]: "تعیین کنید چه کسی این دوره را ببیند: همه در سایت شما، یا فقط دانشجویان و گروه‌هایی که انتخاب می‌کنید."
+              - generic [ref=f4e275]:
+                - generic [ref=f4e276]:
+                  - generic [ref=f4e277]:
+                    - heading "چه کسی این دوره را می‌بیند" [level=3] [ref=f4e279]
+                    - generic [ref=f4e280]:
+                      - button "عمومی در وب‌سایت شما نمایش داده می‌شود — هر کسی می‌تواند آن را ببیند و با قیمت تعیین‌شده ثبت‌نام کند." [pressed] [ref=f4e281] [cursor=pointer]:
+                        - generic [ref=f4e285]:
+                          - generic [ref=f4e286]: عمومی
+                          - generic [ref=f4e287]: در وب‌سایت شما نمایش داده می‌شود — هر کسی می‌تواند آن را ببیند و با قیمت تعیین‌شده ثبت‌نام کند.
+                      - button "فقط دانشجویان دعوت‌شده در وب‌سایت نمایش داده نمی‌شود. فقط دانشجویان و گروه‌هایی که به آن‌ها دسترسی می‌دهید می‌توانند آن را باز کنند." [ref=f4e288] [cursor=pointer]:
+                        - generic [ref=f4e292]:
+                          - generic [ref=f4e293]: فقط دانشجویان دعوت‌شده
+                          - generic [ref=f4e294]: در وب‌سایت نمایش داده نمی‌شود. فقط دانشجویان و گروه‌هایی که به آن‌ها دسترسی می‌دهید می‌توانند آن را باز کنند.
+                  - generic [ref=f4e295]:
+                    - generic [ref=f4e296]:
+                      - heading "دادن دسترسی به دانشجویان" [level=3] [ref=f4e297]
+                      - paragraph [ref=f4e301]: انتخاب کنید چه کسی این دوره را بگیرد. دسترسی هنگام ذخیرهٔ دوره داده می‌شود.
+                    - generic [ref=f4e303]:
+                      - generic [ref=f4e304]:
+                        - generic [ref=f4e305]:
+                          - generic [ref=f4e306]: "1"
+                          - generic [ref=f4e307]:
+                            - paragraph [ref=f4e308]: این دوره را به چه کسی می‌دهید؟
+                            - paragraph [ref=f4e309]: یک یا چند دانشجو، یا یک گروه کامل را انتخاب کنید.
+                        - generic [ref=f4e310]:
+                          - generic [ref=f4e311]:
+                            - text: دانشجویان
+                            - button "انتخاب دانشجویان" [active] [ref=f4e313] [cursor=pointer]
+                          - generic [ref=f4e348]:
+                            - text: گروه‌ها
+                            - button "انتخاب گروه‌ها" [ref=f4e350] [cursor=pointer]
+                            - paragraph [ref=f4e354]: "دسترسی گروهی همیشه هماهنگ می‌ماند: هر کس به گروه اضافه شود آن را می‌گیرد و هر کس حذف شود از دست می‌دهد."
+                        - paragraph [ref=f4e355]: هنوز به کسی دسترسی این دوره داده نشده است
+                      - generic [ref=f4e356]:
+                        - generic [ref=f4e357]:
+                          - generic [ref=f4e358]: "2"
+                          - generic [ref=f4e359]:
+                            - paragraph [ref=f4e360]: چه مدت دسترسی داشته باشند؟
+                            - paragraph [ref=f4e361]: با پایان این مدت، دسترسی خودکار بسته می‌شود.
+                        - generic [ref=f4e362]:
+                          - text: مدت دسترسی
+                          - generic [ref=f4e363]:
+                            - button "برای چند روز" [ref=f4e364] [cursor=pointer]
+                            - button "تا یک تاریخ" [ref=f4e368] [cursor=pointer]
+                            - button "بدون انقضا" [ref=f4e371] [cursor=pointer]
+                          - generic [ref=f4e374]:
+                            - generic [ref=f4e375]:
+                              - button "۳۰ روز" [ref=f4e376] [cursor=pointer]
+                              - button "۹۰ روز" [ref=f4e377] [cursor=pointer]
+                              - button "۱۸۰ روز" [ref=f4e378] [cursor=pointer]
+                              - button "۳۶۵ روز" [ref=f4e379] [cursor=pointer]
+                            - textbox "برای چند روز" [ref=f4e380]: ۳۶۵
+                      - generic [ref=f4e381]:
+                        - generic [ref=f4e382]:
+                          - generic [ref=f4e383]: "3"
+                          - generic [ref=f4e384]:
+                            - paragraph [ref=f4e385]: دانشجویان چه نوع پرداختی داشته باشند؟
+                            - paragraph [ref=f4e386]: رایگان یعنی هیچ پرداختی ثبت نمی‌شود. غیر از آن، به‌عنوان پرداخت دستی ذخیره می‌شود.
+                        - generic [ref=f4e387]:
+                          - text: پرداخت
+                          - generic [ref=f4e388]:
+                            - button "رایگان" [ref=f4e389] [cursor=pointer]
+                            - button "قیمت کامل" [ref=f4e394] [cursor=pointer]
+                            - button "تخفیف" [ref=f4e398] [cursor=pointer]
+                      - generic [ref=f4e401]:
+                        - text: یادداشت
+                        - textbox "یادداشت" [ref=f4e402]:
+                          - /placeholder: چرا این دسترسی داده می‌شود؟ (اختیاری)
+                - generic [ref=f4e403]:
+                  - button "قبلی" [ref=f4e404] [cursor=pointer]
+                  - button "تایید و ادامه" [ref=f4e408] [cursor=pointer]
+          - paragraph [ref=f4e413]:
+            - text: © ۱۴۰۵ · قدرت‌گرفته از
+            - link "منتوما" [ref=f4e414] [cursor=pointer]:
+              - /url: http://localhost:5000
+  - region "Notifications Alt+T"

@@ -1,0 +1,271 @@
+[    3487ms] [LOG] [Client Instrumentation Hook] Slow execution detected: 36ms (Note: Code download overhead is not included in this measurement) @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:623
+[    3543ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[    3632ms] [LOG] [HMR] connected @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[    7790ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[  328620ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[  331723ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[  334182ms] [LOG] [Fast Refresh] done in 5662ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[  334386ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[  334560ms] [LOG] [Fast Refresh] done in 274ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[  338718ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[  341133ms] [LOG] [Fast Refresh] done in 2522ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[  341900ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[  384905ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[  384956ms] [LOG] [Fast Refresh] done in 152ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[  391663ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[  391728ms] [LOG] [Fast Refresh] done in 164ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[  555172ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[  555201ms] [LOG] [Fast Refresh] done in 6ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[  556964ms] [LOG] [Fast Refresh] done in 6ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[  558262ms] [LOG] [Fast Refresh] done in 6ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[  559007ms] [LOG] [Fast Refresh] done in 6ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[  559207ms] [LOG] [Fast Refresh] done in 6ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[  559342ms] [LOG] [Fast Refresh] done in 6ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[  561986ms] [LOG] [Fast Refresh] done in 6ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[  562187ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[  562242ms] [LOG] [Fast Refresh] done in 156ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[  567537ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[  569022ms] [LOG] [Fast Refresh] done in 1587ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[  569225ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[  569259ms] [LOG] [Fast Refresh] done in 135ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[  569466ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[  569790ms] [LOG] [Fast Refresh] done in 428ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[  570647ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[  642963ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[  645274ms] [LOG] [Fast Refresh] done in 2412ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[  646065ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[  692943ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[  693898ms] [LOG] [Fast Refresh] done in 1056ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[  696050ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[ 1377191ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[ 1379182ms] [LOG] [Fast Refresh] done in 2093ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[ 1379392ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[ 1379638ms] [LOG] [Fast Refresh] done in 346ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[ 1380292ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[ 1501071ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[ 1928349ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[ 1930779ms] [LOG] [Fast Refresh] done in 2530ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[ 1931452ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[ 1994724ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[ 1996099ms] [LOG] [Fast Refresh] done in 1476ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[ 1996301ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[ 1996436ms] [LOG] [Fast Refresh] done in 235ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[ 1997828ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[ 1999136ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[ 2000811ms] [LOG] [Fast Refresh] done in 1776ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[ 2001012ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[ 2001080ms] [LOG] [Fast Refresh] done in 168ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[ 2002238ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[ 2140576ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[ 2140703ms] [LOG] [Fast Refresh] done in 227ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[ 2143680ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[ 2411511ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[ 2411515ms] [LOG] [Fast Refresh] done in 104ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[ 2434600ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[ 2434859ms] [LOG] [Fast Refresh] done in 360ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[ 2435653ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[ 2435952ms] [LOG] [Fast Refresh] done in 399ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[ 2438759ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[ 2447555ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[ 2447635ms] [LOG] [Fast Refresh] done in 180ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[ 2674817ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[ 2676425ms] [LOG] [Fast Refresh] done in 1711ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[ 2677917ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[ 3048557ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[ 3050785ms] [LOG] [Fast Refresh] done in 2329ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[ 3051660ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[ 4010724ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[ 4012443ms] [LOG] [Fast Refresh] done in 1818ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[ 4013828ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[ 7602290ms] [LOG] [HMR] connected @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[19255711ms] [LOG] [HMR] connected @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[55903002ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[55903834ms] [LOG] [Fast Refresh] done in 932ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[55906106ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[56131451ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56131811ms] [LOG] [Fast Refresh] done in 460ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56132324ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56132436ms] [LOG] [Fast Refresh] done in 213ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56133138ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56133247ms] [LOG] [Fast Refresh] done in 210ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56136242ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[56144809ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56144992ms] [LOG] [Fast Refresh] done in 284ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56147912ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[56203471ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56203475ms] [LOG] [Fast Refresh] done in 103ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56306972ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56309575ms] [LOG] [Fast Refresh] done in 2703ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56310074ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[56311012ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56314003ms] [LOG] [Fast Refresh] done in 3092ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56314115ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[56317271ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56317482ms] [LOG] [Fast Refresh] done in 311ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56320373ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[56321116ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56322884ms] [LOG] [Fast Refresh] done in 1868ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56324221ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[56328465ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56330894ms] [LOG] [Fast Refresh] done in 2530ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56331569ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[56334721ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56335030ms] [LOG] [Fast Refresh] done in 408ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56337823ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[56771492ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56774079ms] [LOG] [Fast Refresh] done in 2687ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56774598ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[56810715ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56812256ms] [LOG] [Fast Refresh] done in 1643ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56812458ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56812522ms] [LOG] [Fast Refresh] done in 164ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56813821ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[56854356ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56855490ms] [LOG] [Fast Refresh] done in 1235ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56855688ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56855810ms] [LOG] [Fast Refresh] done in 222ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56857458ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[56906986ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[56906999ms] [LOG] [Fast Refresh] done in 113ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57106495ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57106509ms] [LOG] [Fast Refresh] done in 114ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57550533ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57550567ms] [LOG] [Fast Refresh] done in 134ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57661686ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57661893ms] [WARNING] [Fast Refresh] performing full reload
+
+Fast Refresh will perform a full reload when you edit a file that's imported by modules outside of the React rendering tree.
+You might have a file which exports a React component but also exports a value that is imported by a non-React component file.
+Consider migrating the non-React component export to a separate file and importing it into both files.
+
+It is also possible the parent component of the component you edited is a class component, which disables Fast Refresh.
+Fast Refresh requires at least one parent function component in your React tree. @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57661940ms] [LOG] [Fast Refresh] done in 349ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57662014ms] [LOG] [Fast Refresh] done in 349ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57662209ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57662448ms] [LOG] [Fast Refresh] done in 339ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57663205ms] [LOG] [Client Instrumentation Hook] Slow execution detected: 43ms (Note: Code download overhead is not included in this measurement) @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:623
+[57663226ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57663309ms] [LOG] [HMR] connected @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57666478ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57666498ms] [WARNING] [Fast Refresh] performing full reload
+
+Fast Refresh will perform a full reload when you edit a file that's imported by modules outside of the React rendering tree.
+You might have a file which exports a React component but also exports a value that is imported by a non-React component file.
+Consider migrating the non-React component export to a separate file and importing it into both files.
+
+It is also possible the parent component of the component you edited is a class component, which disables Fast Refresh.
+Fast Refresh requires at least one parent function component in your React tree. @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57666504ms] [LOG] [Fast Refresh] done in 132ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57666585ms] [LOG] [Fast Refresh] done in 132ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57666792ms] [LOG] [Fast Refresh] done in 132ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57666852ms] [LOG] [Fast Refresh] done in 132ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57667137ms] [LOG] [Client Instrumentation Hook] Slow execution detected: 22ms (Note: Code download overhead is not included in this measurement) @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:623
+[57667145ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57667197ms] [LOG] [HMR] connected @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57670810ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[57691134ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57691369ms] [WARNING] [Fast Refresh] performing full reload
+
+Fast Refresh will perform a full reload when you edit a file that's imported by modules outside of the React rendering tree.
+You might have a file which exports a React component but also exports a value that is imported by a non-React component file.
+Consider migrating the non-React component export to a separate file and importing it into both files.
+
+It is also possible the parent component of the component you edited is a class component, which disables Fast Refresh.
+Fast Refresh requires at least one parent function component in your React tree. @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57691437ms] [LOG] [Fast Refresh] done in 401ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57691540ms] [LOG] [Fast Refresh] done in 401ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57691773ms] [LOG] [Fast Refresh] done in 401ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57691975ms] [LOG] [Fast Refresh] done in 401ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57692322ms] [LOG] [Client Instrumentation Hook] Slow execution detected: 20ms (Note: Code download overhead is not included in this measurement) @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:623
+[57692329ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57692376ms] [LOG] [HMR] connected @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57695984ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[57698531ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57701170ms] [LOG] [Fast Refresh] done in 2738ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57701636ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[57702920ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57706026ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[57707024ms] [LOG] [Fast Refresh] done in 4195ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57707084ms] [LOG] [Fast Refresh] done in 4195ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57707177ms] [LOG] [Fast Refresh] done in 4195ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57710323ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[57712811ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57715914ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[57717041ms] [LOG] [Fast Refresh] done in 4320ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57717105ms] [LOG] [Fast Refresh] done in 4320ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57717190ms] [LOG] [Fast Refresh] done in 4320ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57717748ms] [LOG] [Fast Refresh] done in 4320ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57718544ms] [LOG] [Fast Refresh] done in 4320ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57720363ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[57721013ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57724115ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[57724817ms] [LOG] [Fast Refresh] done in 3894ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57724886ms] [LOG] [Fast Refresh] done in 3894ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57724949ms] [LOG] [Fast Refresh] done in 3894ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57726275ms] [LOG] [Fast Refresh] done in 3894ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57726943ms] [LOG] [Fast Refresh] done in 3894ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57728022ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[57757464ms] [LOG] [Fast Refresh] done in 3894ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57825163ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[57825164ms] [LOG] [Fast Refresh] done in 101ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[58288235ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[58288778ms] [LOG] [Fast Refresh] done in 644ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[58291340ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[58358233ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[58358407ms] [LOG] [Fast Refresh] done in 274ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[58361339ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[58400585ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[58400642ms] [LOG] [Fast Refresh] done in 156ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[58615256ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[58615265ms] [LOG] [Fast Refresh] done in 110ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[59421043ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[59421049ms] [LOG] [Fast Refresh] done in 106ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[59442631ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[59444277ms] [LOG] [Fast Refresh] done in 1747ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[59445732ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[61062005ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[61062030ms] [LOG] [Fast Refresh] done in 126ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[61289089ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[61289129ms] [LOG] [Fast Refresh] done in 37ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[61289173ms] [LOG] [Fast Refresh] done in 37ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[61289214ms] [LOG] [Fast Refresh] done in 37ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[61292268ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[61361799ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[61363503ms] [LOG] [Fast Refresh] done in 1805ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[61364901ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[61382268ms] [ERROR] WebSocket connection to 'ws://localhost:4000/_next/hmr?id=bqcBRdxDq8c8xrQjwz1-F' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:4000/_next/static/chunks/0s10_next_dist_client_11mmpszp0k6md._.js:16225
+[61383272ms] [ERROR] WebSocket connection to 'ws://localhost:4000/_next/hmr?id=bqcBRdxDq8c8xrQjwz1-F' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:4000/_next/static/chunks/0s10_next_dist_client_11mmpszp0k6md._.js:16225
+[61384276ms] [ERROR] WebSocket connection to 'ws://localhost:4000/_next/hmr?id=bqcBRdxDq8c8xrQjwz1-F' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:4000/_next/static/chunks/0s10_next_dist_client_11mmpszp0k6md._.js:16225
+[61385281ms] [ERROR] WebSocket connection to 'ws://localhost:4000/_next/hmr?id=bqcBRdxDq8c8xrQjwz1-F' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:4000/_next/static/chunks/0s10_next_dist_client_11mmpszp0k6md._.js:16225
+[61386287ms] [ERROR] WebSocket connection to 'ws://localhost:4000/_next/hmr?id=bqcBRdxDq8c8xrQjwz1-F' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:4000/_next/static/chunks/0s10_next_dist_client_11mmpszp0k6md._.js:16225
+[61391292ms] [ERROR] WebSocket connection to 'ws://localhost:4000/_next/hmr?id=bqcBRdxDq8c8xrQjwz1-F' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:4000/_next/static/chunks/0s10_next_dist_client_11mmpszp0k6md._.js:16225
+[61396301ms] [ERROR] WebSocket connection to 'ws://localhost:4000/_next/hmr?id=bqcBRdxDq8c8xrQjwz1-F' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:4000/_next/static/chunks/0s10_next_dist_client_11mmpszp0k6md._.js:16225
+[61401319ms] [ERROR] WebSocket connection to 'ws://localhost:4000/_next/hmr?id=bqcBRdxDq8c8xrQjwz1-F' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:4000/_next/static/chunks/0s10_next_dist_client_11mmpszp0k6md._.js:16225
+[61406357ms] [ERROR] WebSocket connection to 'ws://localhost:4000/_next/hmr?id=bqcBRdxDq8c8xrQjwz1-F' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:4000/_next/static/chunks/0s10_next_dist_client_11mmpszp0k6md._.js:16225
+[61411431ms] [ERROR] WebSocket connection to 'ws://localhost:4000/_next/hmr?id=bqcBRdxDq8c8xrQjwz1-F' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:4000/_next/static/chunks/0s10_next_dist_client_11mmpszp0k6md._.js:16225
+[61416590ms] [ERROR] WebSocket connection to 'ws://localhost:4000/_next/hmr?id=bqcBRdxDq8c8xrQjwz1-F' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:4000/_next/static/chunks/0s10_next_dist_client_11mmpszp0k6md._.js:16225
+[61421680ms] [ERROR] WebSocket connection to 'ws://localhost:4000/_next/hmr?id=bqcBRdxDq8c8xrQjwz1-F' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:4000/_next/static/chunks/0s10_next_dist_client_11mmpszp0k6md._.js:16225
+[61517983ms] [LOG] [Client Instrumentation Hook] Slow execution detected: 18ms (Note: Code download overhead is not included in this measurement) @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:623
+[61518016ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[61518102ms] [LOG] [HMR] connected @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[61520055ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[61520213ms] [LOG] [Fast Refresh] done in 258ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[61523158ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[61535461ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[61537931ms] [LOG] [Fast Refresh] done in 2571ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[61538563ms] [WARNING] The resource http://localhost:4000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:4000/register:0
+[61549971ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[61550028ms] [LOG] [Fast Refresh] done in 158ms @ http://localhost:4000/_next/static/chunks/0s10_next_dist_0w9zwb1i_qi3z._.js:724
+[61662064ms] [ERROR] WebSocket connection to 'ws://localhost:4000/_next/hmr?id=3eHNTcdaNFJErnW8o6wks' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:4000/_next/static/chunks/0s10_next_dist_client_11mmpszp0k6md._.js:16225
+[61663068ms] [ERROR] WebSocket connection to 'ws://localhost:4000/_next/hmr?id=3eHNTcdaNFJErnW8o6wks' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:4000/_next/static/chunks/0s10_next_dist_client_11mmpszp0k6md._.js:16225
+[61664072ms] [ERROR] WebSocket connection to 'ws://localhost:4000/_next/hmr?id=3eHNTcdaNFJErnW8o6wks' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:4000/_next/static/chunks/0s10_next_dist_client_11mmpszp0k6md._.js:16225
+[61665075ms] [ERROR] WebSocket connection to 'ws://localhost:4000/_next/hmr?id=3eHNTcdaNFJErnW8o6wks' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:4000/_next/static/chunks/0s10_next_dist_client_11mmpszp0k6md._.js:16225
+[61666079ms] [ERROR] WebSocket connection to 'ws://localhost:4000/_next/hmr?id=3eHNTcdaNFJErnW8o6wks' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:4000/_next/static/chunks/0s10_next_dist_client_11mmpszp0k6md._.js:16225
+[61671084ms] [ERROR] WebSocket connection to 'ws://localhost:4000/_next/hmr?id=3eHNTcdaNFJErnW8o6wks' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:4000/_next/static/chunks/0s10_next_dist_client_11mmpszp0k6md._.js:16225
+[61676087ms] [ERROR] WebSocket connection to 'ws://localhost:4000/_next/hmr?id=3eHNTcdaNFJErnW8o6wks' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:4000/_next/static/chunks/0s10_next_dist_client_11mmpszp0k6md._.js:16225
+[61681089ms] [ERROR] WebSocket connection to 'ws://localhost:4000/_next/hmr?id=3eHNTcdaNFJErnW8o6wks' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:4000/_next/static/chunks/0s10_next_dist_client_11mmpszp0k6md._.js:16225
+[61686093ms] [ERROR] WebSocket connection to 'ws://localhost:4000/_next/hmr?id=3eHNTcdaNFJErnW8o6wks' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:4000/_next/static/chunks/0s10_next_dist_client_11mmpszp0k6md._.js:16225
+[61691096ms] [ERROR] WebSocket connection to 'ws://localhost:4000/_next/hmr?id=3eHNTcdaNFJErnW8o6wks' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:4000/_next/static/chunks/0s10_next_dist_client_11mmpszp0k6md._.js:16225
+[61696102ms] [ERROR] WebSocket connection to 'ws://localhost:4000/_next/hmr?id=3eHNTcdaNFJErnW8o6wks' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:4000/_next/static/chunks/0s10_next_dist_client_11mmpszp0k6md._.js:16225
+[61701105ms] [ERROR] WebSocket connection to 'ws://localhost:4000/_next/hmr?id=3eHNTcdaNFJErnW8o6wks' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:4000/_next/static/chunks/0s10_next_dist_client_11mmpszp0k6md._.js:16225

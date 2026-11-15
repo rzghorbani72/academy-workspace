@@ -1,0 +1,92 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - generic [ref=f1e3]:
+      - banner [ref=f1e5]:
+        - generic [ref=f1e7]:
+          - link "آکادمی زبان نمونه آموزشگاه زبان" [ref=f1e8] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f1e9]:
+              - generic [ref=f1e10]: آکادمی زبان نمونه
+              - generic [ref=f1e11]: آموزشگاه زبان
+          - navigation "ناوبری اصلی" [ref=f1e12]:
+            - link "خانه" [ref=f1e13] [cursor=pointer]:
+              - /url: /
+            - link "دوره‌ها" [ref=f1e14] [cursor=pointer]:
+              - /url: /courses
+            - link "تماس با ما" [ref=f1e15] [cursor=pointer]:
+              - /url: /account/support?new=1
+          - generic [ref=f1e16]:
+            - link "رزرو تعیین سطح رایگان" [ref=f1e18] [cursor=pointer]:
+              - /url: /courses
+            - link "ورود" [ref=f1e21] [cursor=pointer]:
+              - /url: /auth/login
+      - main [ref=f1e22]:
+        - main [ref=f1e24]:
+          - heading "درباره ما" [level=1] [ref=f1e25]
+          - region [ref=f1e26]:
+            - heading "آدم‌های آکادمی" [level=2] [ref=f1e27]
+            - paragraph [ref=f1e28]: کسانی که پشت کلاس‌ها هستند. به هر کدام مستقیم پیام بدهید.
+            - article [ref=f1e29]:
+              - generic [aria-hidden] [ref=f1e30]: م.ن
+              - generic [ref=f1e31]:
+                - paragraph [ref=f1e32]: مدیر آکادمی
+                - heading "مدیر نمونه" [level=3] [ref=f1e33]
+                - link "پیام به مدیر نمونه" [ref=f1e35] [cursor=pointer]:
+                  - /url: /contact?to=cmt4hzfmn000348lbugvuezm5
+            - list [ref=f1e38]:
+              - listitem [ref=f1e39]:
+                - generic [aria-hidden] [ref=f1e40]: س.م
+                - generic [ref=f1e41]:
+                  - heading "سارا محمدی" [level=3] [ref=f1e42]
+                  - paragraph [ref=f1e43]: مدرس
+                  - link "پیام بدهید" [ref=f1e45] [cursor=pointer]:
+                    - /url: /contact?to=cmt4hzfsc000b48lbunr3jmlq
+              - listitem [ref=f1e48]:
+                - generic [aria-hidden] [ref=f1e49]: ا.ک
+                - generic [ref=f1e50]:
+                  - heading "امیر کاظمی" [level=3] [ref=f1e51]
+                  - paragraph [ref=f1e52]: مدرس
+                  - link "پیام بدهید" [ref=f1e54] [cursor=pointer]:
+                    - /url: /contact?to=cmt4hzfx0000j48lb4uvapuau
+              - listitem [ref=f1e57]:
+                - generic [aria-hidden] [ref=f1e58]: ن.ر
+                - generic [ref=f1e59]:
+                  - heading "نگار رستمی" [level=3] [ref=f1e60]
+                  - paragraph [ref=f1e61]: مدرس
+                  - link "پیام بدهید" [ref=f1e63] [cursor=pointer]:
+                    - /url: /contact?to=cmt4hzg14000r48lbe230inrc
+      - contentinfo [ref=f1e67]:
+        - generic [ref=f1e68]:
+          - generic [ref=f1e69]:
+            - generic [ref=f1e70]:
+              - paragraph [ref=f1e71]: آکادمی
+              - paragraph [ref=f1e72]: آموزشگاه زبان با کلاس‌های شش‌نفره، متن هر جلسه و بازخورد نوشتاری هر هفته.
+            - navigation "آموزش" [ref=f1e73]:
+              - heading "آموزش" [level=2] [ref=f1e74]
+              - list [ref=f1e75]:
+                - listitem [ref=f1e76]:
+                  - link "همهٔ دوره‌ها" [ref=f1e77] [cursor=pointer]:
+                    - /url: /courses
+                - listitem [ref=f1e78]:
+                  - link "وبلاگ" [ref=f1e79] [cursor=pointer]:
+                    - /url: /blog
+            - navigation "حساب کاربری" [ref=f1e80]:
+              - heading "حساب کاربری" [level=2] [ref=f1e81]
+              - list [ref=f1e82]:
+                - listitem [ref=f1e83]:
+                  - link "ورود" [ref=f1e84] [cursor=pointer]:
+                    - /url: /auth/login
+                - listitem [ref=f1e85]:
+                  - link "ثبت‌نام" [ref=f1e86] [cursor=pointer]:
+                    - /url: /auth/register
+                - listitem [ref=f1e87]:
+                  - link "حساب من" [ref=f1e88] [cursor=pointer]:
+                    - /url: /account
+          - generic [ref=f1e89]:
+            - generic [ref=f1e90]: © ۱۴۰۵ آکادمی. تمام حقوق محفوظ است.
+            - generic [ref=f1e91]:
+              - text: © ۱۴۰۵ · قدرت‌گرفته از
+              - link "منتوما" [ref=f1e92] [cursor=pointer]:
+                - /url: https://mentoma.ir
+    - region "Notifications Alt+T"
+  - button "Open Next.js Dev Tools" [ref=f1e98] [cursor=pointer]

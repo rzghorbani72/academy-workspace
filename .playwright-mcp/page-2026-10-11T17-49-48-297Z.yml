@@ -1,0 +1,460 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - main [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e8]:
+          - link "صفحه اصلی" [ref=e9] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e10]: منتوما
+          - navigation [ref=e12]:
+            - link "امکانات" [ref=e13] [cursor=pointer]:
+              - /url: "#site"
+            - link "تعرفه و پلن‌ها" [ref=e14] [cursor=pointer]:
+              - /url: "#pricing"
+            - link "درباره ما" [ref=e15] [cursor=pointer]:
+              - /url: /about
+            - link "تماس با ما" [ref=e16] [cursor=pointer]:
+              - /url: /contact
+          - generic [ref=e17]:
+            - button "حالت روشن و تاریک" [ref=e18] [cursor=pointer]
+            - link "ورود به منتوما" [ref=e21] [cursor=pointer]:
+              - /url: http://localhost:4000/login
+            - link "آکادمی‌ات را رایگان بساز" [ref=e22] [cursor=pointer]:
+              - /url: http://localhost:4000/register
+        - main [ref=e23]:
+          - generic [ref=e25]:
+            - generic [ref=e26]:
+              - heading "آکادمی آنلاین خودت، بدون کارمزد فروش" [level=1] [ref=e27]
+              - paragraph [ref=e28]: سایت با برند خودت، کلاس زنده، تکلیف و فروش در یک پنل. یک‌نفره یا با ده مدرس.
+              - generic [ref=e29]:
+                - link "آکادمی‌ات را رایگان بساز" [ref=e30] [cursor=pointer]:
+                  - /url: http://localhost:4000/register
+                - link "سایتت را پیش‌نمایش کن" [ref=e31] [cursor=pointer]:
+                  - /url: "#preview"
+            - generic [ref=e32]:
+              - generic: منتوما
+              - list [ref=e47]:
+                - listitem [ref=e48]:
+                  - generic [ref=e49]: سایت و برند
+                - listitem [ref=e53]:
+                  - generic [ref=e54]: کلاس زنده
+                  - paragraph [aria-hidden] [ref=e58]: ۱۲ نفر سر کلاس
+                - listitem [ref=e60]:
+                  - generic [ref=e61]: تکلیف و بازخورد
+                - listitem [ref=e65]:
+                  - generic [ref=e66]: دانشجوها
+                - listitem [ref=e70]:
+                  - generic [ref=e71]: فروش و تسویه
+          - generic [ref=e75]:
+            - paragraph [ref=e76]: برای هر نوع آموزش
+            - generic [ref=e78]:
+              - list [ref=e79]:
+                - listitem [ref=e80]: آموزشگاه زبان
+                - listitem [ref=e81]: دوره‌های دانشگاهی
+                - listitem [ref=e82]: طراحی UI/UX
+                - listitem [ref=e83]: برنامه‌نویسی
+                - listitem [ref=e84]: موسیقی
+                - listitem [ref=e85]: طراحی و هنر
+                - listitem [ref=e86]: مدرس خصوصی
+                - listitem [ref=e87]: آمادگی آیلتس
+              - list [aria-hidden] [ref=e88]:
+                - listitem [ref=e89]: آموزشگاه زبان
+                - listitem [ref=e90]: دوره‌های دانشگاهی
+                - listitem [ref=e91]: طراحی UI/UX
+                - listitem [ref=e92]: برنامه‌نویسی
+                - listitem [ref=e93]: موسیقی
+                - listitem [ref=e94]: طراحی و هنر
+                - listitem [ref=e95]: مدرس خصوصی
+                - listitem [ref=e96]: آمادگی آیلتس
+          - region [ref=e97]:
+            - generic [ref=e98]:
+              - generic [ref=e99]:
+                - heading "دو مسیر، یک پنل" [level=2] [ref=e100]
+                - paragraph [ref=e101]: فرقی ندارد ده مدرس داری یا خودت تنها درس می‌دهی؛ از همین‌جا شروع می‌کنی و با همین پنل بزرگ می‌شوی.
+              - generic [ref=e102]:
+                - tablist "نوع آکادمی" [ref=e103]:
+                  - tab "آموزشگاه با چند مدرس" [selected] [ref=e104] [cursor=pointer]
+                  - tab "خودم مدیر، خودم مدرس" [ref=e105] [cursor=pointer]
+                - generic [ref=e106]:
+                  - tabpanel "آموزشگاه با چند مدرس" [ref=e107]:
+                    - generic [ref=e108]:
+                      - generic [ref=e109]:
+                        - heading "ده مدرس، یک پنل، بدون آشفتگی" [level=3] [ref=e110]
+                        - paragraph [ref=e111]: به‌جای فایل اکسل و گروه تلگرام، همه مدرس‌ها، کلاس‌ها و فروش آموزشگاه را از یک‌جا ببین.
+                        - list [ref=e112]:
+                          - listitem [ref=e113]: هر مدرس پنل جدا دارد و کلاس‌ها و دانشجوهای خودش را می‌بیند
+                          - listitem [ref=e117]: نقش و دسترسی هر نفر را خودت تعیین می‌کنی
+                          - listitem [ref=e121]: برنامه کلاس مدرس‌ها بدون تداخل زمانی
+                          - listitem [ref=e125]: فروش همه دوره‌ها و تسویه، در یک داشبورد
+                      - generic [ref=e129]:
+                        - generic [ref=e130]:
+                          - img "مدیر آکادمی در حال کار با پنل روی لپ‌تاپ" [ref=e132]
+                          - img "مدیر در حال مدیریت مدرس‌ها و کلاس‌ها در پنل" [ref=e134]
+                          - img "برنامه هفتگی کلاس‌ها روی مانیتور" [ref=e136]
+                        - generic [ref=e137]:
+                          - generic [ref=e138]:
+                            - generic [ref=e139]: مدرس‌های آکادمی
+                            - generic [ref=e140]: ۶ مدرس · ۱۴ کلاس این هفته
+                          - list [ref=e141]:
+                            - listitem [ref=e142]:
+                              - generic [ref=e143]:
+                                - generic [ref=e144]: سینا نوری
+                                - generic [ref=e145]: مدرس برنامه‌نویسی
+                              - generic [ref=e146]: ۳ کلاس امروز
+                            - listitem [ref=e147]:
+                              - generic [ref=e148]:
+                                - generic [ref=e149]: لیلا رحیمی
+                                - generic [ref=e150]: مدرس طراحی گرافیک
+                              - generic [ref=e151]: ۲ کلاس امروز
+                            - listitem [ref=e152]:
+                              - generic [ref=e153]:
+                                - generic [ref=e154]: مریم کاظمی
+                                - generic [ref=e155]: مدرس زبان انگلیسی
+                              - generic [ref=e156]: ۴ کلاس امروز
+                  - tabpanel "خودم مدیر، خودم مدرس":
+                    - generic:
+                      - generic:
+                        - heading "یک‌نفره، کل آکادمی را بچرخان" [level=3]
+                        - paragraph: هم مدیر آکادمی خودت هستی، هم کلاس‌ها را خودت برگزار می‌کنی؛ کارهای تکراری را منتوما انجام می‌دهد.
+                        - list:
+                          - listitem: کلاس خصوصی و گروهی با یادآوری پیامکی خودکار
+                          - listitem: ثبت‌نام و پرداخت بدون پیگیری دستی
+                          - listitem: تکلیف بگذار، نمره و بازخورد بده
+                          - listitem: وقتی بزرگ شدی، مدرس اضافه کن؛ همین سایت، همین پنل
+                      - generic:
+                        - generic:
+                          - img "دانشجو پشت لپ‌تاپ در حال دیدن کلاس آنلاین مدرس"
+                        - generic:
+                          - generic:
+                            - generic: برنامه امروز تو
+                            - generic: سه‌شنبه
+                          - list:
+                            - listitem:
+                              - generic: ۱۰:۰۰
+                              - generic: کلاس خصوصی مکالمه · سارا
+                            - listitem:
+                              - generic: ۱۸:۰۰
+                              - generic: کلاس گروهی آیلتس · ۸ نفر
+                            - listitem:
+                              - generic: امروز
+                              - generic: ۳ تکلیف منتظر نمره و بازخورد
+          - region [ref=e157]:
+            - generic [ref=e158]:
+              - generic [ref=e159]:
+                - heading "به‌جای ده ابزار پراکنده، یک آدرس" [level=2] [ref=e160]
+                - generic [ref=e161]:
+                  - article [ref=e162]:
+                    - text: الان
+                    - heading "آکادمی در چند جای مختلف" [level=3] [ref=e163]
+                    - list [ref=e164]:
+                      - listitem [ref=e165]:
+                        - generic [ref=e170]: جزوه و ویدیو در گروه تلگرام
+                      - listitem [ref=e171]:
+                        - generic [ref=e176]: ثبت‌نام در دایرکت اینستاگرام
+                      - listitem [ref=e177]:
+                        - generic [ref=e182]: کارت‌به‌کارت و عکس رسید
+                      - listitem [ref=e183]:
+                        - generic [ref=e187]: برنامه‌نویس برای هر تغییر کوچک
+                  - article [ref=e191]:
+                    - text: با منتوما
+                    - heading "همه‌چیز زیر اسم خودت" [level=3] [ref=e192]
+                    - generic [ref=e193]: your-academy.mentoma.ir
+                    - list [ref=e198]:
+                      - listitem [ref=e199]: ویدیو و جزوه داخل سایت خودت
+                      - listitem [ref=e203]: ثبت‌نام و پرداخت آنلاین
+                      - listitem [ref=e207]: پول فروش بدون کارمزد به حساب خودت
+                      - listitem [ref=e211]: تغییر سایت با چند کلیک، بدون برنامه‌نویس
+              - heading "اسم آکادمی‌ات را بنویس؛ سایتت همین‌جا ساخته می‌شود" [level=2] [ref=e215]:
+                - text: اسم آکادمی‌ات را بنویس؛
+                - generic [ref=e216]: سایتت همین‌جا ساخته می‌شود
+              - generic [ref=e217]:
+                - generic [ref=e218]:
+                  - generic [ref=e219]:
+                    - generic [ref=e220]: اسم آکادمی
+                    - textbox "اسم آکادمی" [ref=e221]:
+                      - /placeholder: مثلاً آکادمی زبان پارسه
+                  - button "آکادمی‌ات را رایگان بساز" [ref=e222] [cursor=pointer]
+                - generic [aria-hidden] [ref=e223]:
+                  - generic [ref=e224]: your-academy.mentoma.ir
+                  - generic [ref=e228]:
+                    - generic [ref=e229]: آکادمی تو
+                    - generic [ref=e230]:
+                      - generic [ref=e231]: دوره‌ها
+                      - generic [ref=e232]: کلاس زنده
+                      - generic [ref=e233]: درباره ما
+                  - generic [ref=e236]:
+                    - generic [ref=e237]: آکادمی تو
+                    - generic [ref=e238]: ثبت‌نام ترم جدید آغاز شد
+                    - generic [ref=e239]: مشاهده دوره‌ها
+                  - generic [ref=e240]:
+                    - generic [ref=e241]: زبان عمومی
+                    - generic [ref=e242]: آیلتس
+                    - generic [ref=e243]: مکالمه
+          - region [ref=e244]:
+            - generic [ref=e245]:
+              - heading "همه کارهای آکادمی‌ات، در یک پنل" [level=2] [ref=e246]
+              - generic [ref=e247]:
+                - article [ref=e248]:
+                  - img "ویرایشگر سایت منتوما؛ شخصی‌سازی سکشن‌های سایت آکادمی" [ref=e250]
+                  - generic [ref=e251]:
+                    - heading "سایت با اسم و آدرس خودت" [level=3] [ref=e252]
+                    - paragraph [ref=e253]: حدود ۲۰ قالب آماده؛ هر سکشن را عوض کن، حذف کن یا از قالب دیگر بیاور. دامنه اختصاصی هم داری.
+                - article [ref=e254]:
+                  - img "مدرس در حال مدیریت دسترسی دانشجوها به دوره‌ها و ویدیوها" [ref=e256]
+                  - generic [ref=e257]:
+                    - heading "دسترسی دانشجو، دست خودت" [level=3] [ref=e258]
+                    - paragraph [ref=e259]: با خرید، دسترسی دانشجو خودکار باز می‌شود؛ هر وقت لازم شد، دستی بده یا بگیر.
+                - article [ref=e260]:
+                  - img "پرداخت موفق شهریه دوره با کارت بانکی و واریز به حساب آکادمی" [ref=e262]
+                  - generic [ref=e263]:
+                    - heading "فروش دوره، بدون کارمزد" [level=3] [ref=e264]
+                    - paragraph [ref=e265]: دوره‌ات را بفروش و تمام درآمدت را، بدون کسر کارمزد، دریافت کن.
+                    - list [ref=e266]:
+                      - listitem [ref=e267]:
+                        - generic [ref=e272]:
+                          - generic [ref=e273]: کارمزد ۰٪ از فروش
+                          - generic [ref=e274]: تمام درآمد برای تو
+                      - listitem [ref=e275]:
+                        - generic [ref=e280]:
+                          - generic [ref=e281]: تسویه به حساب آکادمی
+                          - generic [ref=e282]: حداکثر تا ۳ روز کاری
+                      - listitem [ref=e283]:
+                        - generic [ref=e288]:
+                          - generic [ref=e289]: پرداخت امن و سریع
+                          - generic [ref=e290]: از طریق درگاه‌های معتبر
+                - article [ref=e291]:
+                  - paragraph [ref=e292]: کارمزد فروش دوره
+                  - img "کارمزد ۰٪ از فروش دوره؛ بدون کارمزد" [ref=e294]
+                  - paragraph [ref=e295]: تمام درآمد فروش دوره‌ها به حساب آکادمی تو تسویه می‌شود.
+                  - generic [ref=e297]:
+                    - generic [ref=e298]: درآمد بیشتر، بدون کسر سهم
+                    - generic [ref=e299]: فقط هزینه اشتراک ماهانه یا سه‌ماهه
+          - region [ref=e304]:
+            - generic [ref=e305]:
+              - generic [ref=e306]:
+                - heading "کلاس زنده، داخل سایت خودت" [level=2] [ref=e307]
+                - paragraph [ref=e308]: کلاس را زمان‌بندی کن؛ دانشجوها پیامک می‌گیرند و سر ساعت از سایت آکادمی وارد کلاس می‌شوند. تصویر، صدا و گفتگو، بدون ابزار جدا.
+                - list [ref=e309]:
+                  - listitem [ref=e310]: زمان‌بندی کلاس
+                  - listitem [ref=e314]: یادآوری با پیامک
+                  - listitem [ref=e318]: ورود سر ساعت از سایت
+              - generic [ref=e323]:
+                - generic [ref=e325]:
+                  - generic [ref=e326]:
+                    - generic [ref=e328]: "کلاس زنده: برنامه‌نویسی پایتون، جلسه ۵"
+                    - generic [ref=e329]: ۴۵:۱۲
+                  - generic [ref=e330]:
+                    - generic [ref=e331]:
+                      - generic [ref=e332]:
+                        - img "مدرس پایتون پشت لپ‌تاپ در حال برگزاری کلاس زنده با دانشجوها" [ref=e333]
+                        - generic [ref=e334]: آرش (مدرس)
+                        - generic [ref=e335]: اشتراک تخته
+                      - generic [ref=e336]: ۱۸+
+                      - generic [ref=e341]:
+                        - generic [ref=e342]: میکروفن
+                        - generic [ref=e343]: دوربین
+                        - generic [ref=e344]: اشتراک صفحه
+                        - generic [ref=e345]: پایان کلاس
+                    - generic [ref=e346]:
+                      - generic [ref=e347]: گفتگو
+                      - generic [ref=e348]:
+                        - generic [ref=e349]: "زهرا: استاد صدا اوکیه"
+                        - generic [ref=e350]: "علی: حلقه for رو دوباره توضیح میدید؟"
+                        - generic [ref=e351]: "آرش: الان روی صفحه نشونش میدم"
+                      - generic [ref=e352]: پیام بنویس…
+                - generic [aria-hidden]:
+                  - generic: مدرس
+                - generic [aria-hidden]:
+                  - generic: دانشجو
+          - region [ref=e353]:
+            - generic [ref=e354]:
+              - heading "تکلیف و بازخورد مدرس" [level=2] [ref=e355]
+              - paragraph [ref=e356]: برای هر جلسه، فصل یا دوره تکلیف بگذار. دانشجو پاسخ می‌فرستد، مدرس نمره و بازخورد می‌دهد و همه‌چیز در پرونده یادگیری دانشجو می‌ماند.
+              - list [ref=e357]:
+                - listitem [ref=e358]: تکلیف برای جلسه، فصل یا دوره
+                - listitem [ref=e361]: ارسال پاسخ توسط دانشجو
+                - listitem [ref=e364]: نمره و بازخورد مدرس روی هر پاسخ
+                - listitem [ref=e367]: گواهی پایان دوره
+              - generic [ref=e370]:
+                - img "دانشجو با کتاب و جزوه" [ref=e372]
+                - generic [ref=e374]:
+                  - article [ref=e375]:
+                    - generic [ref=e376]:
+                      - heading "تکلیف جلسه ۵ · طراحی رابط کاربری" [level=3] [ref=e377]
+                      - generic [ref=e378]: "مهلت: پنجشنبه"
+                    - generic [ref=e379]:
+                      - generic [ref=e383]:
+                        - generic [ref=e384]: زهرا احمدی
+                        - generic [ref=e385]: طراحی-صفحه-ورود.pdf
+                      - generic [ref=e386]:
+                        - generic [ref=e387]: ۱۸
+                        - text: از ۲۰
+                    - generic [ref=e388]:
+                      - generic [ref=e389]:
+                        - generic [ref=e390]: بازخورد مدرس
+                        - paragraph [ref=e391]: چیدمان خوبه؛ فقط فاصله دکمه‌ها را یکدست کن.
+                      - paragraph [ref=e392]: ممنون استاد، اصلاحش می‌کنم.
+                  - generic [ref=e394]:
+                    - generic [ref=e395]: پرونده یادگیری
+                    - list [ref=e396]:
+                      - listitem [ref=e397]:
+                        - text: تکلیف جلسه ۳
+                        - generic [ref=e398]: ۱۷
+                      - listitem [ref=e399]:
+                        - text: تکلیف جلسه ۴
+                        - generic [ref=e400]: ۱۹
+                      - listitem [ref=e401]:
+                        - text: تکلیف جلسه ۵
+                        - generic [ref=e402]: ۱۸
+          - region [ref=e403]:
+            - generic [ref=e404]:
+              - heading "راه‌اندازی در سه قدم" [level=2] [ref=e405]
+              - paragraph [ref=e406]: اطلاعات اولیه را بزن؛ آکادمی همان لحظه ساخته می‌شود. بقیه را هر وقت خواستی کامل کن.
+              - list [ref=e407]:
+                - listitem [ref=e409]:
+                  - generic [ref=e410]: ۱
+                  - heading "اسم و آدرس آکادمی" [level=3] [ref=e411]
+                  - paragraph [ref=e412]: با شماره موبایل ثبت‌نام کن؛ آکادمی و سایتت همان لحظه ساخته می‌شود.
+                - listitem [ref=e413]:
+                  - generic [ref=e414]: ۲
+                  - heading "قالب و دوره‌ها" [level=3] [ref=e415]
+                  - paragraph [ref=e416]: قالب را انتخاب کن، سایت را شخصی کن و دوره و ویدیو اضافه کن.
+                - listitem [ref=e417]:
+                  - generic [ref=e418]: ۳
+                  - heading "انتشار و فروش" [level=3] [ref=e419]
+                  - paragraph [ref=e420]: منتشر کن و لینک را برای دانشجوها بفرست؛ ثبت‌نام و پرداخت خودکار است.
+          - generic [ref=e422]:
+            - generic [ref=e423]:
+              - heading "قیمت‌ها شفاف است. کارمزد فروش، صفر" [level=2] [ref=e424]:
+                - text: قیمت‌ها شفاف است.
+                - generic [ref=e425]: کارمزد فروش، صفر
+              - group [ref=e426]:
+                - button "ماهانه" [pressed] [ref=e427] [cursor=pointer]
+                - button "سه‌ماهه، ۵٪ کمتر" [ref=e428] [cursor=pointer]
+            - generic [ref=e429]:
+              - article [ref=e430]:
+                - heading "استارتر" [level=3] [ref=e431]
+                - generic [ref=e432]: یک مدرس، شروع کار
+                - generic [ref=e433]: ۳,۰۰۰,۰۰۰
+                - generic [ref=e434]: تومان / ماهانه
+                - list [ref=e435]:
+                  - listitem [ref=e436]: ۲ معلم
+                  - listitem [ref=e439]: ۱ مدیر
+                  - listitem [ref=e442]: ۶۰ دانشجوی تدریس خصوصی
+                  - listitem [ref=e445]: ۳۰ گیگابایت فضا
+                  - listitem [ref=e448]: ۲۰۰ گیگابایت ترافیک پخش در ماه
+                  - listitem [ref=e451]: فروش عمومی نامحدود
+                  - listitem [ref=e454]: کلاس آنلاین (زنده) نامحدود
+                  - listitem [ref=e457]: ویدیوی محافظت‌شده (بدون امکان دانلود)
+                  - listitem [ref=e460]: گزارش‌ها و پشتیبانی تیکتی
+                  - listitem [ref=e463]: دامنه اختصاصی
+                  - listitem [ref=e466]: بدون کارمزد فروش
+                - link "آکادمی‌ات را رایگان بساز" [ref=e469] [cursor=pointer]:
+                  - /url: http://localhost:4000/register?plan=starter&period=monthly
+              - article [ref=e470]:
+                - generic [ref=e471]: پرطرفدارترین
+                - heading "رشد" [level=3] [ref=e472]
+                - generic [ref=e473]: چند مدرس، چند دوره
+                - generic [ref=e474]: ۶,۵۰۰,۰۰۰
+                - generic [ref=e475]: تومان / ماهانه
+                - list [ref=e476]:
+                  - listitem [ref=e477]: ۵ معلم
+                  - listitem [ref=e480]: ۲ مدیر
+                  - listitem [ref=e483]: ۱۸۰ دانشجوی تدریس خصوصی
+                  - listitem [ref=e486]: ۱۰۰ گیگابایت فضا
+                  - listitem [ref=e489]: ۷۰۰ گیگابایت ترافیک پخش در ماه
+                  - listitem [ref=e492]: فروش عمومی نامحدود
+                  - listitem [ref=e495]: کلاس آنلاین (زنده) نامحدود
+                  - listitem [ref=e498]: ویدیوی محافظت‌شده (بدون امکان دانلود)
+                  - listitem [ref=e501]: گزارش‌ها و پشتیبانی تیکتی
+                  - listitem [ref=e504]: دامنه اختصاصی
+                  - listitem [ref=e507]: بدون کارمزد فروش
+                - link "آکادمی‌ات را رایگان بساز" [ref=e510] [cursor=pointer]:
+                  - /url: http://localhost:4000/register?plan=growth&period=monthly
+              - article [ref=e511]:
+                - heading "بیزینس" [level=3] [ref=e512]
+                - generic [ref=e513]: آموزشگاه با ده‌ها دوره
+                - generic [ref=e514]: ۱۱,۰۰۰,۰۰۰
+                - generic [ref=e515]: تومان / ماهانه
+                - list [ref=e516]:
+                  - listitem [ref=e517]: ۱۵ معلم
+                  - listitem [ref=e520]: ۵ مدیر
+                  - listitem [ref=e523]: ۴۵۰ دانشجوی تدریس خصوصی
+                  - listitem [ref=e526]: ۲۵۰ گیگابایت فضا
+                  - listitem [ref=e529]: ۱۵۰۰ گیگابایت ترافیک پخش در ماه
+                  - listitem [ref=e532]: فروش عمومی نامحدود
+                  - listitem [ref=e535]: کلاس آنلاین (زنده) نامحدود
+                  - listitem [ref=e538]: ویدیوی محافظت‌شده (بدون امکان دانلود)
+                  - listitem [ref=e541]: گزارش‌ها و پشتیبانی تیکتی
+                  - listitem [ref=e544]: دامنه اختصاصی
+                  - listitem [ref=e547]: بدون کارمزد فروش
+                - link "آکادمی‌ات را رایگان بساز" [ref=e550] [cursor=pointer]:
+                  - /url: http://localhost:4000/register?plan=business&period=monthly
+          - generic [ref=e552]:
+            - generic [ref=e553]:
+              - heading "سؤالات متداول" [level=2] [ref=e554]
+              - paragraph [ref=e555]: جوابی که می‌خواهی اینجا نیست؟ به پشتیبانی پیام بده.
+            - generic [ref=e556]:
+              - group [ref=e557]:
+                - generic [ref=e558] [cursor=pointer]
+              - group [ref=e561]:
+                - generic [ref=e562] [cursor=pointer]
+              - group [ref=e565]:
+                - generic [ref=e566] [cursor=pointer]
+              - group [ref=e569]:
+                - generic [ref=e570] [cursor=pointer]
+              - group [ref=e573]:
+                - generic [ref=e574] [cursor=pointer]
+              - group [ref=e577]:
+                - generic [ref=e578] [cursor=pointer]
+              - group [ref=e581]:
+                - generic [ref=e582] [cursor=pointer]
+              - group [ref=e585]:
+                - generic [ref=e586] [cursor=pointer]
+              - group [ref=e589]:
+                - generic [ref=e590] [cursor=pointer]
+              - group [ref=e593]:
+                - generic [ref=e594] [cursor=pointer]
+              - group [ref=e597]:
+                - generic [ref=e598] [cursor=pointer]
+              - group [ref=e601]:
+                - generic [ref=e602] [cursor=pointer]
+              - group [ref=e605]:
+                - generic [ref=e606] [cursor=pointer]
+          - generic [ref=e610]:
+            - heading "آکادمی‌ات را امروز راه بینداز" [level=2] [ref=e612]
+            - paragraph [ref=e613]: سایت بساز، دوره بفروش، کلاس برگزار کن، تکلیف بده و دانشجوهایت را مدیریت کن.
+            - link "آکادمی‌ات را رایگان بساز" [ref=e615] [cursor=pointer]:
+              - /url: http://localhost:4000/register
+            - paragraph [ref=e616]: ۱۴ روز رایگان، بدون کارت بانکی. پول فروش کامل مال خودته.
+        - generic [ref=e618]:
+          - generic [ref=e619]:
+            - generic [ref=e620]:
+              - generic [ref=e621]: منتوما
+              - paragraph [ref=e623]: سایت، دوره، دانشجو، فروش و کلاس آنلاین؛ آکادمی‌ات را از یک پنل بچرخان.
+              - generic [ref=e624]:
+                - link [ref=e626] [cursor=pointer]:
+                  - /url: https://trustseal.enamad.ir/?id=7370484&Code=JQB9S5hD9i2hI9kLvZiyE3UH0Znbj14F
+                  - img "نماد اعتماد الکترونیکی" [ref=e627]
+                - generic [ref=e628]: مجوز رسمی
+            - navigation [ref=e629]:
+              - link "محصول" [ref=e630] [cursor=pointer]:
+                - /url: "#site"
+              - link "قیمت‌ها" [ref=e631] [cursor=pointer]:
+                - /url: "#pricing"
+              - link "سؤالات متداول" [ref=e632] [cursor=pointer]:
+                - /url: "#faq"
+              - link "وبلاگ" [ref=e633] [cursor=pointer]:
+                - /url: /blog
+              - link "قوانین و حریم خصوصی" [ref=e634] [cursor=pointer]:
+                - /url: /terms
+              - link "تماس" [ref=e635] [cursor=pointer]:
+                - /url: /contact
+              - link "ورود" [ref=e636] [cursor=pointer]:
+                - /url: http://localhost:4000/login
+          - generic [ref=e637]:
+            - generic [ref=e638]: ساخته‌شده با ❤ برای مدرس‌ها و آموزشگاه‌ها
+            - generic [ref=e639]: © ۱۴۰۴ منتوما
+    - region "Notifications Alt+T"
+  - button "Open Next.js Dev Tools" [ref=e645] [cursor=pointer]
+  - alert [ref=e649]

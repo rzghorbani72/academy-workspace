@@ -1,0 +1,144 @@
+- generic [active] [ref=f7e1]:
+  - generic [ref=f7e2]:
+    - main [ref=f7e4]:
+      - generic [ref=f7e5]:
+        - generic [ref=f7e8]:
+          - link "صفحه اصلی" [ref=f7e9] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f7e10]: منتوما
+          - navigation [ref=f7e12]:
+            - link "تعرفه و پلن‌ها" [ref=f7e13] [cursor=pointer]:
+              - /url: /pricing
+            - link "درباره ما" [ref=f7e14] [cursor=pointer]:
+              - /url: /about
+            - link "تماس با ما" [ref=f7e15] [cursor=pointer]:
+              - /url: /contact
+            - link "امکانات" [ref=f7e16] [cursor=pointer]:
+              - /url: /#site
+          - generic [ref=f7e17]:
+            - button "حالت روشن و تاریک" [ref=f7e18] [cursor=pointer]
+            - link "ورود به منتوما" [ref=f7e25] [cursor=pointer]:
+              - /url: http://localhost:4000/login
+            - link "آکادمی‌ات را رایگان بساز" [ref=f7e26] [cursor=pointer]:
+              - /url: http://localhost:4000/register
+        - main [ref=f7e27]:
+          - generic [ref=f7e29]:
+            - generic [ref=f7e30]:
+              - generic [ref=f7e31]:
+                - generic [ref=f7e32]:
+                  - heading "سریع‌ترین راه رسیدن به ما، ثبت تیکت است" [level=1] [ref=f7e33]
+                  - paragraph [ref=f7e34]: پیامت مستقیم به تیم پشتیبانی منتوما می‌رسد و پاسخ را به ایمیلت می‌فرستیم. معمولاً کمتر از یک روز کاری.
+                - generic [ref=f7e35]:
+                  - heading "ثبت تیکت پشتیبانی" [level=2] [ref=f7e36]
+                  - paragraph [ref=f7e37]: فرم را پر کن؛ پاسخ را به همین ایمیل می‌فرستیم.
+                  - group "موضوع تیکت" [ref=f7e39]:
+                    - generic [ref=f7e41]:
+                      - generic [ref=f7e42] [cursor=pointer]:
+                        - radio "مشکل فنی" [checked] [ref=f7e43]
+                        - generic [ref=f7e44]: مشکل فنی
+                      - generic [ref=f7e45] [cursor=pointer]:
+                        - radio "پلن و صورتحساب" [ref=f7e46]
+                        - generic [ref=f7e47]: پلن و صورتحساب
+                      - generic [ref=f7e48] [cursor=pointer]:
+                        - radio "پرداخت" [ref=f7e49]
+                        - generic [ref=f7e50]: پرداخت
+                      - generic [ref=f7e51] [cursor=pointer]:
+                        - radio "دسترسی به دوره" [ref=f7e52]
+                        - generic [ref=f7e53]: دسترسی به دوره
+                      - generic [ref=f7e54] [cursor=pointer]:
+                        - radio "کلاس آنلاین (زنده)" [ref=f7e55]
+                        - generic [ref=f7e56]: کلاس آنلاین (زنده)
+                      - generic [ref=f7e57] [cursor=pointer]:
+                        - radio "محتوا" [ref=f7e58]
+                        - generic [ref=f7e59]: محتوا
+                      - generic [ref=f7e60] [cursor=pointer]:
+                        - radio "سایر موارد" [ref=f7e61]
+                        - generic [ref=f7e62]: سایر موارد
+                  - generic [ref=f7e63]:
+                    - generic [ref=f7e64]:
+                      - generic [ref=f7e65]: نام و نام خانوادگی
+                      - textbox "نام و نام خانوادگی" [ref=f7e66]:
+                        - /placeholder: نام شما
+                    - generic [ref=f7e67]:
+                      - generic [ref=f7e68]: ایمیل
+                      - textbox "ایمیل" [ref=f7e69]:
+                        - /placeholder: you@email.com
+                    - generic [ref=f7e71]:
+                      - generic [ref=f7e72]: شماره تماس (اختیاری)
+                      - textbox "شماره تماس (اختیاری)" [ref=f7e73]:
+                        - /placeholder: ۰۹۱۲۳۴۵۶۷۸۹
+                    - generic [ref=f7e75]:
+                      - generic [ref=f7e76]: عنوان
+                      - textbox "عنوان" [ref=f7e77]:
+                        - /placeholder: در یک جمله بگو موضوع چیست
+                    - generic [ref=f7e79]:
+                      - generic [ref=f7e80]: شرح درخواست
+                      - textbox "شرح درخواست" [ref=f7e81]:
+                        - /placeholder: "هرچه دقیق‌تر بنویسی، سریع‌تر حل می‌شود: چه کاری کردی، چه انتظاری داشتی، چه دیدی."
+                  - button "ثبت تیکت" [ref=f7e82] [cursor=pointer]
+              - generic [ref=f7e85]:
+                - generic [ref=f7e86]:
+                  - img "مدرسی پشت لپ‌تاپ در حال کار با پنل آکادمی" [ref=f7e88]
+                  - generic [aria-hidden] [ref=f7e90]:
+                    - generic [ref=f7e91]:
+                      - generic [ref=f7e92]: در حال نوشتن
+                      - generic [ref=f7e94]: مشکل فنی
+                    - paragraph [ref=f7e95]: عنوان تیکت اینجا می‌آید
+                    - paragraph [ref=f7e96]: شرح درخواستت همین‌جا شکل می‌گیرد؛ هر چه بنویسی، روی تیکت می‌بینی.
+                    - generic [ref=f7e97]:
+                      - generic [ref=f7e98]: از طرف نام شما
+                      - generic [ref=f7e99]: پاسخ معمولاً کمتر از یک روز کاری
+                - generic [ref=f7e103]:
+                  - paragraph [ref=f7e104]: قبلاً حساب داری؟
+                  - paragraph [ref=f7e105]: اگر مدیر یا مدرس آکادمی هستی، از پنل مدیریت تیکت بده؛ اگر دانشجویی، از حساب کاربری‌ات. آنجا تاریخچه‌ی تیکت‌ها و پاسخ‌ها را هم می‌بینی.
+                  - generic [ref=f7e106]:
+                    - link "ثبت تیکت در پنل مدیریت" [ref=f7e107] [cursor=pointer]:
+                      - /url: http://localhost:4000/support
+                    - link "ثبت تیکت در حساب کاربری" [ref=f7e108] [cursor=pointer]:
+                      - /url: /account/support
+            - region [ref=f7e110]:
+              - heading "راه‌های دیگر ارتباط" [level=2] [ref=f7e111]
+              - generic [ref=f7e112]:
+                - link "ایمیل info@mentoma.ir برای درخواست‌های عمومی، همکاری و فروش" [ref=f7e113] [cursor=pointer]:
+                  - /url: mailto:info@mentoma.ir
+                  - generic [ref=f7e118]:
+                    - generic [ref=f7e119]: ایمیل
+                    - generic [ref=f7e120]: info@mentoma.ir
+                    - generic [ref=f7e121]: برای درخواست‌های عمومی، همکاری و فروش
+                - link "تلفن ۰۹۲۱۴۴۳۲۳۰۹ فقط برای موارد فوری و گزارش اختلال — درخواست‌های عادی را تیکت کن" [ref=f7e125] [cursor=pointer]:
+                  - /url: tel:+989214432309
+                  - generic [ref=f7e129]:
+                    - generic [ref=f7e130]: تلفن
+                    - generic [ref=f7e131]: ۰۹۲۱۴۴۳۲۳۰۹
+                    - generic [ref=f7e132]: فقط برای موارد فوری و گزارش اختلال — درخواست‌های عادی را تیکت کن
+        - generic [ref=f7e139]:
+          - generic [ref=f7e140]:
+            - generic [ref=f7e141]:
+              - generic [ref=f7e142]: منتوما
+              - paragraph [ref=f7e144]: سایت، دوره، دانشجو، فروش و کلاس آنلاین؛ آکادمی‌ات را از یک پنل بچرخان.
+              - generic [ref=f7e145]:
+                - link [ref=f7e147] [cursor=pointer]:
+                  - /url: https://trustseal.enamad.ir/?id=7370484&Code=JQB9S5hD9i2hI9kLvZiyE3UH0Znbj14F
+                  - img "نماد اعتماد الکترونیکی" [ref=f7e148]
+                - generic [ref=f7e149]: مجوز رسمی
+            - navigation [ref=f7e150]:
+              - link "محصول" [ref=f7e151] [cursor=pointer]:
+                - /url: /#site
+              - link "قیمت‌ها" [ref=f7e152] [cursor=pointer]:
+                - /url: /pricing
+              - link "سؤالات متداول" [ref=f7e153] [cursor=pointer]:
+                - /url: /#faq
+              - link "وبلاگ" [ref=f7e154] [cursor=pointer]:
+                - /url: /blog
+              - link "قوانین و حریم خصوصی" [ref=f7e155] [cursor=pointer]:
+                - /url: /terms
+              - link "تماس" [ref=f7e156] [cursor=pointer]:
+                - /url: /contact
+              - link "ورود" [ref=f7e157] [cursor=pointer]:
+                - /url: http://localhost:4000/login
+          - generic [ref=f7e158]:
+            - generic [ref=f7e159]: ساخته‌شده با ❤ برای مدرس‌ها و آموزشگاه‌ها
+            - generic [ref=f7e160]: © ۱۴۰۴ منتوما
+    - region "Notifications Alt+T"
+  - button "Open Next.js Dev Tools" [ref=f7e166] [cursor=pointer]
+  - alert [ref=f7e170]

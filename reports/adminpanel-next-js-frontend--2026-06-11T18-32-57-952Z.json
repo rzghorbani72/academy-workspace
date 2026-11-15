@@ -1,0 +1,43 @@
+{
+  "name": "AdminPanel (Next.js Frontend)",
+  "path": "AdminPanel/",
+  "overallScore": 42,
+  "aspects": [
+    {
+      "name": "Security",
+      "score": 65.74000000000001,
+      "status": "warning"
+    },
+    {
+      "name": "Code Quality",
+      "score": 78.0100651622954,
+      "status": "warning"
+    },
+    {
+      "name": "Testing",
+      "score": 8.5,
+      "status": "critical"
+    },
+    {
+      "name": "Performance",
+      "score": 17.25,
+      "status": "critical"
+    },
+    {
+      "name": "State Management",
+      "score": 56,
+      "status": "critical"
+    },
+    {
+      "name": "Error Handling",
+      "score": 40.06666666666666,
+      "status": "critical"
+    },
+    {
+      "name": "Logging",
+      "score": 28.333333333333336,
+      "status": "critical"
+    }
+  ],
+  "timestamp": "2026-06-11T18:32:57.952Z"
+}

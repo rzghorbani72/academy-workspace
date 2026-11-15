@@ -1,0 +1,464 @@
+- generic [active] [ref=f2e1]:
+  - button "Open Next.js Dev Tools" [ref=f2e7] [cursor=pointer]
+  - alert [ref=f2e11]: پنل مدیریت منتوما
+  - generic [ref=f2e16]:
+    - complementary [ref=f2e17]:
+      - generic [ref=f2e20]:
+        - generic [ref=f2e22]: منتوما
+        - paragraph [ref=f2e23]: پلتفرم آکادمی آنلاین
+      - button "Toggle sidebar" [ref=f2e24] [cursor=pointer]
+      - navigation [ref=f2e28]:
+        - link "داشبورد" [ref=f2e30] [cursor=pointer]:
+          - /url: /dashboard
+        - link "دوره‌ها" [ref=f2e41] [cursor=pointer]:
+          - /url: /courses
+        - link "کاربران" [ref=f2e49] [cursor=pointer]:
+          - /url: /users
+        - button "آموزش" [ref=f2e60] [cursor=pointer]
+        - button "مالی آکادمی" [ref=f2e70] [cursor=pointer]
+        - button "مالی پلتفرم" [ref=f2e82] [cursor=pointer]
+        - generic [ref=f2e92]:
+          - button "وب‌سایت" [ref=f2e93] [cursor=pointer]
+          - generic [ref=f2e102]:
+            - link "نمای کلی" [ref=f2e105] [cursor=pointer]:
+              - /url: /website
+            - link "ظاهر سایت" [ref=f2e111] [cursor=pointer]:
+              - /url: /website/appearance
+            - link "صفحه‌ها" [ref=f2e117] [cursor=pointer]:
+              - /url: /website/pages
+            - link "سئو" [ref=f2e123] [cursor=pointer]:
+              - /url: /website/seo
+            - link "نماد اعتماد" [ref=f2e129] [cursor=pointer]:
+              - /url: /website/trust
+            - link "دامنه" [ref=f2e135] [cursor=pointer]:
+              - /url: /website/domain
+        - link "آکادمی‌های من" [ref=f2e140] [cursor=pointer]:
+          - /url: /academies
+        - button "رشد" [ref=f2e150] [cursor=pointer]
+        - button "حساب و تنظیمات" [ref=f2e161] [cursor=pointer]
+        - button "پشتیبانی" [ref=f2e181] [cursor=pointer]
+    - main [ref=f2e190]:
+      - navigation [ref=f2e192]:
+        - generic [ref=f2e193]:
+          - generic [ref=f2e201]:
+            - paragraph [ref=f2e202]: مهر و ماه آموز
+            - generic "فعال"
+          - button "باز کردن سایت آکادمی" [ref=f2e203] [cursor=pointer]
+          - link "رشد" [ref=f2e209] [cursor=pointer]:
+            - /url: /plans
+          - link "ارتقای پلن" [ref=f2e213] [cursor=pointer]:
+            - /url: /plans
+          - button "اعلان‌ها" [ref=f2e218] [cursor=pointer]
+          - button "Reza Ghorbani Reza Ghorbani" [ref=f2e224] [cursor=pointer]:
+            - img "Reza Ghorbani" [ref=f2e226]
+            - generic [ref=f2e227]: Reza Ghorbani
+      - generic [ref=f2e232]:
+        - generic [ref=f2e234]:
+          - generic [ref=f2e235]:
+            - button "بستن پیش‌نمایش" [ref=f2e236] [cursor=pointer]
+            - generic [ref=f2e240]: پرده
+            - generic [ref=f2e241]: پیش‌نمایش زنده
+            - generic [ref=f2e244]:
+              - button "واگرد (Ctrl+Z)" [disabled] [ref=f2e245]
+              - button "ازنو (Ctrl+Y)" [disabled] [ref=f2e249]
+            - generic [ref=f2e253]:
+              - button "داده نمونه" [ref=f2e254] [cursor=pointer]
+              - generic [ref=f2e259]:
+                - button "موبایل" [ref=f2e260] [cursor=pointer]
+                - button "تبلت" [ref=f2e263] [cursor=pointer]
+                - button "دسکتاپ" [ref=f2e266] [cursor=pointer]
+              - generic [ref=f2e269]: سینمایی · ویدیویی · تمام‌عرض
+              - button "سفارشی‌سازی" [ref=f2e270] [cursor=pointer]
+              - button "انتشار در سایت" [ref=f2e274] [cursor=pointer]
+              - button "مشاهده سایت" [ref=f2e275] [cursor=pointer]
+          - iframe [ref=f2e284]:
+            - generic [ref=f21e1]:
+              - generic [ref=f21e2]:
+                - main [ref=f21e4]:
+                  - generic [ref=f21e5]:
+                    - generic [ref=f21e10] [cursor=pointer]:
+                      - link "مهر و ماه آموز آکادمی فیلم، عکاسی و رسانهٔ بصری" [ref=f21e11]:
+                        - /url: /
+                        - generic [ref=f21e12]:
+                          - generic [ref=f21e13]: مهر و ماه آموز
+                          - generic [ref=f21e14]: آکادمی فیلم، عکاسی و رسانهٔ بصری
+                      - navigation "ناوبری اصلی" [ref=f21e15]:
+                        - link "خانه" [ref=f21e16]:
+                          - /url: /
+                        - link "دوره‌ها" [ref=f21e17]:
+                          - /url: /courses
+                        - link "بسته‌ها" [ref=f21e18]:
+                          - /url: /bundles
+                        - link "وبلاگ" [ref=f21e19]:
+                          - /url: /blog
+                      - generic [ref=f21e20]:
+                        - generic [ref=f21e21]:
+                          - link "ثبت‌نام در دوره" [ref=f21e22]:
+                            - /url: /courses
+                          - button "×" [ref=f21e24]
+                        - group [ref=f21e26]:
+                          - generic "Reza Ghorbani" [ref=f21e27]
+                    - generic [ref=f21e33] [cursor=pointer]:
+                      - generic [ref=f21e34]: ویدیوی بنر آکادمی اینجا نمایش داده می‌شود
+                      - generic [ref=f21e38]:
+                        - generic [ref=f21e39]: آکادمی فیلم، عکاسی و رسانهٔ بصری
+                        - heading "قاب را رنگی ببین." [level=1] [ref=f21e42]
+                        - paragraph [ref=f21e43]: "از نور و ترکیب‌بندی تا تدوین و روایت تصویری: دوره‌های عملی با پروژهٔ واقعی و اکران پایان‌دوره."
+                        - generic [ref=f21e44]:
+                          - generic [ref=f21e45]:
+                            - link "مشاهدهٔ دوره‌ها" [ref=f21e46]:
+                              - /url: /courses
+                            - button "×" [ref=f21e48]
+                          - generic [ref=f21e49]:
+                            - generic [ref=f21e50]: دربارهٔ آکادمی
+                            - button "×" [ref=f21e51]
+                      - generic [ref=f21e52]:
+                        - generic [ref=f21e54]:
+                          - generic [ref=f21e55]:
+                            - definition [ref=f21e56]: ۲٬۶۰۰+
+                            - term [ref=f21e57]: هنرجوی فعال
+                            - paragraph [ref=f21e58]: در ۵ مسیر عکاسی
+                          - generic [ref=f21e59]:
+                            - definition [ref=f21e60]: ۹
+                            - term [ref=f21e61]: نمایشگاه سالانه
+                            - paragraph [ref=f21e62]: در گالری خود آکادمی
+                          - generic [ref=f21e63]:
+                            - definition [ref=f21e64]: ۴٫۹
+                            - term [ref=f21e65]: رضایت هنرجویان
+                            - paragraph [ref=f21e66]: میانگین امتیاز از ۵ در دوره‌ها
+                          - generic [ref=f21e67]:
+                            - definition [ref=f21e68]: ۱۸
+                            - term [ref=f21e69]: مدرس فعال
+                            - paragraph [ref=f21e70]: همه شاغل در حرفهٔ عکاسی
+                        - button "×" [ref=f21e71]
+                      - button "↑ بارگذاری ویدیو" [ref=f21e72]
+                    - generic [ref=f21e76] [cursor=pointer]:
+                      - generic [ref=f21e77]: عکاسی پرتره
+                      - generic [ref=f21e80]: نور و ترکیب‌بندی
+                      - generic [ref=f21e83]: عکاسی محصول
+                      - generic [ref=f21e86]: روایت تصویری
+                      - generic [ref=f21e89]: عکاسی خیابانی
+                      - generic [ref=f21e92]: ادیت خلاقانه
+                      - generic [ref=f21e95]: عکاسی مد
+                      - generic [ref=f21e98]: کارگردانی صحنه
+                      - generic [ref=f21e101]: چاپ و نمایشگاه
+                      - generic [ref=f21e104]: عکاسی پرتره
+                      - generic [ref=f21e107]: نور و ترکیب‌بندی
+                      - generic [ref=f21e110]: عکاسی محصول
+                      - generic [ref=f21e113]: روایت تصویری
+                      - generic [ref=f21e116]: عکاسی خیابانی
+                      - generic [ref=f21e119]: ادیت خلاقانه
+                      - generic [ref=f21e122]: عکاسی مد
+                      - generic [ref=f21e125]: کارگردانی صحنه
+                      - generic [ref=f21e128]: چاپ و نمایشگاه
+                    - generic [ref=f21e134] [cursor=pointer]:
+                      - generic [ref=f21e135]:
+                        - generic [ref=f21e136]:
+                          - generic [ref=f21e137]: ۰۱ / چرا ما
+                          - heading "یادگیری با دوربین در دست، نه فقط پشت صفحه." [level=2] [ref=f21e138]
+                        - paragraph [ref=f21e139]: "سه چیز که یک دورهٔ عکاسی را متفاوت می‌کند: پروژهٔ واقعی، بازخورد چهره‌به‌چهره و یک نمایشگاه واقعی در پایان."
+                      - generic [ref=f21e140]:
+                        - article [ref=f21e141]:
+                          - generic [ref=f21e143]:
+                            - generic [aria-hidden] [ref=f21e144]: "01"
+                            - generic [ref=f21e145]:
+                              - text: ۰۱ · پروژهٔ واقعی
+                              - heading "هر مسیر با یک پروژهٔ کامل شروع می‌شود" [level=3] [ref=f21e146]
+                              - paragraph [ref=f21e147]: هنرجویان از هفتهٔ اول روی یک پروژهٔ واقعی کار می‌کنند، نه فقط تمرین‌های پراکنده.
+                        - article [ref=f21e148]:
+                          - generic [ref=f21e150]:
+                            - generic [aria-hidden] [ref=f21e151]: "02"
+                            - generic [ref=f21e152]:
+                              - text: ۰۲ · بازخورد زنده
+                              - heading "نقد هفتگی کار، رودررو با مدرس" [level=3] [ref=f21e153]
+                              - paragraph [ref=f21e154]: هر هفته کارها روی دیوار استودیو آویزان می‌شود و مدرسان به‌صورت زنده نقد می‌کنند.
+                        - article [ref=f21e155]:
+                          - generic [ref=f21e157]:
+                            - generic [aria-hidden] [ref=f21e158]: "03"
+                            - generic [ref=f21e159]:
+                              - text: ۰۳ · نمایشگاه واقعی
+                              - heading "خروجی هر دوره، یک قاب روی دیوار گالری است" [level=3] [ref=f21e160]
+                              - paragraph [ref=f21e161]: هر مسیر آموزشی به یک نمایشگاه پایان‌دوره در گالری خود آکادمی ختم می‌شود.
+                        - article [ref=f21e162]:
+                          - generic [ref=f21e164]:
+                            - generic [aria-hidden] [ref=f21e165]: "04"
+                            - generic [ref=f21e166]:
+                              - text: ۰۴ · تجهیزات در دسترس
+                              - heading "امانت دوربین و لنز برای پروژهٔ پایانی" [level=3] [ref=f21e167]
+                              - paragraph [ref=f21e168]: هنرجویان می‌توانند برای پروژهٔ پایانی، دوربین و لنز حرفه‌ای امانت بگیرند.
+                        - article [ref=f21e169]:
+                          - generic [ref=f21e171]:
+                            - generic [aria-hidden] [ref=f21e172]: "05"
+                            - generic [ref=f21e173]:
+                              - text: ۰۵ · مسیر شفاف
+                              - heading "از مبانی تا تخصص، یک نقشهٔ راه مشخص" [level=3] [ref=f21e174]
+                              - paragraph [ref=f21e175]: هر مسیر با یک نقشهٔ راه شفاف شروع می‌شود؛ می‌دانی دقیقاً چه چیزی و به چه ترتیبی یاد می‌گیری.
+                      - generic [ref=f21e176]: گالری هنرجویان
+                    - generic [ref=f21e182] [cursor=pointer]:
+                      - generic [ref=f21e183]:
+                        - generic [ref=f21e184]:
+                          - generic [ref=f21e185]: ۰۲ / دوره‌ها
+                          - heading "دوره‌های در حال ثبت‌نام — نیم‌سال جاری" [level=2] [ref=f21e186]
+                        - paragraph [ref=f21e187]: دوره‌های فعال در مسیرهای پرتره، خیابانی، محصول و مد. ظرفیت هر گروه بین ۸ تا ۱۴ نفر است.
+                      - generic [ref=f21e188]:
+                        - article [ref=f21e189]:
+                          - link "کلاس زنده برنامه نویسی کودکان Reza Ghorbani ۱ کلاس هر صندلی از ۱۰۰,۰۰۰ تومان" [ref=f21e190]:
+                            - /url: /courses/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%86%D9%88%DB%8C%D8%B3%DB%8C-%DA%A9%D9%88%D8%AF%DA%A9%D8%A7%D9%86
+                            - generic [ref=f21e191]: کلاس زنده
+                            - generic [ref=f21e194]:
+                              - heading "برنامه نویسی کودکان" [level=3] [ref=f21e195]
+                              - paragraph [ref=f21e196]:
+                                - generic [aria-hidden] [ref=f21e197]: RG
+                                - text: Reza Ghorbani
+                              - paragraph [ref=f21e198]:
+                                - generic [ref=f21e199]: ۱ کلاس
+                              - generic [ref=f21e200]: هر صندلی از ۱۰۰,۰۰۰ تومان
+                        - article [ref=f21e203]:
+                          - link "مکالمهٔ انگلیسی از صفر تا روان Reza Ghorbani ۲ دقیقه ۶ جلسه ۲,۵۰۰,۰۰۰ تومان ★ ۴.۷" [ref=f21e204]:
+                            - /url: /courses/%D9%85%DA%A9%D8%A7%D9%84%D9%85%D9%87-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3%DB%8C-%D8%A7%D8%B2-%D8%B5%D9%81%D8%B1-%D8%AA%D8%A7-%D8%B1%D9%88%D8%A7%D9%86
+                            - generic [ref=f21e206]:
+                              - heading "مکالمهٔ انگلیسی از صفر تا روان" [level=3] [ref=f21e207]
+                              - paragraph [ref=f21e208]:
+                                - generic [aria-hidden] [ref=f21e209]: RG
+                                - text: Reza Ghorbani
+                              - paragraph [ref=f21e210]:
+                                - generic [ref=f21e211]: ۲ دقیقه
+                                - generic [ref=f21e212]: ۶ جلسه
+                              - generic [ref=f21e214]:
+                                - generic [ref=f21e215]: ۲,۵۰۰,۰۰۰ تومان
+                                - generic [ref=f21e216]: ★ ۴.۷
+                        - article [ref=f21e217]:
+                          - link "ری اکت Reza Ghorbani ۱ دقیقه ۲ جلسه ۵,۰۰۰,۰۰۰ تومان" [ref=f21e218]:
+                            - /url: /courses/%D8%B1%DB%8C-%D8%A7%DA%A9%D8%AA
+                            - generic [ref=f21e220]:
+                              - heading "ری اکت" [level=3] [ref=f21e221]
+                              - paragraph [ref=f21e222]:
+                                - generic [aria-hidden] [ref=f21e223]: RG
+                                - text: Reza Ghorbani
+                              - paragraph [ref=f21e224]:
+                                - generic [ref=f21e225]: ۱ دقیقه
+                                - generic [ref=f21e226]: ۲ جلسه
+                              - generic [ref=f21e227]: ۵,۰۰۰,۰۰۰ تومان
+                      - link "همهٔ دوره‌ها" [ref=f21e231]:
+                        - /url: /courses
+                    - generic [ref=f21e236] [cursor=pointer]:
+                      - generic [ref=f21e237]:
+                        - generic [ref=f21e238]:
+                          - generic [ref=f21e239]: ۰۳ / مسیرها
+                          - heading "پنج مسیر، یک گالری مشترک" [level=2] [ref=f21e240]
+                        - paragraph [ref=f21e241]: اگر نمی‌دانی از کجا شروع کنی، با «مبانی عکاسی» شروع کن؛ بعد از اولین پروژه مسیرت روشن می‌شود.
+                      - generic [ref=f21e242]:
+                        - link "عکاسی پرتره و استودیو ۱۰ دوره نورپردازی، حالت مدل و کار با بک‌گراند رنگی. بیشترین سهم پروژه‌های استودیویی در این مسیر است." [ref=f21e243]:
+                          - /url: /courses
+                          - generic [ref=f21e245]:
+                            - generic [aria-hidden] [ref=f21e246]: "01"
+                            - generic [ref=f21e247]:
+                              - generic [ref=f21e248]:
+                                - heading "عکاسی پرتره و استودیو" [level=3] [ref=f21e249]
+                                - generic [ref=f21e250]: ۱۰ دوره
+                              - paragraph [ref=f21e251]: نورپردازی، حالت مدل و کار با بک‌گراند رنگی. بیشترین سهم پروژه‌های استودیویی در این مسیر است.
+                            - generic [aria-hidden] [ref=f21e252]: ←
+                        - link "عکاسی خیابانی ۷ دوره قاب‌بندی سریع، نور طبیعی و روایت تصویری." [ref=f21e253]:
+                          - /url: /courses
+                          - generic [ref=f21e255]:
+                            - generic [aria-hidden] [ref=f21e256]: "02"
+                            - generic [ref=f21e257]:
+                              - generic [ref=f21e258]:
+                                - heading "عکاسی خیابانی" [level=3] [ref=f21e259]
+                                - generic [ref=f21e260]: ۷ دوره
+                              - paragraph [ref=f21e261]: قاب‌بندی سریع، نور طبیعی و روایت تصویری.
+                            - generic [aria-hidden] [ref=f21e262]: ←
+                        - link "عکاسی محصول ۵ دوره نورپردازی محصول و تنظیمات استودیوی تجاری." [ref=f21e263]:
+                          - /url: /courses
+                          - generic [ref=f21e265]:
+                            - generic [aria-hidden] [ref=f21e266]: "03"
+                            - generic [ref=f21e267]:
+                              - generic [ref=f21e268]:
+                                - heading "عکاسی محصول" [level=3] [ref=f21e269]
+                                - generic [ref=f21e270]: ۵ دوره
+                              - paragraph [ref=f21e271]: نورپردازی محصول و تنظیمات استودیوی تجاری.
+                            - generic [aria-hidden] [ref=f21e272]: ←
+                        - link "عکاسی مد ۴ دوره کارگردانی صحنه، استایل و همکاری با تیم تولید." [ref=f21e273]:
+                          - /url: /courses
+                          - generic [ref=f21e275]:
+                            - generic [aria-hidden] [ref=f21e276]: "04"
+                            - generic [ref=f21e277]:
+                              - generic [ref=f21e278]:
+                                - heading "عکاسی مد" [level=3] [ref=f21e279]
+                                - generic [ref=f21e280]: ۴ دوره
+                              - paragraph [ref=f21e281]: کارگردانی صحنه، استایل و همکاری با تیم تولید.
+                            - generic [aria-hidden] [ref=f21e282]: ←
+                        - link "ادیت و رتوش دیجیتال ۶ دوره کالر گریدینگ، رتوش پوست و آماده‌سازی فایل چاپ گالری." [ref=f21e283]:
+                          - /url: /courses
+                          - generic [ref=f21e285]:
+                            - generic [aria-hidden] [ref=f21e286]: "05"
+                            - generic [ref=f21e287]:
+                              - generic [ref=f21e288]:
+                                - heading "ادیت و رتوش دیجیتال" [level=3] [ref=f21e289]
+                                - generic [ref=f21e290]: ۶ دوره
+                              - paragraph [ref=f21e291]: کالر گریدینگ، رتوش پوست و آماده‌سازی فایل چاپ گالری.
+                            - generic [aria-hidden] [ref=f21e292]: ←
+                    - generic [ref=f21e297] [cursor=pointer]:
+                      - generic [ref=f21e298]:
+                        - generic [ref=f21e299]:
+                          - generic [ref=f21e300]: ۰۴ / تقویم گالری
+                          - heading "نمایشگاه‌ها و نقد پرتفولیوی نیم‌سال" [level=2] [ref=f21e301]
+                        - paragraph [ref=f21e302]: ثبت‌نام هر رویداد ۵ روز پیش از تاریخ اجرا بسته می‌شود. حضور در نقد پرتفولیو برای همهٔ هنرجویان رایگان است.
+                      - table [ref=f21e304]:
+                        - rowgroup [ref=f21e305]:
+                          - row [ref=f21e306]:
+                            - columnheader "تاریخ" [ref=f21e307]
+                            - columnheader "رویداد" [ref=f21e308]
+                            - columnheader "مسیر" [ref=f21e309]
+                            - columnheader "مسئول" [ref=f21e310]
+                            - columnheader "ظرفیت" [ref=f21e311]
+                            - columnheader "وضعیت" [ref=f21e312]
+                        - rowgroup [ref=f21e313]:
+                          - row [ref=f21e314]:
+                            - cell "۲۴ مرداد" [ref=f21e315]
+                            - cell "نقد پرتفولیوی پرتره ویژهٔ مسیر پرتره و استودیو — ساعت ۱۸" [ref=f21e317]:
+                              - generic [ref=f21e318]: نقد پرتفولیوی پرتره
+                              - generic [ref=f21e319]: ویژهٔ مسیر پرتره و استودیو — ساعت ۱۸
+                            - cell "پرتره و استودیو" [ref=f21e320]
+                            - cell "مهسا اورنگ" [ref=f21e322]
+                            - cell "۱۶ / ۲۰" [ref=f21e324]
+                            - cell "ثبت‌نام باز" [ref=f21e326]
+                          - row [ref=f21e328]:
+                            - cell "۶ شهریور" [ref=f21e329]
+                            - cell "کارگاه عکاسی خیابانی زنده گشت عکاسی نیمه‌روزه در بافت قدیم شهر" [ref=f21e331]:
+                              - generic [ref=f21e332]: کارگاه عکاسی خیابانی زنده
+                              - generic [ref=f21e333]: گشت عکاسی نیمه‌روزه در بافت قدیم شهر
+                            - cell "عکاسی خیابانی" [ref=f21e334]
+                            - cell "کیوان صفوی" [ref=f21e336]
+                            - cell "۴ / ۱۰" [ref=f21e338]
+                            - cell "صندلی محدود" [ref=f21e340]
+                          - row [ref=f21e342]:
+                            - cell "۲۰ شهریور" [ref=f21e343]
+                            - cell "نمایشگاه پایان‌دورهٔ پرتره خروجی چاپ‌شدهٔ ۲۰ هنرجو" [ref=f21e345]:
+                              - generic [ref=f21e346]: نمایشگاه پایان‌دورهٔ پرتره
+                              - generic [ref=f21e347]: خروجی چاپ‌شدهٔ ۲۰ هنرجو
+                            - cell "همهٔ مسیرها" [ref=f21e348]
+                            - cell "دکتر لیلا سام‌خانیان" [ref=f21e350]
+                            - cell "۰ / ۶۰" [ref=f21e352]
+                            - cell "تکمیل ظرفیت مهمان" [ref=f21e354]
+                          - row [ref=f21e356]:
+                            - cell "۳ مهر" [ref=f21e357]
+                            - cell "روز باز استودیوی نور آشنایی رایگان با نورپردازی محصول" [ref=f21e359]:
+                              - generic [ref=f21e360]: روز باز استودیوی نور
+                              - generic [ref=f21e361]: آشنایی رایگان با نورپردازی محصول
+                            - cell "عکاسی محصول" [ref=f21e362]
+                            - cell "مهسا اورنگ" [ref=f21e364]
+                            - cell "۲۰ / ۳۰" [ref=f21e366]
+                            - cell "ثبت‌نام باز" [ref=f21e368]
+                    - generic [ref=f21e373] [cursor=pointer]:
+                      - generic [ref=f21e374]:
+                        - generic [ref=f21e375]:
+                          - generic [ref=f21e376]: ۰۵ / مدرسان
+                          - heading "کسانی که هنوز با دوربین کار می‌کنند" [level=2] [ref=f21e377]
+                        - paragraph [ref=f21e378]: شش مدرس ثابت، همه شاغل حرفه‌ای عکاسی در کنار تدریس.
+                      - generic [ref=f21e379]:
+                        - article [ref=f21e380]:
+                          - generic [aria-hidden] [ref=f21e381]: ما
+                          - heading "مهسا اورنگ" [level=3] [ref=f21e382]
+                          - paragraph [ref=f21e383]: سرپرست آموزش · پرتره و استودیو
+                          - paragraph [ref=f21e384]: ده سال عکاسی پرتره و تجاری. طراح مسیر «مبانی عکاسی» آکادمی.
+                          - list [ref=f21e385]:
+                            - listitem [ref=f21e386]: ۹ دوره
+                            - listitem [ref=f21e387]: ★ ۴٫۹
+                            - listitem [ref=f21e388]: ۸۴۰ هنرجو
+                        - article [ref=f21e389]:
+                          - generic [aria-hidden] [ref=f21e390]: کص
+                          - heading "کیوان صفوی" [level=3] [ref=f21e391]
+                          - paragraph [ref=f21e392]: عکاسی خیابانی و مستند
+                          - paragraph [ref=f21e393]: عکاس مستند و برندهٔ دو جایزهٔ ملی عکس خیابانی.
+                          - list [ref=f21e394]:
+                            - listitem [ref=f21e395]: ۵ دوره
+                            - listitem [ref=f21e396]: ★ ۴٫۸
+                            - listitem [ref=f21e397]: ۳۹۰ هنرجو
+                        - article [ref=f21e398]:
+                          - generic [aria-hidden] [ref=f21e399]: لس
+                          - heading "دکتر لیلا سام‌خانیان" [level=3] [ref=f21e400]
+                          - paragraph [ref=f21e401]: عکاسی مد و ادیتوریال
+                          - paragraph [ref=f21e402]: کارگردان هنری و عکاس مد با همکاری چند مجلهٔ داخلی.
+                          - list [ref=f21e403]:
+                            - listitem [ref=f21e404]: ۶ دوره
+                            - listitem [ref=f21e405]: ★ ۴٫۹
+                            - listitem [ref=f21e406]: ۴۶۰ هنرجو
+                        - article [ref=f21e407]:
+                          - generic [aria-hidden] [ref=f21e408]: رن
+                          - heading "رامتین نصر" [level=3] [ref=f21e409]
+                          - paragraph [ref=f21e410]: عکاسی محصول و رتوش دیجیتال
+                          - paragraph [ref=f21e411]: عکاس تجاری، مسئول استودیوی نور و کارگاه‌های رتوش پیشرفته.
+                          - list [ref=f21e412]:
+                            - listitem [ref=f21e413]: ۴ دوره
+                            - listitem [ref=f21e414]: ★ ۴٫۷
+                            - listitem [ref=f21e415]: ۲۸۰ هنرجو
+                    - generic [ref=f21e421] [cursor=pointer]:
+                      - generic [ref=f21e422]:
+                        - text: اولین نشست آشنایی رایگان است
+                        - heading "پنجشنبهٔ این هفته، ساعت ۱۸، گالری آکادمی" [level=2] [ref=f21e423]
+                        - paragraph [ref=f21e424]: "هر پنجشنبه یک نشست آشنایی رایگان داریم: نیم ساعت دیدن استودیو، بعد گفت‌وگو دربارهٔ مسیر مناسب تو. بی‌نیاز به دوربین حرفه‌ای."
+                      - generic [ref=f21e425]:
+                        - link "ثبت‌نام در نشست آشنایی" [ref=f21e426]:
+                          - /url: /auth/register
+                        - link "تماس با دفتر" [ref=f21e428]:
+                          - /url: /courses
+                    - generic [ref=f21e433] [cursor=pointer]:
+                      - generic [ref=f21e434]:
+                        - generic [ref=f21e435]:
+                          - paragraph [ref=f21e436]: مهر و ماه آموز
+                          - paragraph [ref=f21e437]: آکادمی مستقل عکاسی و رسانهٔ بصری. استودیوی آموزشی با پروژهٔ واقعی و نمایشگاه سالانه.
+                        - navigation "آموزش" [ref=f21e438]:
+                          - heading "آموزش" [level=2] [ref=f21e439]
+                          - list [ref=f21e440]:
+                            - listitem [ref=f21e441]:
+                              - link "همهٔ دوره‌ها" [ref=f21e442]:
+                                - /url: /courses
+                            - listitem [ref=f21e443]:
+                              - link "بسته‌های آموزشی" [ref=f21e444]:
+                                - /url: /bundles
+                            - listitem [ref=f21e445]:
+                              - link "وبلاگ" [ref=f21e446]:
+                                - /url: /blog
+                        - navigation "حساب کاربری" [ref=f21e447]:
+                          - heading "حساب کاربری" [level=2] [ref=f21e448]
+                          - list [ref=f21e449]:
+                            - listitem [ref=f21e450]:
+                              - link "ورود" [ref=f21e451]:
+                                - /url: /auth/login
+                            - listitem [ref=f21e452]:
+                              - link "ثبت‌نام" [ref=f21e453]:
+                                - /url: /auth/register
+                            - listitem [ref=f21e454]:
+                              - link "حساب من" [ref=f21e455]:
+                                - /url: /account
+                      - generic [ref=f21e456]:
+                        - generic [ref=f21e457]: © ۱۴۰۵ مهر و ماه آموز. تمام حقوق محفوظ است.
+                        - generic [ref=f21e458]:
+                          - text: © ۱۴۰۵ · قدرت‌گرفته از
+                          - link "منتوما" [ref=f21e459]:
+                            - /url: https://mentoma.ir
+                        - region "اطلاعات هویتی آکادمی" [ref=f21e460]:
+                          - generic [ref=f21e461]:
+                            - generic [ref=f21e465]:
+                              - text: این سایت روی بستر
+                              - strong [ref=f21e466]: منتوما
+                              - text: اجرا می‌شود.
+                            - generic [ref=f21e467]:
+                              - text: "بهره‌بردار:"
+                              - strong [ref=f21e468]: مهر و ماه آموز
+                          - generic [ref=f21e469]: "+989214432309"
+                          - generic [ref=f21e471]: هویت بهره‌بردار این آکادمی در حال بررسی است.
+                          - generic [ref=f21e472]:
+                            - button "گزارش تخلف" [ref=f21e473]
+                            - text: ·
+                            - link "info@mentoma.ir" [ref=f21e474]:
+                              - /url: mailto:info@mentoma.ir
+                - region "Notifications Alt+T"
+              - button "Open Next.js Dev Tools" [ref=f21e480] [cursor=pointer]
+              - alert [ref=f21e484]
+        - paragraph [ref=f2e287]:
+          - text: © ۱۴۰۵ · قدرت‌گرفته از
+          - link "منتوما" [ref=f2e288] [cursor=pointer]:
+            - /url: http://localhost:5000
+  - region "Notifications Alt+T"

@@ -1,0 +1,128 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e6] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=f3e7]
+    - generic [ref=f3e11]:
+      - button "Open issues overlay" [ref=f3e12]:
+        - generic [ref=f3e13]:
+          - generic [aria-hidden] [ref=f3e14]: "0"
+          - generic [ref=f3e15]: "1"
+        - generic [ref=f3e16]: Issue
+      - button "Collapse issues badge" [ref=f3e17]
+  - alert [ref=f3e20]
+  - generic [ref=f3e24]:
+    - region "کد تخفیف پلن" [ref=f3e25]:
+      - paragraph [ref=f3e29]:
+        - text: "کد تخفیف پلن فعال:"
+        - button "کپی کد IRNSA" [ref=f3e30] [cursor=pointer]:
+          - generic [ref=f3e31]: IRNSA
+        - generic [ref=f3e39]: "(تخفیف کامل: ۱۰۰٪)"
+      - link "استفاده در پلن‌ها" [ref=f3e40] [cursor=pointer]:
+        - /url: /plans?voucher=IRNSA
+    - generic [ref=f3e41]:
+      - complementary [ref=f3e42]:
+        - generic [ref=f3e45]:
+          - generic [ref=f3e47]: منتوما
+          - paragraph [ref=f3e48]: پلتفرم آکادمی آنلاین
+        - button "Toggle sidebar" [ref=f3e49] [cursor=pointer]
+        - navigation [ref=f3e53]:
+          - link "داشبورد" [ref=f3e55] [cursor=pointer]:
+            - /url: /dashboard
+          - link "دوره‌ها" [ref=f3e67] [cursor=pointer]:
+            - /url: /courses
+          - link "کاربران" [ref=f3e76] [cursor=pointer]:
+            - /url: /users
+          - link "آکادمی‌های من" [ref=f3e88] [cursor=pointer]:
+            - /url: /academies
+          - button "مالی" [ref=f3e99] [cursor=pointer]
+          - link "وب‌سایت" [ref=f3e112] [cursor=pointer]:
+            - /url: /website
+          - button "رشد" [ref=f3e121] [cursor=pointer]
+          - link "تنظیمات" [ref=f3e133] [cursor=pointer]:
+            - /url: /settings
+          - link "پشتیبانی" [ref=f3e152] [cursor=pointer]:
+            - /url: /support
+      - main [ref=f3e160]:
+        - navigation [ref=f3e162]:
+          - generic [ref=f3e163]:
+            - button "تغییر آکادمی" [ref=f3e164] [cursor=pointer]:
+              - generic [ref=f3e170]:
+                - paragraph [ref=f3e171]: مهر و ماه آموز
+                - generic "فعال"
+            - button "باز کردن سایت آکادمی" [ref=f3e175] [cursor=pointer]
+            - button "استارتر" [ref=f3e181] [cursor=pointer]
+            - link "ارتقای پلن" [ref=f3e185] [cursor=pointer]:
+              - /url: /plans
+            - button "اعلان‌ها" [ref=f3e190] [cursor=pointer]:
+              - generic "۱" [ref=f3e195]
+            - button "Reza Ghorbani Reza Ghorbani" [ref=f3e197] [cursor=pointer]:
+              - img "Reza Ghorbani" [ref=f3e199]
+              - generic [ref=f3e200]: Reza Ghorbani
+        - generic [ref=f3e205]:
+          - generic [ref=f3e207]:
+            - generic [ref=f3e209]:
+              - link "بازگشت به دوره‌ها" [ref=f3e210] [cursor=pointer]:
+                - /url: /courses
+              - img "sadasdads" [ref=f3e214]
+              - generic [ref=f3e215]:
+                - heading "sadasdads" [level=1] [ref=f3e216]
+                - generic [ref=f3e217]: منتشر شده
+                - generic [ref=f3e219]: زنده
+              - generic [ref=f3e226]:
+                - link "ساخت کلاس" [ref=f3e227] [cursor=pointer]:
+                  - /url: /courses/cmuugbrja000as0lb43ww6o7p/edit?step=schedule&new=1
+                - button "لغو انتشار" [ref=f3e229] [cursor=pointer]
+                - button "اقدامات بیشتر" [ref=f3e235] [cursor=pointer]
+            - generic [ref=f3e243]:
+              - list [ref=f3e244]:
+                - listitem [ref=f3e245]:
+                  - button [ref=f3e246] [cursor=pointer]
+                - listitem [ref=f3e251]:
+                  - button [ref=f3e252] [cursor=pointer]
+                - listitem [ref=f3e257]:
+                  - button [ref=f3e258] [cursor=pointer]
+                - listitem [ref=f3e263]:
+                  - button [ref=f3e264] [cursor=pointer]
+                - listitem [ref=f3e269]:
+                  - button "۵ دسترسی" [ref=f3e270] [cursor=pointer]:
+                    - generic [ref=f3e271]: ۵
+                    - text: دسترسی
+                - listitem [ref=f3e273]:
+                  - button "۶ بازبینی و انتشار" [ref=f3e274] [cursor=pointer]:
+                    - generic [ref=f3e275]: ۶
+                    - text: بازبینی و انتشار
+              - button "ذخیره" [ref=f3e276] [cursor=pointer]
+            - generic [ref=f3e282]:
+              - generic [ref=f3e283]:
+                - generic [ref=f3e284]:
+                  - generic [ref=f3e290]:
+                    - heading "افزودن دانشجو به کلاس" [level=2] [ref=f3e291]
+                    - paragraph [ref=f3e292]: دانشجوهای آکادمی را انتخاب کنید تا بدون پرداخت در کلاس صندلی بگیرند و بتوانند وارد شوند.
+                  - button "انتخاب دانشجویان" [disabled] [ref=f3e294]
+                  - note [ref=f3e298]:
+                    - generic [ref=f3e301]: ظرفیت این کلاس پر است. برای افزودن دانشجوی جدید، ظرفیت کلاس را بیشتر کنید یا یک نفر را حذف کنید.
+                  - button "افزودن به کلاس" [disabled]
+                - generic [ref=f3e302]:
+                  - generic [ref=f3e304]:
+                    - heading "دانشجویان" [level=2] [ref=f3e305]
+                    - paragraph [ref=f3e306]: همهٔ کسانی که در این کلاس صندلی دارند.
+                  - generic [ref=f3e308]:
+                    - generic [ref=f3e310]:
+                      - paragraph [ref=f3e311]: رایان
+                      - paragraph [ref=f3e312]: "صندلی رزروشده: ۱ · فعال"
+                      - button "حذف" [ref=f3e313] [cursor=pointer]
+                    - generic [ref=f3e315]:
+                      - paragraph [ref=f3e316]: نبوی
+                      - paragraph [ref=f3e317]: "صندلی رزروشده: ۱ · فعال"
+                      - button "حذف" [ref=f3e318] [cursor=pointer]
+                    - generic [ref=f3e320]:
+                      - paragraph [ref=f3e321]: E2E
+                      - paragraph [ref=f3e322]: "صندلی رزروشده: ۱ · فعال"
+                      - button "حذف" [ref=f3e323] [cursor=pointer]
+              - generic [ref=f3e324]:
+                - button "قبلی" [ref=f3e325] [cursor=pointer]
+                - button "تایید و ادامه" [ref=f3e329] [cursor=pointer]
+          - paragraph [ref=f3e334]:
+            - text: © ۱۴۰۵ · قدرت‌گرفته از
+            - link "منتوما" [ref=f3e335] [cursor=pointer]:
+              - /url: http://localhost:5000
+  - region "Notifications Alt+T"

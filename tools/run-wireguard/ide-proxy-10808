@@ -1,0 +1,95 @@
+#!/usr/bin/env bash
+# Apply VS Code / Cursor / Claude proxy → v2rayN mixed HTTP on 10808
+# (v2rayN already chains 10808 → sweden-bypass SOCKS 18093).
+set -euo pipefail
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+STATE_DIR="${SCRIPT_DIR}/state"
+mkdir -p "$STATE_DIR"
+
+log() { printf '[%s] %s %s\n' "$(date '+%Y-%m-%d %H:%M:%S')" "$1" "$2"; }
+
+# shellcheck source=lib/ide-proxy.sh
+source "${SCRIPT_DIR}/lib/ide-proxy.sh"
+
+export PROXY_BIND="${PROXY_BIND:-127.0.0.1}"
+export PROXY_HTTP_PORT="${PROXY_HTTP_PORT:-10808}"
+export HTTP_PROXY_URL="http://${PROXY_BIND}:${PROXY_HTTP_PORT}"
+
+sync_claude_cli_env() {
+  local mode="$1"
+  python3 - "$mode" "$HTTP_PROXY_URL" <<'PY'
+import json, pathlib, sys
+mode, proxy = sys.argv[1], sys.argv[2]
+no = "localhost,127.0.0.1,::1"
+path = pathlib.Path.home() / ".claude" / "settings.json"
+data = json.loads(path.read_text()) if path.exists() else {}
+env = data.get("env") or {}
+keys = ("HTTP_PROXY","HTTPS_PROXY","ALL_PROXY","http_proxy","https_proxy","all_proxy","NO_PROXY","no_proxy")
+if mode == "clear":
+    for k in keys:
+        env.pop(k, None)
+else:
+    env.update({
+        "HTTP_PROXY": proxy, "HTTPS_PROXY": proxy, "ALL_PROXY": proxy,
+        "http_proxy": proxy, "https_proxy": proxy, "all_proxy": proxy,
+        "NO_PROXY": no, "no_proxy": no,
+    })
+data["env"] = env
+path.parent.mkdir(parents=True, exist_ok=True)
+path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
+print(f"updated {path}")
+PY
+}
+
+case "${1:-on}" in
+  on|apply)
+    if ! ss -tln | grep -q "127.0.0.1:${PROXY_HTTP_PORT}"; then
+      echo "ERROR: nothing listening on ${PROXY_BIND}:${PROXY_HTTP_PORT}"
+      echo "Start v2rayN (mixed inbound) and sweden-bypass first."
+      exit 1
+    fi
+    if ! curl -fsS --max-time 8 -x "$HTTP_PROXY_URL" https://api.ipify.org >/tmp/ide-proxy-ip; then
+      echo "ERROR: proxy ${HTTP_PROXY_URL} cannot reach internet"
+      exit 1
+    fi
+    echo "Proxy OK → exit IP $(cat /tmp/ide-proxy-ip)"
+    # Prove Anthropic accepts this path (direct Iran returns 403 Request not allowed)
+    code=$(curl -s --max-time 10 -x "$HTTP_PROXY_URL" -o /dev/null -w '%{http_code}' https://api.anthropic.com/api/hello || echo fail)
+    echo "Anthropic via proxy: HTTP ${code} (expect 200)"
+    apply_ide_sweden_proxy
+    sync_claude_cli_env apply
+    echo
+    echo "Reload VS Code / Cursor window (Developer: Reload Window), then retry Claude."
+    ;;
+  off|clear)
+    clear_ide_sweden_proxy
+    sync_claude_cli_env clear
+    echo "IDE proxy cleared. Reload the window."
+    ;;
+  status)
+    echo "Expected proxy: ${HTTP_PROXY_URL}"
+    ss -tln | grep "127.0.0.1:${PROXY_HTTP_PORT}" || echo "NOT LISTENING"
+    curl -fsS --max-time 8 -x "$HTTP_PROXY_URL" https://api.ipify.org && echo " (exit IP)" || echo "proxy probe FAILED"
+    python3 - <<'PY'
+import json, re, pathlib
+for label, rel in [("Code", ".config/Code/User/settings.json"), ("Cursor", ".config/Cursor/User/settings.json")]:
+    path = pathlib.Path.home() / rel
+    if not path.exists():
+        print(label, "missing")
+        continue
+    lines = []
+    for line in path.read_text().splitlines():
+        if line.lstrip().startswith("//"):
+            continue
+        lines.append(line)
+    cleaned = re.sub(r",(\s*[}\]])", r"\1", "\n".join(lines))
+    d = json.loads(cleaned)
+    print(f"{label}: proxy={d.get('http.proxy')!r} support={d.get('http.proxySupport')!r} claudeEnv={len(d.get('claudeCode.environmentVariables') or [])}")
+PY
+    ;;
+  *)
+    echo "Usage: $0 {on|off|status}"
+    exit 1
+    ;;
+esac

@@ -1,0 +1,143 @@
+- generic [active] [ref=f7e1]:
+  - generic [ref=f7e6] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=f7e7]
+    - generic [ref=f7e11]:
+      - button "Open issues overlay" [ref=f7e12]:
+        - generic [ref=f7e13]:
+          - generic [aria-hidden] [ref=f7e14]: "0"
+          - generic [ref=f7e15]: "1"
+        - generic [ref=f7e16]: Issue
+      - button "Collapse issues badge" [ref=f7e17]
+  - alert [ref=f7e20]
+  - generic [ref=f7e24]:
+    - region "کد تخفیف پلن" [ref=f7e25]:
+      - paragraph [ref=f7e29]:
+        - text: "کد تخفیف پلن فعال:"
+        - button "کپی کد IRNSA" [ref=f7e30] [cursor=pointer]:
+          - generic [ref=f7e31]: IRNSA
+        - generic [ref=f7e39]: "(تخفیف کامل: ۱۰۰٪)"
+      - link "استفاده در پلن‌ها" [ref=f7e40] [cursor=pointer]:
+        - /url: /plans?voucher=IRNSA
+    - generic [ref=f7e41]:
+      - complementary [ref=f7e42]:
+        - generic [ref=f7e45]:
+          - generic [ref=f7e47]: منتوما
+          - paragraph [ref=f7e48]: پلتفرم آکادمی آنلاین
+        - button "Toggle sidebar" [ref=f7e49] [cursor=pointer]
+        - navigation [ref=f7e53]:
+          - link "داشبورد" [ref=f7e55] [cursor=pointer]:
+            - /url: /dashboard
+          - link "دوره‌ها" [ref=f7e67] [cursor=pointer]:
+            - /url: /courses
+          - link "کاربران" [ref=f7e76] [cursor=pointer]:
+            - /url: /users
+          - link "آکادمی‌های من" [ref=f7e88] [cursor=pointer]:
+            - /url: /academies
+          - button "مالی" [ref=f7e99] [cursor=pointer]
+          - link "وب‌سایت" [ref=f7e112] [cursor=pointer]:
+            - /url: /website
+          - button "رشد" [ref=f7e121] [cursor=pointer]
+          - link "تنظیمات" [ref=f7e133] [cursor=pointer]:
+            - /url: /settings
+          - link "پشتیبانی" [ref=f7e152] [cursor=pointer]:
+            - /url: /support
+      - main [ref=f7e160]:
+        - navigation [ref=f7e162]:
+          - generic [ref=f7e163]:
+            - button "تغییر آکادمی" [ref=f7e164] [cursor=pointer]:
+              - generic [ref=f7e170]:
+                - paragraph [ref=f7e171]: مهر و ماه آموز
+                - generic "فعال"
+            - button "باز کردن سایت آکادمی" [ref=f7e175] [cursor=pointer]
+            - button "استارتر" [ref=f7e181] [cursor=pointer]
+            - link "ارتقای پلن" [ref=f7e185] [cursor=pointer]:
+              - /url: /plans
+            - button "اعلان‌ها" [ref=f7e190] [cursor=pointer]:
+              - generic "۱" [ref=f7e195]
+            - button "Reza Ghorbani Reza Ghorbani" [ref=f7e197] [cursor=pointer]:
+              - img "Reza Ghorbani" [ref=f7e199]
+              - generic [ref=f7e200]: Reza Ghorbani
+        - generic [ref=f7e205]:
+          - generic [ref=f7e207]:
+            - generic [ref=f7e209]:
+              - link "بازگشت به دوره‌ها" [ref=f7e210] [cursor=pointer]:
+                - /url: /courses
+              - img "sadasdads" [ref=f7e214]
+              - generic [ref=f7e215]:
+                - heading "sadasdads" [level=1] [ref=f7e216]
+                - generic [ref=f7e217]: منتشر شده
+                - generic [ref=f7e219]: زنده
+              - generic [ref=f7e226]:
+                - link "ساخت کلاس" [ref=f7e227] [cursor=pointer]:
+                  - /url: /courses/cmuugbrja000as0lb43ww6o7p/edit?step=schedule&new=1
+                - button "لغو انتشار" [ref=f7e229] [cursor=pointer]
+                - button "اقدامات بیشتر" [ref=f7e235] [cursor=pointer]
+            - generic [ref=f7e243]:
+              - list [ref=f7e244]:
+                - listitem [ref=f7e245]:
+                  - button [ref=f7e246] [cursor=pointer]
+                - listitem [ref=f7e251]:
+                  - button [ref=f7e252] [cursor=pointer]
+                - listitem [ref=f7e257]:
+                  - button "۳ نوع کلاس و قیمت" [ref=f7e258] [cursor=pointer]:
+                    - generic [ref=f7e259]: ۳
+                    - text: نوع کلاس و قیمت
+                - listitem [ref=f7e261]:
+                  - button "۴ لینک ورود به کلاس" [ref=f7e262] [cursor=pointer]:
+                    - generic [ref=f7e263]: ۴
+                    - text: لینک ورود به کلاس
+                - listitem [ref=f7e265]:
+                  - button "۵ دسترسی" [ref=f7e266] [cursor=pointer]:
+                    - generic [ref=f7e267]: ۵
+                    - text: دسترسی
+                - listitem [ref=f7e269]:
+                  - button "۶ بازبینی و انتشار" [ref=f7e270] [cursor=pointer]:
+                    - generic [ref=f7e271]: ۶
+                    - text: بازبینی و انتشار
+              - button "ذخیره" [ref=f7e272] [cursor=pointer]
+            - generic [ref=f7e278]:
+              - generic [ref=f7e279]:
+                - generic [ref=f7e280]:
+                  - generic [ref=f7e282]:
+                    - heading "این کلاس برای چند نفر است؟" [level=2] [ref=f7e283]
+                    - paragraph [ref=f7e284]: با انتخاب نوع کلاس، فقط فیلدهای قیمتِ همان نوع نمایش داده می‌شود.
+                  - radiogroup [ref=f7e285]:
+                    - radio "خصوصی برای یک دانشجو. یک قیمت برای کل دوره." [ref=f7e286] [cursor=pointer]:
+                      - generic [ref=f7e288]:
+                        - generic [ref=f7e289]: خصوصی
+                        - generic [ref=f7e291]: برای یک دانشجو. یک قیمت برای کل دوره.
+                    - radio "گروهی برای چند دانشجو. هر نفر یک صندلی می‌خرد." [checked] [ref=f7e296] [cursor=pointer]:
+                      - generic [ref=f7e298]:
+                        - generic [ref=f7e299]: گروهی
+                        - generic [ref=f7e301]: برای چند دانشجو. هر نفر یک صندلی می‌خرد.
+                - generic [ref=f7e308]:
+                  - generic [ref=f7e316]:
+                    - heading "گروهی" [level=2] [ref=f7e317]
+                    - paragraph [ref=f7e318]: قیمت هر صندلی و تعداد صندلی‌ها
+                  - generic [ref=f7e319]:
+                    - generic [ref=f7e320]:
+                      - generic [ref=f7e321]: قیمت هر صندلی*
+                      - generic [ref=f7e322]:
+                        - textbox "قیمت هر صندلی" [ref=f7e323]: ۱۰۰٬۰۰۰
+                        - generic: تومان / هر نفر
+                      - paragraph [ref=f7e324]: برای کل ۱۲ جلسه؛ یعنی حدود ۸٬۳۳۳ تومان برای هر جلسه.
+                    - generic [ref=f7e325]:
+                      - generic [ref=f7e326]: ظرفیت کلاس*
+                      - generic [ref=f7e327]:
+                        - textbox "ظرفیت کلاس" [ref=f7e328]: ۳
+                        - generic: نفر
+                      - paragraph [ref=f7e329]: حداکثر ۱۰ نفر در هر کلاس زنده.
+                  - note [ref=f7e330]:
+                    - generic [ref=f7e333]: "اگر همهٔ صندلی‌ها پر شود: ۳۰۰٬۰۰۰ تومان. همهٔ مبلغ به حساب آکادمی واریز می‌شود؛ کارمزد پلتفرم ۰٪ است."
+                - note [ref=f7e334]:
+                  - generic [ref=f7e337]:
+                    - generic [ref=f7e338]: هر کلاس در پلن شما تا ۱۰ نفر ظرفیت دارد.
+                    - text: از جای‌های کلاس خصوصی پلن، ۰ از ۶۰ پر شده است. کلاس‌های گروهیِ عمومی جایی از پلن را پر نمی‌کنند.
+              - generic [ref=f7e339]:
+                - button "قبلی" [ref=f7e340] [cursor=pointer]
+                - button "تایید و ادامه" [ref=f7e344] [cursor=pointer]
+          - paragraph [ref=f7e349]:
+            - text: © ۱۴۰۵ · قدرت‌گرفته از
+            - link "منتوما" [ref=f7e350] [cursor=pointer]:
+              - /url: http://localhost:5000
+  - region "Notifications Alt+T"

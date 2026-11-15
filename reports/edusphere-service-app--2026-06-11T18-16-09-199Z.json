@@ -1,0 +1,43 @@
+{
+  "name": "Edusphere (Service/App)",
+  "path": "edusphere/",
+  "overallScore": 26,
+  "aspects": [
+    {
+      "name": "Architecture",
+      "score": 75,
+      "status": "warning"
+    },
+    {
+      "name": "Code Quality",
+      "score": 40,
+      "status": "critical"
+    },
+    {
+      "name": "Scalability",
+      "score": 0,
+      "status": "critical"
+    },
+    {
+      "name": "Reliability",
+      "score": 25,
+      "status": "critical"
+    },
+    {
+      "name": "Integration",
+      "score": 0,
+      "status": "critical"
+    },
+    {
+      "name": "Documentation",
+      "score": 25,
+      "status": "critical"
+    },
+    {
+      "name": "Testing",
+      "score": 20,
+      "status": "critical"
+    }
+  ],
+  "timestamp": "2026-06-11T18:16:09.199Z"
+}

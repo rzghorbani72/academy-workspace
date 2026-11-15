@@ -1,0 +1,65 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - paragraph [ref=f1e3]:
+      - text: کد
+      - button "روزدختر" [ref=f1e4]
+      - text: را برای ۱۰۰٪ تخفیف هنگام پرداخت وارد کنید
+    - generic [ref=f1e10]:
+      - generic [ref=f1e12]:
+        - generic [ref=f1e13]: ۰۵
+        - generic [ref=f1e14]: ساعت
+      - generic [ref=f1e15]:
+        - generic [ref=f1e16]: ۱۲
+        - generic [ref=f1e17]: دقیقه
+      - generic [ref=f1e18]:
+        - generic [ref=f1e19]: ۴۰
+        - generic [ref=f1e20]: ثانیه
+  - generic [ref=f1e21]:
+    - paragraph [ref=f1e22]:
+      - text: کد
+      - button "SPRING25" [ref=f1e23]
+      - text: را برای ۲۵٪ تخفیف هنگام پرداخت وارد کنید
+    - generic [ref=f1e29]:
+      - generic [ref=f1e31]:
+        - generic [ref=f1e32]: ۰۳
+        - generic [ref=f1e33]: روز
+      - generic [ref=f1e34]:
+        - generic [ref=f1e35]: ۰۵
+        - generic [ref=f1e36]: ساعت
+      - generic [ref=f1e37]:
+        - generic [ref=f1e38]: ۴۲
+        - generic [ref=f1e39]: دقیقه
+      - generic [ref=f1e40]:
+        - generic [ref=f1e41]: ۰۹
+        - generic [ref=f1e42]: ثانیه
+  - generic [ref=f1e43]:
+    - paragraph [ref=f1e44]:
+      - text: "کد تخفیف پلن فعال:"
+      - button "IRNSA" [ref=f1e45]
+      - text: "(تخفیف کامل: ۱۰۰٪)"
+    - generic [ref=f1e51]:
+      - generic [ref=f1e53]:
+        - generic [ref=f1e54]: ۰۲
+        - generic [ref=f1e55]: روز
+      - generic [ref=f1e56]:
+        - generic [ref=f1e57]: ۱۱
+        - generic [ref=f1e58]: ساعت
+      - generic [ref=f1e59]:
+        - generic [ref=f1e60]: ۰۸
+        - generic [ref=f1e61]: دقیقه
+    - generic [ref=f1e62]: استفاده در پلن‌ها
+  - generic [ref=f1e64]:
+    - paragraph [ref=f1e65]:
+      - text: کد
+      - button "روزدختر" [ref=f1e66]
+      - text: را برای ۱۰۰٪ تخفیف هنگام پرداخت وارد کنید
+    - generic [ref=f1e72]:
+      - generic [ref=f1e74]:
+        - generic [ref=f1e75]: ۰۵
+        - generic [ref=f1e76]: ساعت
+      - generic [ref=f1e77]:
+        - generic [ref=f1e78]: ۱۲
+        - generic [ref=f1e79]: دقیقه
+      - generic [ref=f1e80]:
+        - generic [ref=f1e81]: ۴۰
+        - generic [ref=f1e82]: ثانیه

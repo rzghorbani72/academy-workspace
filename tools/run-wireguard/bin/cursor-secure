@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+# Launch Cursor only when secure proxy is up (fail-closed).
+set -euo pipefail
+PROXY_PORT="${PROXY_HTTP_PORT:-8080}"
+if ! ss -lntp 2>/dev/null | grep -q ":${PROXY_PORT}\\b"; then
+  echo "ERROR: Sweden proxy not listening on :${PROXY_PORT}" >&2
+  echo "Run: wg-secure-on first" >&2
+  exit 1
+fi
+export HTTP_PROXY="http://127.0.0.1:${PROXY_PORT}"
+export HTTPS_PROXY="$HTTP_PROXY"
+export ALL_PROXY="$HTTP_PROXY"
+export http_proxy="$HTTP_PROXY"
+export https_proxy="$HTTP_PROXY"
+export NO_PROXY="localhost,127.0.0.1,::1"
+exec cursor "$@"

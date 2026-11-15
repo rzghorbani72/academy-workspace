@@ -1,0 +1,86 @@
+# Grafana-managed alert rules (import via Alerting → Alert rules → Import, or provisioning).
+# Contact point: set to Telegram/email in Grafana UI. All rules query the "loki" datasource.
+apiVersion: 1
+groups:
+  - orgId: 1
+    name: academy-logs
+    folder: Academy
+    interval: 1m
+    rules:
+      - uid: error-spike
+        title: Error spike (any app)
+        condition: C
+        for: 5m
+        labels: { severity: warning }
+        annotations: { summary: 'More than 20 error logs in 5 minutes' }
+        data:
+          - refId: A
+            datasourceUid: loki
+            relativeTimeRange: { from: 300, to: 0 }
+            model: { expr: 'sum(count_over_time({level="error"}[5m]))', refId: A }
+          - refId: C
+            datasourceUid: __expr__
+            model: { type: threshold, expression: A, conditions: [{ evaluator: { type: gt, params: [20] } }], refId: C }
+
+      - uid: http-5xx-rate
+        title: HTTP 5xx rate above 2%
+        condition: C
+        for: 10m
+        labels: { severity: critical }
+        annotations: { summary: 'Backend 5xx ratio > 2% for 10 minutes' }
+        data:
+          - refId: A
+            datasourceUid: loki
+            relativeTimeRange: { from: 600, to: 0 }
+            model:
+              expr: 'sum(count_over_time({app="backend", event="Http", action="RequestCompleted"} | json | status_code >= 500 [5m])) / sum(count_over_time({app="backend", event="Http", action="RequestCompleted"}[5m]))'
+              refId: A
+          - refId: C
+            datasourceUid: __expr__
+            model: { type: threshold, expression: A, conditions: [{ evaluator: { type: gt, params: [0.02] } }], refId: C }
+
+      # One rule per background job: the absence of its heartbeat means it did not run.
+      - uid: heartbeat-token-cleanup
+        title: Heartbeat missing — TokenCleanup
+        condition: C
+        for: 0s
+        labels: { severity: warning }
+        annotations: { summary: 'TokenCleanup.FullCompleted not seen in 26h' }
+        data:
+          - refId: A
+            datasourceUid: loki
+            relativeTimeRange: { from: 93600, to: 0 }
+            model: { expr: 'absent_over_time({app="backend", event="TokenCleanup", action="FullCompleted"}[26h])', refId: A }
+          - refId: C
+            datasourceUid: __expr__
+            model: { type: threshold, expression: A, conditions: [{ evaluator: { type: gt, params: [0] } }], refId: C }
+
+      - uid: heartbeat-subscription-lifecycle
+        title: Heartbeat missing — SubscriptionLifecycle
+        condition: C
+        for: 0s
+        labels: { severity: warning }
+        annotations: { summary: 'SubscriptionLifecycle.TickCompleted not seen in 26h' }
+        data:
+          - refId: A
+            datasourceUid: loki
+            relativeTimeRange: { from: 93600, to: 0 }
+            model: { expr: 'absent_over_time({app="backend", event="SubscriptionLifecycle", action="TickCompleted"}[26h])', refId: A }
+          - refId: C
+            datasourceUid: __expr__
+            model: { type: threshold, expression: A, conditions: [{ evaluator: { type: gt, params: [0] } }], refId: C }
+
+      - uid: heartbeat-tutoring-lifecycle
+        title: Heartbeat missing — TutoringLifecycle
+        condition: C
+        for: 0s
+        labels: { severity: warning }
+        annotations: { summary: 'TutoringLifecycle.TickCompleted not seen in 26h' }
+        data:
+          - refId: A
+            datasourceUid: loki
+            relativeTimeRange: { from: 93600, to: 0 }
+            model: { expr: 'absent_over_time({app="backend", event="TutoringLifecycle", action="TickCompleted"}[26h])', refId: A }
+          - refId: C
+            datasourceUid: __expr__
+            model: { type: threshold, expression: A, conditions: [{ evaluator: { type: gt, params: [0] } }], refId: C }

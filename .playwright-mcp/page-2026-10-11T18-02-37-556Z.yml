@@ -1,0 +1,21 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - paragraph [ref=e3]:
+      - text: 🏷 کد
+      - button "روزدختر" [ref=e4]
+      - text: را برای ۱۰۰٪ تخفیف هنگام پرداخت وارد کنید
+    - generic [ref=e10]: فقط ⁦۰۵:۱۲:۴۰⁩ مانده
+  - generic [ref=e13]:
+    - paragraph [ref=e14]:
+      - text: کد
+      - button "SPRING25" [ref=e15]
+      - text: را برای ۲۵٪ تخفیف هنگام پرداخت وارد کنید
+    - generic [ref=e20]: ۳ روز و ۵ ساعت مانده
+  - generic [ref=e23]:
+    - generic [ref=e24]: ◆
+    - paragraph [ref=e25]:
+      - text: "کد تخفیف پلن فعال:"
+      - button "IRNSA" [ref=e26]
+      - text: "(تخفیف کامل: ۱۰۰٪)"
+    - generic [ref=e32]: فقط ⁦۲۳:۰۸:۱۱⁩ مانده
+    - generic [ref=e35]: استفاده در پلن‌ها

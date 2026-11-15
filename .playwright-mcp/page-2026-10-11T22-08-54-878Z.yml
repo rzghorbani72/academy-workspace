@@ -1,0 +1,310 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - region "کد تخفیف فعال" [ref=e4]:
+        - generic [ref=e5]:
+          - paragraph [ref=e6]:
+            - text: کد
+            - button "کپی کد FULL" [ref=e10] [cursor=pointer]:
+              - generic [ref=e11]: FULL
+            - text: را برای تخفیف کامل هنگام پرداخت وارد کنید
+          - generic [ref=e19]: معتبر تا ۳۰ مهر ۱۴۰۵
+      - banner [ref=e22]:
+        - generic [ref=e24]:
+          - link "مهر و ماه آموز آموزشگاه زبان" [ref=e25] [cursor=pointer]:
+            - /url: /mehr
+            - generic [ref=e26]:
+              - generic [ref=e27]: مهر و ماه آموز
+              - generic [ref=e28]: آموزشگاه زبان
+          - navigation "ناوبری اصلی" [ref=e29]:
+            - link "خانه" [ref=e30] [cursor=pointer]:
+              - /url: /mehr
+            - link "دوره‌ها" [ref=e31] [cursor=pointer]:
+              - /url: /mehr/courses
+            - link "درباره ما" [ref=e32] [cursor=pointer]:
+              - /url: /mehr/about
+            - link "تماس با ما" [ref=e33] [cursor=pointer]:
+              - /url: /mehr/contact
+          - generic [ref=e34]:
+            - link "رزرو تعیین سطح رایگان" [ref=e36] [cursor=pointer]:
+              - /url: /mehr/courses
+            - button "باز کردن اعلان‌ها" [ref=e38] [cursor=pointer]
+            - group [ref=e43]:
+              - generic "Reza Ghorbani" [ref=e44] [cursor=pointer]
+      - main [ref=e47]:
+        - generic [ref=e48]:
+          - generic [ref=e50]:
+            - generic [ref=e51]:
+              - generic [ref=e52]:
+                - heading [level=1] [ref=e53]:
+                  - text: انگلیسی را
+                  - emphasis [ref=e54]: با حرف زدن
+                  - text: یاد بگیر، نه با حفظ کردن.
+                - paragraph [ref=e55]: کلاس‌های شش‌نفره، متن هر جلسه در پنل خودت و بازخورد نوشتاری هر هفته. از سطح پایه تا آمادگی آیلتس.
+                - generic [ref=e56]:
+                  - link "رزرو تعیین سطح رایگان" [ref=e58] [cursor=pointer]:
+                    - /url: /mehr/auth/register
+                  - link "دیدن دوره‌ها" [ref=e61] [cursor=pointer]:
+                    - /url: /mehr/courses
+              - generic [ref=e63]:
+                - img [aria-hidden] [ref=e65]:
+                  - generic [ref=e66]: Listening
+                  - generic [ref=e71]: Reading
+                  - generic [ref=e76]: Writing
+                  - generic [ref=e81]: Speaking
+                - generic [ref=e88]: "هدف این ترم: آیلتس ۷"
+                - paragraph [ref=e90]: حرف زدن؛ کاری که بیشتر وقت کلاس صرفش می‌شود.
+            - generic [ref=e91]:
+              - generic [ref=e92]:
+                - paragraph [ref=e93]: از کلاس سه‌شنبه، سطح B1
+                - list [ref=e94]:
+                  - listitem [ref=e95]:
+                    - generic [ref=e96]: سارا مهربان، مدرس
+                    - generic [ref=e97]: "سه دقیقه وقت داری، بدون یادداشت: «Tell me about a decision you regret»"
+                  - listitem [ref=e98]:
+                    - generic [ref=e99]: نیلوفر، زبان‌آموز
+                    - generic [ref=e100]: I regret quitting my first job so early.
+                  - listitem [ref=e101]:
+                    - generic [ref=e102]: سارا مهربان، مدرس
+                    - generic [ref=e103]: عالی بود. حالا regret + ing را در سه جملهٔ دیگر هم به کار ببر.
+              - generic [ref=e104]:
+                - generic [ref=e106]:
+                  - generic [ref=e107]:
+                    - term [ref=e109]: شش نفر
+                    - definition [ref=e110]: ظرفیت هر کلاس، نه بیشتر
+                  - generic [ref=e111]:
+                    - term [ref=e113]: ۷۰٪ کلاس
+                    - definition [ref=e114]: وقتی که خودت حرف می‌زنی
+                  - generic [ref=e115]:
+                    - term [ref=e117]: ۲۴ ساعت
+                    - definition [ref=e118]: تا رسیدن متن جلسه به پنلت
+                  - generic [ref=e119]:
+                    - term [ref=e121]: هر هفته
+                    - definition [ref=e122]: یک یادداشت بازخورد از مدرس
+                - paragraph [ref=e123]: تعیین سطح ۲۰ دقیقه طول می‌کشد. کلاس‌ها حضوری و آنلاین برگزار می‌شوند.
+          - generic [ref=e125]:
+            - generic [ref=e126]: آیلتس آکادمیک و جنرال
+            - generic [ref=e129]: مکالمهٔ روزمره
+            - generic [ref=e132]: شش نفر در هر کلاس
+            - generic [ref=e135]: انگلیسی تجاری
+            - generic [ref=e138]: TOEFL iBT
+            - generic [ref=e141]: تلفظ آمریکایی
+            - generic [ref=e144]: مصاحبهٔ شغلی و ویزا
+            - generic [ref=e147]: انگلیسی نوجوانان
+            - generic [ref=e150]: آیلتس آکادمیک و جنرال
+            - generic [ref=e153]: مکالمهٔ روزمره
+            - generic [ref=e156]: شش نفر در هر کلاس
+            - generic [ref=e159]: انگلیسی تجاری
+            - generic [ref=e162]: TOEFL iBT
+            - generic [ref=e165]: تلفظ آمریکایی
+            - generic [ref=e168]: مصاحبهٔ شغلی و ویزا
+            - generic [ref=e171]: انگلیسی نوجوانان
+          - generic [ref=e175]:
+            - generic [ref=e176]:
+              - heading "چهار قاعده که از جلسهٔ اول حسش می‌کنی" [level=2] [ref=e177]
+              - paragraph [ref=e178]: این‌ها شعار نیستند. هر مدرس موظف است اجرایشان کند و در گزارش پایان ترم سنجیده می‌شوند.
+            - list [ref=e179]:
+              - listitem [ref=e180]:
+                - generic [ref=e181]: A
+                - generic [ref=e182]:
+                  - heading "کلاس شش‌نفره، بدون استثنا" [level=3] [ref=e183]
+                  - paragraph [ref=e184]: ظرفیت روی شش نفر قفل است. اگر نفر هفتم ثبت‌نام کند، گروه تازه باز می‌شود و صندلی اضافه نمی‌گذاریم.
+              - listitem [ref=e185]:
+                - generic [ref=e186]: B
+                - generic [ref=e187]:
+                  - heading "هر جلسه ضبط و پیاده می‌شود" [level=3] [ref=e188]
+                  - paragraph [ref=e189]: صدا و متن جلسه تا ۲۴ ساعت بعد در پنل توست و اشتباه‌های تکراری‌ات هایلایت شده‌اند.
+              - listitem [ref=e190]:
+                - generic [ref=e191]: C
+                - generic [ref=e192]:
+                  - heading "بازخورد نوشتاری هفتگی" [level=3] [ref=e193]
+                  - paragraph [ref=e194]: "هر هفته یک یادداشت کوتاه از مدرس: چه چیزی بهتر شد، سه اشتباه رایج و تمرین هفتهٔ بعد."
+              - listitem [ref=e195]:
+                - generic [ref=e196]: D
+                - generic [ref=e197]:
+                  - heading "ارتقا با آزمون شفاهی" [level=3] [ref=e198]
+                  - paragraph [ref=e199]: برای رفتن به سطح بعد، ۱۲ دقیقه با مدرس دیگری گفت‌وگو می‌کنی. نمرهٔ کتبی به‌تنهایی کافی نیست.
+          - generic [ref=e201]:
+            - generic [ref=e202]:
+              - heading "گروه‌های باز ترم پاییز" [level=2] [ref=e203]
+              - paragraph [ref=e204]: شهریهٔ هر ترم شامل کتاب دیجیتال و آزمون میان‌ترم است.
+            - generic [ref=e205]:
+              - article [ref=e206]:
+                - link "کلاس زنده sadasdads Reza Ghorbani ۱ کلاس هر صندلی از ۱۰۰,۰۰۰ تومان" [ref=e207] [cursor=pointer]:
+                  - /url: /mehr/courses/sadasdads
+                  - generic [ref=e208]: کلاس زنده
+                  - generic [ref=e212]:
+                    - heading "sadasdads" [level=3] [ref=e213]
+                    - paragraph [ref=e214]:
+                      - generic [aria-hidden] [ref=e215]: RG
+                      - text: Reza Ghorbani
+                    - paragraph [ref=e216]:
+                      - generic [ref=e217]: ۱ کلاس
+                    - generic [ref=e218]: هر صندلی از ۱۰۰,۰۰۰ تومان
+              - article [ref=e221]:
+                - link "ضبط‌شده jgjhljbhjbj Reza Ghorbani رایگان" [ref=e222] [cursor=pointer]:
+                  - /url: /mehr/courses/jgjhljbhjbj
+                  - generic [ref=e223]: ضبط‌شده
+                  - generic [ref=e226]:
+                    - heading "jgjhljbhjbj" [level=3] [ref=e227]
+                    - paragraph [ref=e228]:
+                      - generic [aria-hidden] [ref=e229]: RG
+                      - text: Reza Ghorbani
+                    - generic [ref=e230]: رایگان
+              - article [ref=e233]:
+                - link "کلاس زنده sdfasdasd Reza Ghorbani ۱ کلاس هر صندلی از ۳۰,۰۰۰ تومان" [ref=e234] [cursor=pointer]:
+                  - /url: /mehr/courses/sdfasdasd
+                  - generic [ref=e235]: کلاس زنده
+                  - generic [ref=e239]:
+                    - heading "sdfasdasd" [level=3] [ref=e240]
+                    - paragraph [ref=e241]:
+                      - generic [aria-hidden] [ref=e242]: RG
+                      - text: Reza Ghorbani
+                    - paragraph [ref=e243]:
+                      - generic [ref=e244]: ۱ کلاس
+                    - generic [ref=e245]: هر صندلی از ۳۰,۰۰۰ تومان
+            - link "همهٔ دوره‌ها" [ref=e249] [cursor=pointer]:
+              - /url: /mehr/courses
+          - generic [ref=e252]:
+            - generic [ref=e253]:
+              - heading "شش پله تا جایی که بدون فکر کردن جواب می‌دهی" [level=2] [ref=e254]
+              - paragraph [ref=e255]:
+                - generic [ref=e256]: سطح‌ها
+                - generic [ref=e257]: بر
+                - generic [ref=e258]: پایهٔ
+                - generic [ref=e259]: چارچوب
+                - generic [ref=e260]: CEFR
+                - generic [ref=e261]: هستند.
+                - generic [ref=e262]: زمان
+                - generic [ref=e263]: هر
+                - generic [ref=e264]: پله
+                - generic [ref=e265]: برای
+                - generic [ref=e266]: کسی
+                - generic [ref=e267]: است
+                - generic [ref=e268]: که
+                - generic [ref=e269]: هفته‌ای
+                - generic [ref=e270]: دو
+                - generic [ref=e271]: جلسه
+                - generic [ref=e272]: سر
+                - generic [ref=e273]: کلاس
+                - text: می‌آید.
+            - list [ref=e274]:
+              - listitem [ref=e275]:
+                - generic [ref=e276]: A1
+                - heading "شروع" [level=3] [ref=e278]
+                - paragraph [ref=e279]: معرفی خودت، خرید، عدد و ساعت.
+                - paragraph [ref=e280]: حدود ۳ ماه
+              - listitem [ref=e281]:
+                - generic [ref=e282]: A2
+                - heading "بقا" [level=3] [ref=e284]
+                - paragraph [ref=e285]: سفر، رستوران، گذشتهٔ ساده.
+                - paragraph [ref=e286]: حدود ۳ ماه
+              - listitem [ref=e287]:
+                - generic [ref=e288]: B1
+                - heading "نیمهٔ راه" [level=3] [ref=e290]
+                - paragraph [ref=e291]: بیان نظر و تجربه با کمی مکث.
+                - paragraph [ref=e292]: حدود ۴ ماه
+              - listitem [ref=e293]:
+                - generic [ref=e294]: B2
+                - heading "مستقل" [level=3] [ref=e296]
+                - paragraph [ref=e297]: بحث، جلسهٔ کاری، فیلم بدون زیرنویس.
+                - paragraph [ref=e298]: حدود ۵ ماه
+              - listitem [ref=e299]:
+                - generic [ref=e300]: C1
+                - heading "پیشرفته" [level=3] [ref=e302]
+                - paragraph [ref=e303]: ارائه، مذاکره، آزمون‌های بین‌المللی.
+                - paragraph [ref=e304]: حدود ۶ ماه
+              - listitem [ref=e305]:
+                - generic [ref=e306]: C2
+                - heading "تسلط" [level=3] [ref=e308]
+                - paragraph [ref=e309]: کارگاه‌های تخصصی و تربیت مدرس.
+                - paragraph [ref=e310]: حدود ۶ ماه
+            - generic [ref=e311]:
+              - paragraph [ref=e312]: نمی‌دانی کجای این نردبان ایستاده‌ای؟ تعیین سطح ۲۰ دقیقه است و نتیجه همان روز اعلام می‌شود.
+              - link "رزرو تعیین سطح رایگان" [ref=e313] [cursor=pointer]:
+                - /url: /mehr/auth/register
+          - generic [ref=e315]:
+            - generic [ref=e316]:
+              - heading "مدرس‌هایی که خودشان هر سال آزمون می‌دهند" [level=2] [ref=e317]
+              - paragraph [ref=e318]: همهٔ مدرس‌ها تمام‌وقت‌اند و سالی یک بار آزمون مهارت داخلی می‌دهند.
+            - generic [ref=e319]:
+              - article [ref=e320]:
+                - generic [aria-hidden] [ref=e321]: س‌م
+                - heading "سارا مهربان" [level=3] [ref=e322]
+                - paragraph [ref=e323]: مدیر آموزش، آیلتس
+                - paragraph [ref=e324]: مدرک تربیت مدرس بین‌المللی و ۱۲ سال تدریس. آزمون‌های شفاهی ارتقا با اوست.
+              - article [ref=e325]:
+                - generic [aria-hidden] [ref=e326]: ر‌ا
+                - heading "رضا امینی" [level=3] [ref=e327]
+                - paragraph [ref=e328]: مکالمه و تلفظ
+                - paragraph [ref=e329]: هشت سال تدریس مکالمه. برنامهٔ اصلاح تلفظ آموزشگاه را او نوشته است.
+              - article [ref=e330]:
+                - generic [aria-hidden] [ref=e331]: ن‌ک
+                - heading "نازنین کاظمی" [level=3] [ref=e332]
+                - paragraph [ref=e333]: انگلیسی تجاری
+                - paragraph [ref=e334]: سال‌ها در شرکت‌های بین‌المللی کار کرده و دوره‌های مصاحبهٔ شغلی را درس می‌دهد.
+              - article [ref=e335]:
+                - generic [aria-hidden] [ref=e336]: م‌ح
+                - heading "محمد حیدری" [level=3] [ref=e337]
+                - paragraph [ref=e338]: نوجوانان و پایه
+                - paragraph [ref=e339]: کارشناسی ارشد آموزش زبان و متخصص گروه سنی ۱۲ تا ۱۷ سال.
+          - generic [ref=e343]:
+            - generic [ref=e344]:
+              - heading "اول بفهم کجای نردبان ایستاده‌ای." [level=2] [ref=e345]
+              - paragraph [ref=e346]: تعیین سطح یک بخش کوتاه کتبی و یک گفت‌وگوی ۱۲ دقیقه‌ای دارد. نتیجه و کلاس پیشنهادی همان روز اعلام می‌شود.
+            - generic [ref=e347]:
+              - link "رزرو تعیین سطح رایگان" [ref=e348] [cursor=pointer]:
+                - /url: /mehr/auth/register
+              - link "تماس با آموزشگاه" [ref=e350] [cursor=pointer]:
+                - /url: /mehr/courses
+      - contentinfo [ref=e353]:
+        - generic [ref=e354]:
+          - generic [ref=e355]:
+            - generic [ref=e356]:
+              - paragraph [ref=e357]: مهر و ماه آموز
+              - paragraph [ref=e358]: آموزشگاه زبان با کلاس‌های شش‌نفره، متن هر جلسه و بازخورد نوشتاری هر هفته.
+            - navigation "آموزش" [ref=e359]:
+              - heading "آموزش" [level=2] [ref=e360]
+              - list [ref=e361]:
+                - listitem [ref=e362]:
+                  - link "همهٔ دوره‌ها" [ref=e363] [cursor=pointer]:
+                    - /url: /mehr/courses
+                - listitem [ref=e364]:
+                  - link "وبلاگ" [ref=e365] [cursor=pointer]:
+                    - /url: /mehr/blog
+            - navigation "حساب کاربری" [ref=e366]:
+              - heading "حساب کاربری" [level=2] [ref=e367]
+              - list [ref=e368]:
+                - listitem [ref=e369]:
+                  - link "ورود" [ref=e370] [cursor=pointer]:
+                    - /url: /mehr/auth/login
+                - listitem [ref=e371]:
+                  - link "ثبت‌نام" [ref=e372] [cursor=pointer]:
+                    - /url: /mehr/auth/register
+                - listitem [ref=e373]:
+                  - link "حساب من" [ref=e374] [cursor=pointer]:
+                    - /url: /mehr/account
+          - generic [ref=e375]:
+            - generic [ref=e376]: © ۱۴۰۵ مهر و ماه آموز. تمام حقوق محفوظ است.
+            - generic [ref=e377]:
+              - text: © ۱۴۰۵ · قدرت‌گرفته از
+              - link "منتوما" [ref=e378] [cursor=pointer]:
+                - /url: https://mentoma.ir
+            - region "اطلاعات هویتی آکادمی" [ref=e379]:
+              - generic [ref=e380]:
+                - generic [ref=e384]:
+                  - text: این سایت روی بستر
+                  - strong [ref=e385]: منتوما
+                  - text: اجرا می‌شود.
+                - generic [ref=e386]:
+                  - text: "بهره‌بردار:"
+                  - strong [ref=e387]: مهر و ماه آموز
+              - generic [ref=e388]: "+989214432309"
+              - generic [ref=e390]: هویت بهره‌بردار این آکادمی در حال بررسی است.
+              - generic [ref=e391]:
+                - button "گزارش تخلف" [ref=e392] [cursor=pointer]
+                - text: ·
+                - link "info@mentoma.ir" [ref=e393] [cursor=pointer]:
+                  - /url: mailto:info@mentoma.ir
+    - region "Notifications Alt+T"
+  - button "Open Next.js Dev Tools" [ref=e399] [cursor=pointer]

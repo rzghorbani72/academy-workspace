@@ -1,0 +1,24 @@
+- main [ref=f2e2]:
+  - heading "Making sure you're not a bot!" [level=1] [ref=f2e3]
+  - generic [ref=f2e4]:
+    - paragraph [ref=f2e6]: Loading...
+    - group [ref=f2e7]
+  - generic [ref=f2e9]:
+    - paragraph [ref=f2e10]:
+      - text: Protected by
+      - link "BotStopper" [ref=f2e11] [cursor=pointer]:
+        - /url: https://anubis.techaro.lol/docs/admin/botstopper
+      - text: From
+      - link "Techaro" [ref=f2e12] [cursor=pointer]:
+        - /url: https://techaro.lol
+      - text: . Made with ❤️ in 🇨🇦.
+    - paragraph [ref=f2e13]:
+      - text: Unsplash |
+      - link "Help Center" [ref=f2e14] [cursor=pointer]:
+        - /url: https://help.unsplash.com/
+      - text: "|"
+      - link "support@unsplash.com" [ref=f2e15] [cursor=pointer]:
+        - /url: mailto:support@unsplash.com
+      - text: "--"
+      - link "Imprint" [ref=f2e16] [cursor=pointer]:
+        - /url: /.within.website/x/cmd/anubis/api/imprint

@@ -1,0 +1,711 @@
+[    1434ms] [LOG] [Client Instrumentation Hook] Slow execution detected: 20ms (Note: Code download overhead is not included in this measurement) @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:683
+[    1439ms] [LOG] %c Console Ninja extension is connected to Next.js browser, background: rgb(30,30,30); color: rgb(255,213,92) see https://tinyurl.com/2vt8jxzw for more info. @ :0
+[    1459ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[    1548ms] [LOG] [HMR] connected @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[    1980ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[    1990ms] [LOG] [Fast Refresh] done in 140ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[    4656ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[    4793ms] [LOG] [Fast Refresh] done in 269ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[    5141ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[    5161ms] [LOG] [Fast Refresh] done in 121ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[   10850ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[   44993ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[   48122ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[   48606ms] [LOG] [Fast Refresh] done in 3713ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[   52324ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[   56614ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[  117958ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[  141947ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  145074ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[  146651ms] [LOG] [Fast Refresh] done in 4806ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  152375ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[  154288ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  156212ms] [LOG] [Fast Refresh] done in 1806ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  156322ms] [LOG] [Fast Refresh] done in 1806ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  159704ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[  164684ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[  170654ms] [LOG] [Fast Refresh] done in 1806ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  176367ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  178302ms] [LOG] [Fast Refresh] done in 2036ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  179476ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[  188819ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[  249443ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[  310572ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[  371600ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[  433244ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[  480451ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[11016071ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[11016080ms] [LOG] [Fast Refresh] done in 109ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[11025966ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[11026888ms] [LOG] [Fast Refresh] done in 1016ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[11027375ms] [LOG] [Fast Refresh] done in 1016ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[11030961ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[11169552ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[11170136ms] [LOG] [Fast Refresh] done in 685ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[11172654ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[15572450ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[15572714ms] [LOG] [Fast Refresh] done in 365ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[15575552ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[15575904ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[15576196ms] [LOG] [Fast Refresh] done in 392ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[15579005ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[16060834ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16063944ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[16065243ms] [LOG] [Fast Refresh] done in 4425ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16065473ms] [LOG] [Fast Refresh] done in 4425ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16067435ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16067900ms] [LOG] [Fast Refresh] done in 510ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16068095ms] [LOG] [Fast Refresh] done in 510ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16071741ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[16077813ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16078272ms] [LOG] [Fast Refresh] done in 434ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16078860ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16080642ms] [LOG] [Fast Refresh] done in 1703ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16084175ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[16097291ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16097725ms] [LOG] [Fast Refresh] done in 534ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16100393ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[16146148ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16147189ms] [LOG] [Fast Refresh] done in 1089ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16147368ms] [LOG] [Fast Refresh] done in 1089ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16150102ms] [LOG] [Fast Refresh] done in 1089ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16150910ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[16151710ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16153568ms] [LOG] [Fast Refresh] done in 1891ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16153692ms] [LOG] [Fast Refresh] done in 1891ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16157367ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[16169526ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16170563ms] [LOG] [Fast Refresh] done in 1137ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16172627ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[16504906ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16505762ms] [LOG] [Fast Refresh] done in 949ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16506068ms] [LOG] [Fast Refresh] done in 949ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16509760ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[16521702ms] [LOG] [Fast Refresh] done in 949ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16538669ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16539153ms] [LOG] [Fast Refresh] done in 420ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16540690ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16541535ms] [LOG] [Fast Refresh] done in 945ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16543791ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[16818781ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16820060ms] [LOG] [Fast Refresh] done in 1206ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16820317ms] [LOG] [Fast Refresh] done in 1206ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16822428ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16823762ms] [LOG] [Fast Refresh] done in 1248ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16827170ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[16833630ms] [LOG] [Fast Refresh] done in 1248ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16847258ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16849593ms] [ERROR] ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0 @ :0
+[16849593ms] [ERROR] ./app/globals.css
+Error: Error evaluating Node.js code
+CssSyntaxError: tailwindcss: /home/rayan/Develope/Academy/edusphere/app/globals.css:1:1: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: Unexpected end of JSON input
+    [at Input.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/node.js:166:32)]
+    [at Object.Once (/home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/@tailwindcss+postcss@4.1.17/node_modules/@tailwindcss/postcss/dist/index.js:10:6912)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/lazy-result.js:299:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts?config=[project]/postcss.config.mjs:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/global-error.tsx [Client Component Browser]
+    ./app/global-error.tsx [Server Component] @ :0
+[16849691ms] [ERROR] ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0 @ :0
+[16849691ms] [ERROR] ./app/globals.css
+Error: Error evaluating Node.js code
+CssSyntaxError: tailwindcss: /home/rayan/Develope/Academy/edusphere/app/globals.css:1:1: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: Unexpected end of JSON input
+    [at Input.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/node.js:166:32)]
+    [at Object.Once (/home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/@tailwindcss+postcss@4.1.17/node_modules/@tailwindcss/postcss/dist/index.js:10:6912)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/lazy-result.js:299:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts?config=[project]/postcss.config.mjs:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/global-error.tsx [Client Component Browser]
+    ./app/global-error.tsx [Server Component] @ :0
+[16849827ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:5000/demo-showcase?_rsc=wRjl4wZc5ePxKb7q:0
+[16849974ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:5000/demo-showcase?_rsc=wRjl4wZc5ePxKb7q:0
+[16850008ms] [ERROR] ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0 @ :0
+[16850008ms] [ERROR] ./app/globals.css
+Error: Error evaluating Node.js code
+CssSyntaxError: tailwindcss: /home/rayan/Develope/Academy/edusphere/app/globals.css:1:1: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: Unexpected end of JSON input
+    [at Input.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/node.js:166:32)]
+    [at Object.Once (/home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/@tailwindcss+postcss@4.1.17/node_modules/@tailwindcss/postcss/dist/index.js:10:6912)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/lazy-result.js:299:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts?config=[project]/postcss.config.mjs:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/global-error.tsx [Client Component Browser]
+    ./app/global-error.tsx [Server Component] @ :0
+[16850036ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16850117ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:5000/demo-showcase:0
+[16850340ms] [LOG] %c Console Ninja extension is connected to Next.js browser, background: rgb(30,30,30); color: rgb(255,213,92) see https://tinyurl.com/2vt8jxzw for more info. @ :0
+[16850366ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5000/_next/static/chunks/00lr_react-dom_1lw1_4j._.js:15094
+[16850411ms] [ERROR] Refused to execute script from 'http://localhost:5000/_next/static/development/_clientMiddlewareManifest.js' because its MIME type ('application/json') is not executable, and strict MIME type checking is enabled. @ http://localhost:5000/demo-showcase:0
+[16850428ms] Error: ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0
+
+
+    at <unknown> (Error: ./package.json:1:1)
+    at Object.getCompilationErrors (file:///home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/next@16.3.8_@babel+core@7.28.5_@opentelemetry+api@1.9.1_@playwright+test@1.60.0_@types+_d1aade98d0cfd28623bd5964b8fe2d89/node_modules/next/dist/server/dev/hot-reloader-turbopack.js:1406:55)
+    at DevBundlerService.getCompilationError (file:///home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/next@16.3.8_@babel+core@7.28.5_@opentelemetry+api@1.9.1_@playwright+test@1.60.0_@types+_d1aade98d0cfd28623bd5964b8fe2d89/node_modules/next/dist/server/lib/dev-bundler-service.js:59:55)
+    at DevServer.getCompilationError (file:///home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/next@16.3.8_@babel+core@7.28.5_@opentelemetry+api@1.9.1_@playwright+test@1.60.0_@types+_d1aade98d0cfd28623bd5964b8fe2d89/node_modules/next/dist/server/dev/next-dev-server.js:754:42)
+    at DevServer.findPageComponents (file:///home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/next@16.3.8_@babel+core@7.28.5_@opentelemetry+api@1.9.1_@playwright+test@1.60.0_@types+_d1aade98d0cfd28623bd5964b8fe2d89/node_modules/next/dist/server/dev/next-dev-server.js:724:43)
+    at async DevServer.renderErrorToResponseImpl (file:///home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/next@16.3.8_@babel+core@7.28.5_@opentelemetry+api@1.9.1_@playwright+test@1.60.0_@types+_d1aade98d0cfd28623bd5964b8fe2d89/node_modules/next/dist/server/base-server.js:1827:26)
+[16850429ms] [LOG] [HMR] connected @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_0v2gtkz._.js:768
+[16850434ms] [ERROR] ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0 @ :0
+[16850434ms] [ERROR] ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0 @ :0
+[16850435ms] [ERROR] ./app/globals.css
+Error: Error evaluating Node.js code
+CssSyntaxError: tailwindcss: /home/rayan/Develope/Academy/edusphere/app/globals.css:1:1: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: Unexpected end of JSON input
+    [at Input.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/node.js:166:32)]
+    [at Object.Once (/home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/@tailwindcss+postcss@4.1.17/node_modules/@tailwindcss/postcss/dist/index.js:10:6912)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/lazy-result.js:299:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts?config=[project]/postcss.config.mjs:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/global-error.tsx [Client Component Browser]
+    ./app/global-error.tsx [Server Component] @ :0
+[16850435ms] [ERROR] ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0 @ :0
+[16850435ms] [ERROR] ./app/globals.css
+Error: Error evaluating Node.js code
+CssSyntaxError: tailwindcss: /home/rayan/Develope/Academy/edusphere/app/globals.css:1:1: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: Unexpected end of JSON input
+    [at Input.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/node.js:166:32)]
+    [at Object.Once (/home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/@tailwindcss+postcss@4.1.17/node_modules/@tailwindcss/postcss/dist/index.js:10:6912)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/lazy-result.js:299:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts?config=[project]/postcss.config.mjs:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/global-error.tsx [Client Component Browser]
+    ./app/global-error.tsx [Server Component] @ :0
+[16850435ms] [ERROR] ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0 @ :0
+[16850435ms] [ERROR] ./app/globals.css
+Error: Error evaluating Node.js code
+CssSyntaxError: tailwindcss: /home/rayan/Develope/Academy/edusphere/app/globals.css:1:1: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: Unexpected end of JSON input
+    [at Input.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/node.js:166:32)]
+    [at Object.Once (/home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/@tailwindcss+postcss@4.1.17/node_modules/@tailwindcss/postcss/dist/index.js:10:6912)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/lazy-result.js:299:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts?config=[project]/postcss.config.mjs:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/global-error.tsx [Client Component Browser]
+    ./app/global-error.tsx [Server Component] @ :0
+[16850435ms] [ERROR] ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0 @ :0
+[16850435ms] [ERROR] ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0 @ :0
+[16850436ms] [ERROR] ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0 @ :0
+[16850436ms] [ERROR] ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0 @ :0
+[16850436ms] [ERROR] ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0 @ :0
+[16850654ms] [ERROR] ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0 @ :0
+[16850654ms] [ERROR] ./app/globals.css
+Error: Error evaluating Node.js code
+CssSyntaxError: tailwindcss: /home/rayan/Develope/Academy/edusphere/app/globals.css:1:1: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: Unexpected end of JSON input
+    [at Input.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/node.js:166:32)]
+    [at Object.Once (/home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/@tailwindcss+postcss@4.1.17/node_modules/@tailwindcss/postcss/dist/index.js:10:6912)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/lazy-result.js:299:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts?config=[project]/postcss.config.mjs:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/global-error.tsx [Client Component Browser]
+    ./app/global-error.tsx [Server Component] @ :0
+[16850656ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_0v2gtkz._.js:768
+[16850724ms] [ERROR] ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0 @ :0
+[16850725ms] [ERROR] ./app/globals.css
+Error: Error evaluating Node.js code
+CssSyntaxError: tailwindcss: /home/rayan/Develope/Academy/edusphere/app/globals.css:1:1: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: Unexpected end of JSON input
+    [at Input.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/node.js:166:32)]
+    [at Object.Once (/home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/@tailwindcss+postcss@4.1.17/node_modules/@tailwindcss/postcss/dist/index.js:10:6912)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/lazy-result.js:299:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts?config=[project]/postcss.config.mjs:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/global-error.tsx [Client Component Browser]
+    ./app/global-error.tsx [Server Component] @ :0
+[16850792ms] [ERROR] ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0 @ :0
+[16850792ms] [ERROR] ./app/globals.css
+Error: Error evaluating Node.js code
+CssSyntaxError: tailwindcss: /home/rayan/Develope/Academy/edusphere/app/globals.css:1:1: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: Unexpected end of JSON input
+    [at Input.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/node.js:166:32)]
+    [at Object.Once (/home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/@tailwindcss+postcss@4.1.17/node_modules/@tailwindcss/postcss/dist/index.js:10:6912)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/lazy-result.js:299:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts?config=[project]/postcss.config.mjs:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/global-error.tsx [Client Component Browser]
+    ./app/global-error.tsx [Server Component] @ :0
+[16850866ms] [ERROR] ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0 @ :0
+[16850866ms] [ERROR] ./app/globals.css
+Error: Error evaluating Node.js code
+CssSyntaxError: tailwindcss: /home/rayan/Develope/Academy/edusphere/app/globals.css:1:1: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: Unexpected end of JSON input
+    [at Input.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/node.js:166:32)]
+    [at Object.Once (/home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/@tailwindcss+postcss@4.1.17/node_modules/@tailwindcss/postcss/dist/index.js:10:6912)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/lazy-result.js:299:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts?config=[project]/postcss.config.mjs:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/global-error.tsx [Client Component Browser]
+    ./app/global-error.tsx [Server Component] @ :0
+[16850937ms] [ERROR] ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0 @ :0
+[16850937ms] [ERROR] ./app/globals.css
+Error: Error evaluating Node.js code
+CssSyntaxError: tailwindcss: /home/rayan/Develope/Academy/edusphere/app/globals.css:1:1: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: Unexpected end of JSON input
+    [at Input.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/node.js:166:32)]
+    [at Object.Once (/home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/@tailwindcss+postcss@4.1.17/node_modules/@tailwindcss/postcss/dist/index.js:10:6912)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/lazy-result.js:299:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts?config=[project]/postcss.config.mjs:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/global-error.tsx [Client Component Browser]
+    ./app/global-error.tsx [Server Component] @ :0
+[16851009ms] [ERROR] ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0 @ :0
+[16851009ms] [ERROR] ./app/globals.css
+Error: Error evaluating Node.js code
+CssSyntaxError: tailwindcss: /home/rayan/Develope/Academy/edusphere/app/globals.css:1:1: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: Unexpected end of JSON input
+    [at Input.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/node.js:166:32)]
+    [at Object.Once (/home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/@tailwindcss+postcss@4.1.17/node_modules/@tailwindcss/postcss/dist/index.js:10:6912)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/lazy-result.js:299:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts?config=[project]/postcss.config.mjs:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/global-error.tsx [Client Component Browser]
+    ./app/global-error.tsx [Server Component] @ :0
+[16851079ms] [ERROR] ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0 @ :0
+[16851079ms] [ERROR] ./app/globals.css
+Error: Error evaluating Node.js code
+CssSyntaxError: tailwindcss: /home/rayan/Develope/Academy/edusphere/app/globals.css:1:1: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: Unexpected end of JSON input
+    [at Input.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/node.js:166:32)]
+    [at Object.Once (/home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/@tailwindcss+postcss@4.1.17/node_modules/@tailwindcss/postcss/dist/index.js:10:6912)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/lazy-result.js:299:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts?config=[project]/postcss.config.mjs:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/global-error.tsx [Client Component Browser]
+    ./app/global-error.tsx [Server Component] @ :0
+[16851146ms] [ERROR] ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0 @ :0
+[16851146ms] [ERROR] ./app/globals.css
+Error: Error evaluating Node.js code
+CssSyntaxError: tailwindcss: /home/rayan/Develope/Academy/edusphere/app/globals.css:1:1: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: Unexpected end of JSON input
+    [at Input.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/node.js:166:32)]
+    [at Object.Once (/home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/@tailwindcss+postcss@4.1.17/node_modules/@tailwindcss/postcss/dist/index.js:10:6912)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/lazy-result.js:299:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts?config=[project]/postcss.config.mjs:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/global-error.tsx [Client Component Browser]
+    ./app/global-error.tsx [Server Component] @ :0
+[16851225ms] [ERROR] ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0 @ :0
+[16851225ms] [ERROR] ./app/globals.css
+Error: Error evaluating Node.js code
+CssSyntaxError: tailwindcss: /home/rayan/Develope/Academy/edusphere/app/globals.css:1:1: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: Unexpected end of JSON input
+    [at Input.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/node.js:166:32)]
+    [at Object.Once (/home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/@tailwindcss+postcss@4.1.17/node_modules/@tailwindcss/postcss/dist/index.js:10:6912)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/lazy-result.js:299:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts?config=[project]/postcss.config.mjs:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/global-error.tsx [Client Component Browser]
+    ./app/global-error.tsx [Server Component] @ :0
+[16851301ms] [ERROR] ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0 @ :0
+[16851301ms] [ERROR] ./app/globals.css
+Error: Error evaluating Node.js code
+CssSyntaxError: tailwindcss: /home/rayan/Develope/Academy/edusphere/app/globals.css:1:1: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: Unexpected end of JSON input
+    [at Input.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/node.js:166:32)]
+    [at Object.Once (/home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/@tailwindcss+postcss@4.1.17/node_modules/@tailwindcss/postcss/dist/index.js:10:6912)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/lazy-result.js:299:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts?config=[project]/postcss.config.mjs:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/global-error.tsx [Client Component Browser]
+    ./app/global-error.tsx [Server Component] @ :0
+[16851371ms] [ERROR] ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0 @ :0
+[16851371ms] [ERROR] ./app/globals.css
+Error: Error evaluating Node.js code
+CssSyntaxError: tailwindcss: /home/rayan/Develope/Academy/edusphere/app/globals.css:1:1: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: Unexpected end of JSON input
+    [at Input.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/node.js:166:32)]
+    [at Object.Once (/home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/@tailwindcss+postcss@4.1.17/node_modules/@tailwindcss/postcss/dist/index.js:10:6912)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/lazy-result.js:299:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts?config=[project]/postcss.config.mjs:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/global-error.tsx [Client Component Browser]
+    ./app/global-error.tsx [Server Component] @ :0
+[16851438ms] [ERROR] ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0 @ :0
+[16851438ms] [ERROR] ./app/globals.css
+Error: Error evaluating Node.js code
+CssSyntaxError: tailwindcss: /home/rayan/Develope/Academy/edusphere/app/globals.css:1:1: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: Unexpected end of JSON input
+    [at Input.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/node.js:166:32)]
+    [at Object.Once (/home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/@tailwindcss+postcss@4.1.17/node_modules/@tailwindcss/postcss/dist/index.js:10:6912)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/lazy-result.js:299:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts?config=[project]/postcss.config.mjs:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/global-error.tsx [Client Component Browser]
+    ./app/global-error.tsx [Server Component] @ :0
+[16851504ms] [ERROR] ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0 @ :0
+[16851505ms] [ERROR] ./app/globals.css
+Error: Error evaluating Node.js code
+CssSyntaxError: tailwindcss: /home/rayan/Develope/Academy/edusphere/app/globals.css:1:1: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: Unexpected end of JSON input
+    [at Input.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/node.js:166:32)]
+    [at Object.Once (/home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/@tailwindcss+postcss@4.1.17/node_modules/@tailwindcss/postcss/dist/index.js:10:6912)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/lazy-result.js:299:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts?config=[project]/postcss.config.mjs:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/global-error.tsx [Client Component Browser]
+    ./app/global-error.tsx [Server Component] @ :0
+[16851571ms] [ERROR] ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0 @ :0
+[16851571ms] [ERROR] ./app/globals.css
+Error: Error evaluating Node.js code
+CssSyntaxError: tailwindcss: /home/rayan/Develope/Academy/edusphere/app/globals.css:1:1: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: Unexpected end of JSON input
+    [at Input.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/node.js:166:32)]
+    [at Object.Once (/home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/@tailwindcss+postcss@4.1.17/node_modules/@tailwindcss/postcss/dist/index.js:10:6912)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/lazy-result.js:299:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts?config=[project]/postcss.config.mjs:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/global-error.tsx [Client Component Browser]
+    ./app/global-error.tsx [Server Component] @ :0
+[16851638ms] [ERROR] ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0 @ :0
+[16851638ms] [ERROR] ./app/globals.css
+Error: Error evaluating Node.js code
+CssSyntaxError: tailwindcss: /home/rayan/Develope/Academy/edusphere/app/globals.css:1:1: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: Unexpected end of JSON input
+    [at Input.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/node.js:166:32)]
+    [at Object.Once (/home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/@tailwindcss+postcss@4.1.17/node_modules/@tailwindcss/postcss/dist/index.js:10:6912)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/lazy-result.js:299:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts?config=[project]/postcss.config.mjs:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/global-error.tsx [Client Component Browser]
+    ./app/global-error.tsx [Server Component] @ :0
+[16851706ms] [ERROR] ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0 @ :0
+[16851706ms] [ERROR] ./app/globals.css
+Error: Error evaluating Node.js code
+CssSyntaxError: tailwindcss: /home/rayan/Develope/Academy/edusphere/app/globals.css:1:1: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: Unexpected end of JSON input
+    [at Input.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/node.js:166:32)]
+    [at Object.Once (/home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/@tailwindcss+postcss@4.1.17/node_modules/@tailwindcss/postcss/dist/index.js:10:6912)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/lazy-result.js:299:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts?config=[project]/postcss.config.mjs:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/global-error.tsx [Client Component Browser]
+    ./app/global-error.tsx [Server Component] @ :0
+[16851765ms] [ERROR] ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0 @ :0
+[16851765ms] [ERROR] ./app/globals.css
+Error: Error evaluating Node.js code
+CssSyntaxError: tailwindcss: /home/rayan/Develope/Academy/edusphere/app/globals.css:1:1: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: /home/rayan/Develope/Academy/edusphere/package.json (directory description file): SyntaxError: Unexpected end of JSON input
+    [at Input.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/node.js:166:32)]
+    [at Object.Once (/home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/@tailwindcss+postcss@4.1.17/node_modules/@tailwindcss/postcss/dist/index.js:10:6912)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:104:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/.pnpm/postcss@8.5.23/node_modules/postcss/lib/lazy-result.js:299:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts?config=[project]/postcss.config.mjs:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./app/globals.css [Client Component Browser]
+    ./app/global-error.tsx [Client Component Browser]
+    ./app/global-error.tsx [Server Component] @ :0
+[16851968ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_0v2gtkz._.js:768
+[16853320ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:5000/demo-showcase:0
+[16853369ms] [LOG] %c Console Ninja extension is connected to Next.js browser, background: rgb(30,30,30); color: rgb(255,213,92) see https://tinyurl.com/2vt8jxzw for more info. @ :0
+[16853377ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5000/_next/static/chunks/00lr_react-dom_1lw1_4j._.js:15094
+[16853406ms] [ERROR] Refused to execute script from 'http://localhost:5000/_next/static/development/_clientMiddlewareManifest.js' because its MIME type ('application/json') is not executable, and strict MIME type checking is enabled. @ http://localhost:5000/demo-showcase:0
+[16853430ms] Error: ./package.json:1:1
+Error: Error parsing package.json file
+package.json is not parseable: invalid JSON: EOF while parsing a value at line 1 column 0
+
+
+    at <unknown> (Error: ./package.json:1:1)
+    at Object.getCompilationErrors (file:///home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/next@16.3.8_@babel+core@7.28.5_@opentelemetry+api@1.9.1_@playwright+test@1.60.0_@types+_d1aade98d0cfd28623bd5964b8fe2d89/node_modules/next/dist/server/dev/hot-reloader-turbopack.js:1417:59)
+    at DevBundlerService.getCompilationError (file:///home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/next@16.3.8_@babel+core@7.28.5_@opentelemetry+api@1.9.1_@playwright+test@1.60.0_@types+_d1aade98d0cfd28623bd5964b8fe2d89/node_modules/next/dist/server/lib/dev-bundler-service.js:59:55)
+    at DevServer.getCompilationError (file:///home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/next@16.3.8_@babel+core@7.28.5_@opentelemetry+api@1.9.1_@playwright+test@1.60.0_@types+_d1aade98d0cfd28623bd5964b8fe2d89/node_modules/next/dist/server/dev/next-dev-server.js:754:42)
+    at DevServer.findPageComponents (file:///home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/next@16.3.8_@babel+core@7.28.5_@opentelemetry+api@1.9.1_@playwright+test@1.60.0_@types+_d1aade98d0cfd28623bd5964b8fe2d89/node_modules/next/dist/server/dev/next-dev-server.js:724:43)
+    at async DevServer.renderErrorToResponseImpl (file:///home/rayan/Develope/Academy/edusphere/node_modules/.pnpm/next@16.3.8_@babel+core@7.28.5_@opentelemetry+api@1.9.1_@playwright+test@1.60.0_@types+_d1aade98d0cfd28623bd5964b8fe2d89/node_modules/next/dist/server/base-server.js:1827:26)
+[16853412ms] [LOG] [HMR] connected @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_0v2gtkz._.js:768
+[16856092ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_0v2gtkz._.js:768
+[16856286ms] [LOG] [Fast Refresh] done in 142ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_0v2gtkz._.js:768
+[16857188ms] [LOG] [Client Instrumentation Hook] Slow execution detected: 17ms (Note: Code download overhead is not included in this measurement) @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:683
+[16857190ms] [LOG] %c Console Ninja extension is connected to Next.js browser, background: rgb(30,30,30); color: rgb(255,213,92) see https://tinyurl.com/2vt8jxzw for more info. @ :0
+[16857201ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16857272ms] [LOG] [HMR] connected @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16858231ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16858399ms] [LOG] [Fast Refresh] done in 269ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16863057ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[16866297ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16867465ms] [LOG] [Fast Refresh] done in 1262ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16867682ms] [LOG] [Fast Refresh] done in 1262ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16871761ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[16879137ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16882247ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[16882427ms] [LOG] [Fast Refresh] done in 3122ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16885943ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[16889792ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[16892476ms] [LOG] [Fast Refresh] done in 3122ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16910396ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16910803ms] [LOG] [Fast Refresh] done in 438ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16910955ms] [LOG] [Fast Refresh] done in 438ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16914263ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[16918775ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[16929900ms] [LOG] [Fast Refresh] done in 438ms @ http://localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[16980417ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[17041347ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[17102505ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[17163513ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0
+[17213892ms] [WARNING] The resource http://localhost:5000/error/missing-page.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:5000/demo-showcase:0

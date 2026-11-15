@@ -1,0 +1,130 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - banner [ref=e5]:
+        - generic [ref=e6]:
+          - link "منتوما م" [ref=e7] [cursor=pointer]:
+            - /url: /e2e-fixtures
+            - generic [ref=e8]: منتوما
+            - generic [ref=e9]: م
+          - navigation [ref=e11]:
+            - link "خانه" [ref=e12] [cursor=pointer]:
+              - /url: /e2e-fixtures
+            - link "دوره‌ها" [ref=e13] [cursor=pointer]:
+              - /url: /e2e-fixtures/courses
+            - link "نقشه راه" [ref=e14] [cursor=pointer]:
+              - /url: /e2e-fixtures/roadmap
+            - link "درباره آکادمی" [ref=e15] [cursor=pointer]:
+              - /url: /e2e-fixtures/about
+            - link "تماس با ما" [ref=e16] [cursor=pointer]:
+              - /url: /e2e-fixtures/account/support?new=1
+          - link "ورود / ثبت‌نام" [ref=e18] [cursor=pointer]:
+            - /url: /e2e-fixtures/auth/login
+      - main [ref=e19]:
+        - generic [ref=e21]:
+          - heading "E2E Live Course" [level=1] [ref=e22]
+          - generic [ref=e23]:
+            - main [ref=e24]:
+              - generic [ref=e25]:
+                - generic [ref=e26]: در حال برگزاری
+                - button "حالت تئاتر" [ref=e27] [cursor=pointer]
+              - generic [ref=e33]:
+                - generic [ref=e34]:
+                  - heading "E2E live session" [level=2] [ref=e42]
+                  - paragraph [ref=e43]: ۲۴ مهر ۱۴۰۵ · ۱۸:۲۹ – ۱۹:۲۹
+                  - link "ورود به جلسهٔ زنده" [ref=e44] [cursor=pointer]:
+                    - /url: https://www.skyroom.online/ch/e2e/room/t/e2e-token/l/fa
+                - generic [ref=e49]:
+                  - generic [ref=e50]:
+                    - generic [ref=e51]: پیوند منتوما میت
+                    - button "کپی پیوند" [ref=e56] [cursor=pointer]
+                    - link "باز کردن ویدیو در زبانهٔ تازه" [ref=e61] [cursor=pointer]:
+                      - /url: https://www.skyroom.online/ch/e2e/room/t/e2e-token/l/fa
+                  - paragraph [ref=e66]: ویدیو را می‌توانید در زبانهٔ دیگر باز کنید. گفت‌وگوی کلاس در همین صفحهٔ منتوما می‌ماند تا ذخیره شود.
+              - generic [ref=e67]:
+                - tablist [ref=e68]:
+                  - tab "تکالیف" [ref=e69] [cursor=pointer]
+                  - tab "بعد از کلاس" [ref=e73] [cursor=pointer]
+                  - tab "سرفصل‌ها" [ref=e77] [cursor=pointer]
+                  - tab "جلسات" [selected] [ref=e81] [cursor=pointer]
+                - list [ref=e87]:
+                  - listitem [ref=e88]:
+                    - button "E2E past session ۱۶ مهر ۱۴۰۵، ۱۸:۳۹ · برگزار شد" [ref=e89] [cursor=pointer]:
+                      - generic [ref=e94]:
+                        - generic [ref=e95]: E2E past session
+                        - generic [ref=e97]: ۱۶ مهر ۱۴۰۵، ۱۸:۳۹ · برگزار شد
+                  - listitem [ref=e98]:
+                    - button "E2E live session در حال برگزاری ۲۴ مهر ۱۴۰۵، ۱۸:۲۹ · در حال برگزاری" [ref=e99] [cursor=pointer]:
+                      - generic [ref=e107]:
+                        - generic [ref=e108]:
+                          - generic [ref=e109]: E2E live session
+                          - generic [ref=e110]: در حال برگزاری
+                        - generic [ref=e111]: ۲۴ مهر ۱۴۰۵، ۱۸:۲۹ · در حال برگزاری
+            - complementary [ref=e112]:
+              - generic [ref=e113]:
+                - heading "برنامهٔ جلسات" [level=2] [ref=e114]
+                - generic [ref=e115]: ۳/۱۲
+              - list [ref=e116]:
+                - listitem [ref=e117]:
+                  - button "E2E past session ۱۶ مهر ۱۴۰۵، ۱۸:۳۹" [ref=e118] [cursor=pointer]:
+                    - generic [ref=e123]:
+                      - generic [ref=e124]: E2E past session
+                      - generic [ref=e126]: ۱۶ مهر ۱۴۰۵، ۱۸:۳۹
+                - listitem [ref=e127]:
+                  - button "E2E live session در حال برگزاری ۲۴ مهر ۱۴۰۵، ۱۸:۲۹" [ref=e128] [cursor=pointer]:
+                    - generic [ref=e136]:
+                      - generic [ref=e137]:
+                        - generic [ref=e138]: E2E live session
+                        - generic [ref=e139]: در حال برگزاری
+                      - generic [ref=e140]: ۲۴ مهر ۱۴۰۵، ۱۸:۲۹
+      - contentinfo [ref=e142]:
+        - generic [ref=e143]:
+          - generic [ref=e144]:
+            - generic [ref=e145]:
+              - generic [ref=e146]: ES
+              - paragraph [ref=e148]: منتوما
+            - paragraph [ref=e149]: سیستم‌عاملِ آکادمی — ثبت‌نام دانشجو، مدیریت معلم‌ها و برگزاری کلاس‌های زنده، همه از یک سایت اختصاصی. مهارت‌های خود را با درس‌های منتخب، مسیرهای راهنما و راهنمایی از متخصصان توسعه دهید.
+            - paragraph [ref=e150]: © 2026 منتوما. تمام حقوق محفوظ است.
+            - generic [ref=e151]:
+              - text: © ۱۴۰۵ · قدرت‌گرفته از
+              - link "منتوما" [ref=e152] [cursor=pointer]:
+                - /url: https://mentoma.ir
+          - generic [ref=e153]:
+            - generic [ref=e154]:
+              - paragraph [ref=e155]: محصول
+              - list [ref=e156]:
+                - listitem [ref=e157]:
+                  - link "دوره‌ها" [ref=e158] [cursor=pointer]:
+                    - /url: /courses
+                - listitem [ref=e159]:
+                  - link "نقشه راه" [ref=e160] [cursor=pointer]:
+                    - /url: /roadmap
+            - generic [ref=e161]:
+              - paragraph [ref=e162]: شرکت
+              - list [ref=e163]:
+                - listitem [ref=e164]:
+                  - link "درباره" [ref=e165] [cursor=pointer]:
+                    - /url: /about
+                - listitem [ref=e166]:
+                  - link "وبلاگ" [ref=e167] [cursor=pointer]:
+                    - /url: /blog
+                - listitem [ref=e168]:
+                  - link "تماس" [ref=e169] [cursor=pointer]:
+                    - /url: /contact
+            - generic [ref=e170]:
+              - paragraph [ref=e171]: پشتیبانی
+              - list [ref=e172]:
+                - listitem [ref=e173]:
+                  - link "مرکز راهنمایی" [ref=e174] [cursor=pointer]:
+                    - /url: /account/support
+                - listitem [ref=e175]:
+                  - link "قوانین" [ref=e176] [cursor=pointer]:
+                    - /url: /terms
+                - listitem [ref=e177]:
+                  - link "سیاست حریم خصوصی" [ref=e178] [cursor=pointer]:
+                    - /url: /privacy
+                - listitem [ref=e179]:
+                  - link "قوانین بازگشت وجه" [ref=e180] [cursor=pointer]:
+                    - /url: /refund
+    - region "Notifications Alt+T"
+  - button "Open Next.js Dev Tools" [ref=e186] [cursor=pointer]

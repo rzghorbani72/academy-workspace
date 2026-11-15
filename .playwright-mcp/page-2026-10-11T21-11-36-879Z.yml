@@ -1,0 +1,37 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - main [ref=f1e4]:
+      - generic [ref=f1e9]:
+        - generic [ref=f1e10]:
+          - generic [ref=f1e11]:
+            - heading [level=1] [ref=f1e12]:
+              - text: قاب را
+              - emphasis [ref=f1e13]: رنگی
+              - text: ببین.
+            - paragraph [ref=f1e14]: "از نور و ترکیب‌بندی تا ادیت و روایت تصویری: دوره‌های عملی عکاسی با پروژهٔ واقعی و نمایشگاه پایان‌دوره."
+            - generic [ref=f1e15]:
+              - link "مشاهدهٔ دوره‌ها" [ref=f1e17] [cursor=pointer]:
+                - /url: /courses
+              - link "ساخت حساب کاربری" [ref=f1e20] [cursor=pointer]:
+                - /url: /auth/register
+          - paragraph [ref=f1e29]:
+            - generic [ref=f1e30]: آکادمی عکاسی و رسانهٔ بصری
+            - text: نمونه‌کارهای هنرجویان آکادمی
+        - generic [ref=f1e32]:
+          - generic [ref=f1e33]:
+            - term [ref=f1e34]: ۵ مسیر عکاسی
+            - definition [ref=f1e35]: از پرتره تا محصول
+          - generic [ref=f1e36]:
+            - term [ref=f1e37]:
+              - text: ۱۴
+              - generic [ref=f1e38]: نفر
+              - text: سقف هر گروه
+            - definition [ref=f1e39]: تا نقد به همه برسد
+          - generic [ref=f1e40]:
+            - term [ref=f1e41]: نمایشگاه پایان هر دوره
+            - definition [ref=f1e42]: در گالری خود آکادمی
+          - generic [ref=f1e43]:
+            - term [ref=f1e44]: هر هفته نقد رودررو
+            - definition [ref=f1e45]: روی کار همان هفته
+    - region "Notifications Alt+T"
+  - button "Open Next.js Dev Tools" [ref=f1e51] [cursor=pointer]

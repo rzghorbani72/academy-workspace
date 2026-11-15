@@ -1,0 +1,122 @@
+- generic [active] [ref=f8e1]:
+  - generic [ref=f8e2]:
+    - main [ref=f8e4]:
+      - generic [ref=f8e5]:
+        - generic [ref=f8e8]:
+          - link "صفحه اصلی" [ref=f8e9] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f8e10]: منتوما
+          - button "منوی صفحه" [ref=f8e13] [cursor=pointer]
+        - main [ref=f8e18]:
+          - generic [ref=f8e20]:
+            - generic [ref=f8e21]:
+              - generic [ref=f8e22]:
+                - generic [ref=f8e23]:
+                  - heading "سریع‌ترین راه رسیدن به ما، ثبت تیکت است" [level=1] [ref=f8e24]
+                  - paragraph [ref=f8e25]: پیامت مستقیم به تیم پشتیبانی منتوما می‌رسد و پاسخ را به ایمیلت می‌فرستیم. معمولاً کمتر از یک روز کاری.
+                - generic [ref=f8e26]:
+                  - heading "ثبت تیکت پشتیبانی" [level=2] [ref=f8e27]
+                  - paragraph [ref=f8e28]: فرم را پر کن؛ پاسخ را به همین ایمیل می‌فرستیم.
+                  - group "موضوع تیکت" [ref=f8e30]:
+                    - generic [ref=f8e32]:
+                      - generic [ref=f8e33] [cursor=pointer]:
+                        - radio "مشکل فنی" [checked] [ref=f8e34]
+                        - generic [ref=f8e35]: مشکل فنی
+                      - generic [ref=f8e36] [cursor=pointer]:
+                        - radio "پلن و صورتحساب" [ref=f8e37]
+                        - generic [ref=f8e38]: پلن و صورتحساب
+                      - generic [ref=f8e39] [cursor=pointer]:
+                        - radio "پرداخت" [ref=f8e40]
+                        - generic [ref=f8e41]: پرداخت
+                      - generic [ref=f8e42] [cursor=pointer]:
+                        - radio "دسترسی به دوره" [ref=f8e43]
+                        - generic [ref=f8e44]: دسترسی به دوره
+                      - generic [ref=f8e45] [cursor=pointer]:
+                        - radio "کلاس آنلاین (زنده)" [ref=f8e46]
+                        - generic [ref=f8e47]: کلاس آنلاین (زنده)
+                      - generic [ref=f8e48] [cursor=pointer]:
+                        - radio "محتوا" [ref=f8e49]
+                        - generic [ref=f8e50]: محتوا
+                      - generic [ref=f8e51] [cursor=pointer]:
+                        - radio "سایر موارد" [ref=f8e52]
+                        - generic [ref=f8e53]: سایر موارد
+                  - generic [ref=f8e54]:
+                    - generic [ref=f8e55]:
+                      - generic [ref=f8e56]: نام و نام خانوادگی
+                      - textbox "نام و نام خانوادگی" [ref=f8e57]:
+                        - /placeholder: نام شما
+                    - generic [ref=f8e58]:
+                      - generic [ref=f8e59]: ایمیل
+                      - textbox "ایمیل" [ref=f8e60]:
+                        - /placeholder: you@email.com
+                    - generic [ref=f8e62]:
+                      - generic [ref=f8e63]: شماره تماس (اختیاری)
+                      - textbox "شماره تماس (اختیاری)" [ref=f8e64]:
+                        - /placeholder: ۰۹۱۲۳۴۵۶۷۸۹
+                    - generic [ref=f8e66]:
+                      - generic [ref=f8e67]: عنوان
+                      - textbox "عنوان" [ref=f8e68]:
+                        - /placeholder: در یک جمله بگو موضوع چیست
+                    - generic [ref=f8e70]:
+                      - generic [ref=f8e71]: شرح درخواست
+                      - textbox "شرح درخواست" [ref=f8e72]:
+                        - /placeholder: "هرچه دقیق‌تر بنویسی، سریع‌تر حل می‌شود: چه کاری کردی، چه انتظاری داشتی، چه دیدی."
+                  - button "ثبت تیکت" [ref=f8e73] [cursor=pointer]
+              - generic [ref=f8e77]:
+                - paragraph [ref=f8e78]: قبلاً حساب داری؟
+                - paragraph [ref=f8e79]: اگر مدیر یا مدرس آکادمی هستی، از پنل مدیریت تیکت بده؛ اگر دانشجویی، از حساب کاربری‌ات. آنجا تاریخچه‌ی تیکت‌ها و پاسخ‌ها را هم می‌بینی.
+                - generic [ref=f8e80]:
+                  - link "ثبت تیکت در پنل مدیریت" [ref=f8e81] [cursor=pointer]:
+                    - /url: http://localhost:4000/support
+                  - link "ثبت تیکت در حساب کاربری" [ref=f8e82] [cursor=pointer]:
+                    - /url: /account/support
+            - region [ref=f8e84]:
+              - heading "راه‌های دیگر ارتباط" [level=2] [ref=f8e85]
+              - generic [ref=f8e86]:
+                - link "ایمیل info@mentoma.ir برای درخواست‌های عمومی، همکاری و فروش" [ref=f8e87] [cursor=pointer]:
+                  - /url: mailto:info@mentoma.ir
+                  - generic [ref=f8e92]:
+                    - generic [ref=f8e93]: ایمیل
+                    - generic [ref=f8e94]: info@mentoma.ir
+                    - generic [ref=f8e95]: برای درخواست‌های عمومی، همکاری و فروش
+                - link "تلفن ۰۹۲۱۴۴۳۲۳۰۹ فقط برای موارد فوری و گزارش اختلال — درخواست‌های عادی را تیکت کن" [ref=f8e99] [cursor=pointer]:
+                  - /url: tel:+989214432309
+                  - generic [ref=f8e103]:
+                    - generic [ref=f8e104]: تلفن
+                    - generic [ref=f8e105]: ۰۹۲۱۴۴۳۲۳۰۹
+                    - generic [ref=f8e106]: فقط برای موارد فوری و گزارش اختلال — درخواست‌های عادی را تیکت کن
+        - generic [ref=f8e113]:
+          - generic [ref=f8e114]:
+            - generic [ref=f8e115]:
+              - generic [ref=f8e116]: منتوما
+              - paragraph [ref=f8e118]: سایت، دوره، دانشجو، فروش و کلاس آنلاین؛ آکادمی‌ات را از یک پنل بچرخان.
+              - generic [ref=f8e119]:
+                - link [ref=f8e121] [cursor=pointer]:
+                  - /url: https://trustseal.enamad.ir/?id=7370484&Code=JQB9S5hD9i2hI9kLvZiyE3UH0Znbj14F
+                  - img "نماد اعتماد الکترونیکی" [ref=f8e122]
+                - generic [ref=f8e123]: مجوز رسمی
+            - navigation [ref=f8e124]:
+              - link "محصول" [ref=f8e125] [cursor=pointer]:
+                - /url: /#site
+              - link "قیمت‌ها" [ref=f8e126] [cursor=pointer]:
+                - /url: /pricing
+              - link "سؤالات متداول" [ref=f8e127] [cursor=pointer]:
+                - /url: /#faq
+              - link "وبلاگ" [ref=f8e128] [cursor=pointer]:
+                - /url: /blog
+              - link "قوانین و حریم خصوصی" [ref=f8e129] [cursor=pointer]:
+                - /url: /terms
+              - link "تماس" [ref=f8e130] [cursor=pointer]:
+                - /url: /contact
+              - link "ورود" [ref=f8e131] [cursor=pointer]:
+                - /url: http://localhost:4000/login
+          - generic [ref=f8e132]:
+            - generic [ref=f8e133]: ساخته‌شده با ❤ برای مدرس‌ها و آموزشگاه‌ها
+            - generic [ref=f8e134]: © ۱۴۰۴ منتوما
+        - generic [ref=f8e135]:
+          - generic [ref=f8e136]: ۱۴ روز رایگانبدون کارت بانکی
+          - link "آکادمی‌ات را رایگان بساز" [ref=f8e137] [cursor=pointer]:
+            - /url: http://localhost:4000/register
+    - region "Notifications Alt+T"
+  - button "Open Next.js Dev Tools" [ref=f8e144] [cursor=pointer]
+  - alert [ref=f8e148]

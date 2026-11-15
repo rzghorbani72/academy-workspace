@@ -1,0 +1,43 @@
+- generic [ref=f4e43]:
+  - banner [ref=f4e44]:
+    - generic [ref=f4e45]:
+      - link [ref=f4e46] [cursor=pointer]:
+        - /url: javascript:void(0)
+        - img "owner logo" [ref=f4e47]
+      - link "mentoma" [ref=f4e49] [cursor=pointer]:
+        - /url: javascript:void(0)
+      - generic [ref=f4e50]: ":"
+      - generic [ref=f4e51]: کلاس آزمایشی منتوما
+    - generic "زمان سپری شده" [ref=f4e53]: 01:00
+  - generic [ref=f4e57]:
+    - generic [ref=f4e58]:
+      - button [ref=f4e61]
+      - generic [ref=f4e64]:
+        - button "کاربران" [ref=f4e65]
+        - button "پیام‌ها" [ref=f4e68]
+      - generic [ref=f4e72]:
+        - button "خروجی صدا" [ref=f4e73]
+        - button "فایل‌ها" [ref=f4e76]
+        - button "بالا بردن دست" [ref=f4e79]
+    - generic [ref=f4e83]:
+      - generic [ref=f4e84]:
+        - generic [ref=f4e85]:
+          - generic [ref=f4e86]: کاربران
+          - generic [ref=f4e88]: "2"
+        - generic [ref=f4e94]:
+          - generic "معلم آزمایشی" [ref=f4e101]
+          - generic "دانشجو آزمایشی" [ref=f4e109] [cursor=pointer]
+      - generic [ref=f4e111]:
+        - generic [ref=f4e112]:
+          - button [ref=f4e115]
+          - generic [ref=f4e118]: پیام‌ها
+        - generic [ref=f4e124]:
+          - generic [ref=f4e129]:
+            - generic [ref=f4e130]: معلم آزمایشی
+            - generic [ref=f4e131]: سلام کلاس - تست منتوما
+          - generic [ref=f4e133]:
+            - generic [ref=f4e134]: پیام خود را وارد کنید
+            - button [ref=f4e136]
+            - button [ref=f4e140]
+  - link "© اسکای‌روم®" [ref=f4e145] [cursor=pointer]:
+    - /url: https://www.skyroom.online/

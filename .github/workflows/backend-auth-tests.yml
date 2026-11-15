@@ -1,0 +1,73 @@
+name: Backend Auth Tests
+
+on:
+  push:
+    paths:
+      - 'Backend/**'
+      - '.github/workflows/backend-auth-tests.yml'
+  pull_request:
+    paths:
+      - 'Backend/**'
+      - '.github/workflows/backend-auth-tests.yml'
+
+defaults:
+  run:
+    working-directory: Backend
+
+jobs:
+  unit:
+    name: Unit tests (auth)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+          cache-dependency-path: Backend/pnpm-lock.yaml
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm prisma generate
+      - run: pnpm test:auth
+
+  e2e:
+    name: E2E tests (auth) + real Postgres
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: skillforge_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+    env:
+      # NODE_ENV=development keeps the CSRF dev-bypass on so the auth e2e flows
+      # (which post without a CSRF token) behave as they do locally.
+      NODE_ENV: development
+      DATABASE_URL: postgresql://postgres:postgres@localhost:5432/skillforge_test
+      JWT_SECRET: ci-test-secret
+      JWT_EXPIRES_IN: 1h
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+          cache-dependency-path: Backend/pnpm-lock.yaml
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm prisma generate
+      - run: pnpm prisma migrate deploy
+      - run: pnpm prisma db seed # upserts the Role rows the e2e suite needs
+      - run: pnpm test:e2e:auth

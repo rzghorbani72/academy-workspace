@@ -1,0 +1,15 @@
+# Server config for Debian VPS (82.115.8.126)
+# Install on VPS as: /etc/wireguard/wg0.conf
+#
+# Replace eth0 if your NIC name differs (check: ip -o route get 1.1.1.1)
+
+[Interface]
+Address = 10.8.0.1/24
+ListenPort = 443
+PrivateKey = PASTE_server_private.key_HERE
+PostUp = iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE
+PostDown = iptables -t nat -D POSTROUTING -o eth0 -j MASQUERADE
+
+[Peer]
+PublicKey = PASTE_client_public.key_HERE
+AllowedIPs = 10.8.0.2/32

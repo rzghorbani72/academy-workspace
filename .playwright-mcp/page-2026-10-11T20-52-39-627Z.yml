@@ -1,0 +1,136 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e6] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=f1e7]
+    - generic [ref=f1e15]:
+      - button "Open issues overlay" [ref=f1e16]:
+        - generic [ref=f1e17]:
+          - generic [aria-hidden] [ref=f1e18]: "0"
+          - generic [ref=f1e19]: "1"
+        - generic [ref=f1e20]: Issue
+      - button "Collapse issues badge" [ref=f1e21]
+  - alert [ref=f1e11]
+  - generic [ref=f1e24]:
+    - region "کد تخفیف پلن" [ref=f1e25]:
+      - paragraph [ref=f1e29]:
+        - text: "کد تخفیف پلن فعال:"
+        - button "کپی کد IRNSA" [ref=f1e30] [cursor=pointer]:
+          - generic [ref=f1e31]: IRNSA
+        - generic [ref=f1e39]: "(تخفیف کامل: ۱۰۰٪)"
+      - link "استفاده در پلن‌ها" [ref=f1e40] [cursor=pointer]:
+        - /url: /plans?voucher=IRNSA
+    - generic [ref=f1e41]:
+      - complementary [ref=f1e42]:
+        - generic [ref=f1e45]:
+          - generic [ref=f1e47]: منتوما
+          - paragraph [ref=f1e48]: پلتفرم آکادمی آنلاین
+        - button "Toggle sidebar" [ref=f1e49] [cursor=pointer]
+        - navigation [ref=f1e53]:
+          - link "داشبورد" [ref=f1e55] [cursor=pointer]:
+            - /url: /dashboard
+          - link "دوره‌ها" [ref=f1e67] [cursor=pointer]:
+            - /url: /courses
+          - link "کاربران" [ref=f1e76] [cursor=pointer]:
+            - /url: /users
+          - link "آکادمی‌های من" [ref=f1e88] [cursor=pointer]:
+            - /url: /academies
+          - button "مالی" [ref=f1e99] [cursor=pointer]
+          - link "وب‌سایت" [ref=f1e112] [cursor=pointer]:
+            - /url: /website
+          - button "رشد" [ref=f1e121] [cursor=pointer]
+          - link "تنظیمات" [ref=f1e133] [cursor=pointer]:
+            - /url: /settings
+          - link "پشتیبانی" [ref=f1e152] [cursor=pointer]:
+            - /url: /support
+      - main [ref=f1e160]:
+        - navigation [ref=f1e162]:
+          - generic [ref=f1e163]:
+            - button "تغییر آکادمی" [ref=f1e164] [cursor=pointer]:
+              - generic [ref=f1e170]:
+                - paragraph [ref=f1e171]: مهر و ماه آموز
+                - generic "فعال"
+            - button "باز کردن سایت آکادمی" [ref=f1e175] [cursor=pointer]
+            - button "استارتر" [ref=f1e181] [cursor=pointer]
+            - link "ارتقای پلن" [ref=f1e185] [cursor=pointer]:
+              - /url: /plans
+            - button "اعلان‌ها" [ref=f1e190] [cursor=pointer]:
+              - generic "۱" [ref=f1e195]
+            - button "Reza Ghorbani Reza Ghorbani" [ref=f1e197] [cursor=pointer]:
+              - img "Reza Ghorbani" [ref=f1e199]
+              - generic [ref=f1e200]: Reza Ghorbani
+        - generic [ref=f1e205]:
+          - generic [ref=f1e207]:
+            - generic [ref=f1e209]:
+              - generic [ref=f1e210]: محتوا
+              - heading "دوره‌ها" [level=1] [ref=f1e211]
+              - paragraph [ref=f1e212]: مدیریت تمام دوره‌های آکادمی، فصل‌ها و درس‌ها
+            - generic [ref=f1e213]:
+              - button "همه" [ref=f1e215] [cursor=pointer]
+              - generic [ref=f1e216]:
+                - textbox "جستجو در دوره‌ها…" [ref=f1e218]
+                - generic [ref=f1e219]:
+                  - button [ref=f1e220] [cursor=pointer]
+                  - button [ref=f1e226] [cursor=pointer]
+            - generic [ref=f1e228]:
+              - generic [ref=f1e229] [cursor=pointer]:
+                - img "sadasdads" [ref=f1e231]
+                - generic [ref=f1e232]:
+                  - generic [ref=f1e233]: sadasdads
+                  - generic [ref=f1e234]:
+                    - generic [ref=f1e235]: R
+                    - generic [ref=f1e236]: Reza Ghorbani
+                  - generic [ref=f1e237]:
+                    - generic [ref=f1e238]:
+                      - generic [ref=f1e239]:
+                        - generic [ref=f1e240]: دانشجو
+                        - generic [ref=f1e246]: ۴
+                      - generic [ref=f1e247]:
+                        - generic [ref=f1e248]: قیمت هر صندلی
+                        - generic [ref=f1e249]:
+                          - generic [ref=f1e250]: ۱۰۰٬۰۰۰
+                          - generic [ref=f1e251]: تومان
+                    - generic [ref=f1e252]:
+                      - button "لغو انتشار" [ref=f1e253]
+                      - button "ویرایش" [ref=f1e259]
+                      - button "حذف" [ref=f1e263]
+              - generic [ref=f1e272] [cursor=pointer]:
+                - generic [ref=f1e273]: jgjhljbhjbj
+                - generic [ref=f1e274]:
+                  - generic [ref=f1e275]: R
+                  - generic [ref=f1e276]: Reza Ghorbani
+                - generic [ref=f1e277]:
+                  - generic [ref=f1e278]:
+                    - generic [ref=f1e279]:
+                      - generic [ref=f1e280]: دانشجو
+                      - generic [ref=f1e286]: ۱
+                    - generic [ref=f1e287]:
+                      - generic [ref=f1e288]: قیمت
+                      - generic [ref=f1e289]: رایگان
+                  - generic [ref=f1e291]:
+                    - button "لغو انتشار" [ref=f1e292]
+                    - button "ویرایش" [ref=f1e298]
+                    - button "حذف" [ref=f1e302]
+              - generic [ref=f1e311] [cursor=pointer]:
+                - generic [ref=f1e312]: sdfasdasd
+                - generic [ref=f1e313]:
+                  - generic [ref=f1e314]: R
+                  - generic [ref=f1e315]: Reza Ghorbani
+                - generic [ref=f1e316]:
+                  - generic [ref=f1e317]:
+                    - generic [ref=f1e318]:
+                      - generic [ref=f1e319]: دانشجو
+                      - generic [ref=f1e325]: ۸
+                    - generic [ref=f1e326]:
+                      - generic [ref=f1e327]: قیمت هر صندلی
+                      - generic [ref=f1e328]:
+                        - generic [ref=f1e329]: ۳۰٬۰۰۰
+                        - generic [ref=f1e330]: تومان
+                  - generic [ref=f1e331]:
+                    - button "لغو انتشار" [ref=f1e332]
+                    - button "ویرایش" [ref=f1e338]
+                    - button "حذف" [ref=f1e342]
+              - button "دوره جدید" [ref=f1e346] [cursor=pointer]
+          - paragraph [ref=f1e352]:
+            - text: © ۱۴۰۵ · قدرت‌گرفته از
+            - link "منتوما" [ref=f1e353] [cursor=pointer]:
+              - /url: http://localhost:5000
+  - region "Notifications Alt+T"

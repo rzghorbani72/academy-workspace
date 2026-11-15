@@ -1,0 +1,84 @@
+[     236ms] [LOG] [Client Instrumentation Hook] Slow execution detected: 19ms (Note: Code download overhead is not included in this measurement) @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:682
+[     241ms] [LOG] %c Console Ninja extension is connected to Next.js browser, background: rgb(30,30,30); color: rgb(255,213,92) see https://tinyurl.com/2vt8jxzw for more info. @ :0
+[     269ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[     326ms] [LOG] [HMR] connected @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[     399ms] [ERROR] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). @ :0
+[     435ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://localhost:4000/fa/v1/auth/me:0
+[     476ms] [LOG] {"event":"Auth","action":"AccessTokenExpired","level":"info","ts":"2026-10-12T09:00:02.984Z","app":"panel","env":"development","release":"dev"} @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[     544ms] [LOG] {"event":"Auth","action":"TokenRefreshed","level":"info","ts":"2026-10-12T09:00:03.061Z","app":"panel","env":"development","release":"dev"} @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[     849ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[     860ms] [LOG] [Fast Refresh] done in 111ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[   30714ms] [LOG] %c Console Ninja extension is connected to Next.js browser, background: rgb(30,30,30); color: rgb(255,213,92) see https://tinyurl.com/2vt8jxzw for more info. @ :0
+[   30724ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[   30760ms] [LOG] [HMR] connected @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[   30856ms] [ERROR] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). @ :0
+[   31877ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[   32452ms] [LOG] [Fast Refresh] done in 675ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[   32713ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[   33778ms] [LOG] [Fast Refresh] done in 1167ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[   42486ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[   42680ms] [LOG] [Fast Refresh] done in 295ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[   42903ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[   44076ms] [LOG] [Fast Refresh] done in 1274ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[   44277ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[   44464ms] [LOG] [Fast Refresh] done in 288ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[   91249ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://localhost:4000/fa/v1/notifications/unread-count:0
+[   91254ms] [LOG] {"event":"Auth","action":"AccessTokenExpired","level":"info","ts":"2026-10-12T09:01:33.767Z","app":"panel","env":"development","release":"dev","user_id":"cmsgs0xph0002snlb14fksraa","academy_id":"cmsgs0xor0001snlbhd10y10h","role":"MANAGER"} @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[   91337ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://localhost:4000/fa/v1/auth/refresh:0
+[   91337ms] [WARNING] {"event":"Auth","action":"TokenRefreshRejected","level":"warn","ts":"2026-10-12T09:01:33.854Z","app":"panel","env":"development","release":"dev","user_id":"cmsgs0xph0002snlb14fksraa","academy_id":"cmsgs0xor0001snlbhd10y10h","role":"MANAGER","status_code":401} @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[   91340ms] [ERROR] {"event":"Api","action":"RequestFailed","level":"error","ts":"2026-10-12T09:01:33.856Z","app":"panel","env":"development","release":"dev","user_id":"cmsgs0xph0002snlb14fksraa","academy_id":"cmsgs0xor0001snlbhd10y10h","role":"MANAGER","error_name":"ApiResponseError","error_message":"Session has been terminated","error_stack":"ApiResponseError: Session has been terminated\n    at ApiClient.request (http://localhost:4000/_next/static/chunks/lib_156dh86._.js:447:38)\n    at async ApiClient.getUnreadNotificationCount (http://localhost:4000/_next/static/chunks/lib_156dh86._.js:1164:176)\n    at async refreshCount (http://localhost:4000/_next/static/chunks/components_0j495xq._.js:4821:27)"} @ :0
+[   91634ms] [LOG] %c Console Ninja extension is connected to Next.js browser, background: rgb(30,30,30); color: rgb(255,213,92) see https://tinyurl.com/2vt8jxzw for more info. @ :0
+[   91649ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[   91673ms] [LOG] [HMR] connected @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[   91706ms] [ERROR] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). @ :0
+[   91721ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://localhost:4000/fa/v1/auth/me:0
+[   91743ms] [LOG] {"event":"Auth","action":"AccessTokenExpired","level":"info","ts":"2026-10-12T09:01:34.257Z","app":"panel","env":"development","release":"dev"} @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[   91779ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://localhost:4000/fa/v1/auth/refresh:0
+[   91780ms] [WARNING] {"event":"Auth","action":"TokenRefreshRejected","level":"warn","ts":"2026-10-12T09:01:34.297Z","app":"panel","env":"development","release":"dev","status_code":401} @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[   91782ms] [ERROR] {"event":"Api","action":"RequestFailed","level":"error","ts":"2026-10-12T09:01:34.298Z","app":"panel","env":"development","release":"dev","error_name":"ApiResponseError","error_message":"No authentication token provided","error_stack":"ApiResponseError: No authentication token provided\n    at ApiClient.request (http://localhost:4000/_next/static/chunks/_1ez576w._.js:3839:27)"} @ :0
+[  130629ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  131086ms] [LOG] [Fast Refresh] done in 557ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  131318ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  132507ms] [LOG] [Fast Refresh] done in 1290ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  132703ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  133069ms] [LOG] [Fast Refresh] done in 466ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  134185ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  134276ms] [LOG] [Fast Refresh] done in 190ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  136193ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  136222ms] [LOG] [Fast Refresh] done in 128ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  143071ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  145351ms] [LOG] [Fast Refresh] done in 2380ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  151330ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  151674ms] [LOG] [Fast Refresh] done in 445ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  152996ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  153445ms] [LOG] [Fast Refresh] done in 549ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  447503ms] [LOG] %c Console Ninja extension is connected to Next.js browser, background: rgb(30,30,30); color: rgb(255,213,92) see https://tinyurl.com/2vt8jxzw for more info. @ :0
+[  447519ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  447577ms] [LOG] [HMR] connected @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  447665ms] [ERROR] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). @ :0
+[  448365ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  448716ms] [LOG] [Fast Refresh] done in 494ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  448898ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  449633ms] [LOG] [Fast Refresh] done in 835ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  449837ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  450237ms] [LOG] [Fast Refresh] done in 501ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  507962ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://localhost:4000/fa/v1/notifications/unread-count:0
+[  507965ms] [LOG] {"event":"Auth","action":"AccessTokenExpired","level":"info","ts":"2026-10-12T09:08:30.481Z","app":"panel","env":"development","release":"dev","user_id":"cmsgs0xph0002snlb14fksraa","academy_id":"cmsgs0xor0001snlbhd10y10h","role":"MANAGER"} @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  508010ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://localhost:4000/fa/v1/auth/refresh:0
+[  508011ms] [WARNING] {"event":"Auth","action":"TokenRefreshRejected","level":"warn","ts":"2026-10-12T09:08:30.529Z","app":"panel","env":"development","release":"dev","user_id":"cmsgs0xph0002snlb14fksraa","academy_id":"cmsgs0xor0001snlbhd10y10h","role":"MANAGER","status_code":401} @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  508017ms] [ERROR] {"event":"Api","action":"RequestFailed","level":"error","ts":"2026-10-12T09:08:30.533Z","app":"panel","env":"development","release":"dev","user_id":"cmsgs0xph0002snlb14fksraa","academy_id":"cmsgs0xor0001snlbhd10y10h","role":"MANAGER","error_name":"ApiResponseError","error_message":"Session has been terminated","error_stack":"ApiResponseError: Session has been terminated\n    at ApiClient.request (http://localhost:4000/_next/static/chunks/lib_156dh86._.js:447:38)\n    at async ApiClient.getUnreadNotificationCount (http://localhost:4000/_next/static/chunks/lib_156dh86._.js:1164:176)\n    at async refreshCount (http://localhost:4000/_next/static/chunks/components_0j495xq._.js:4821:27)"} @ :0
+[  508272ms] [LOG] %c Console Ninja extension is connected to Next.js browser, background: rgb(30,30,30); color: rgb(255,213,92) see https://tinyurl.com/2vt8jxzw for more info. @ :0
+[  508284ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  508311ms] [LOG] [HMR] connected @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  508349ms] [ERROR] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). @ :0
+[  508367ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://localhost:4000/fa/v1/auth/me:0
+[  508375ms] [LOG] {"event":"Auth","action":"AccessTokenExpired","level":"info","ts":"2026-10-12T09:08:30.891Z","app":"panel","env":"development","release":"dev"} @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  508396ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://localhost:4000/fa/v1/auth/refresh:0
+[  508397ms] [WARNING] {"event":"Auth","action":"TokenRefreshRejected","level":"warn","ts":"2026-10-12T09:08:30.914Z","app":"panel","env":"development","release":"dev","status_code":401} @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  508400ms] [ERROR] {"event":"Api","action":"RequestFailed","level":"error","ts":"2026-10-12T09:08:30.915Z","app":"panel","env":"development","release":"dev","error_name":"ApiResponseError","error_message":"No authentication token provided","error_stack":"ApiResponseError: No authentication token provided\n    at ApiClient.request (http://localhost:4000/_next/static/chunks/_1ez576w._.js:3839:27)"} @ :0
+[  516630ms] [LOG] %c Console Ninja extension is connected to Next.js browser, background: rgb(30,30,30); color: rgb(255,213,92) see https://tinyurl.com/2vt8jxzw for more info. @ :0
+[  516637ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  516656ms] [LOG] [HMR] connected @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  516745ms] [ERROR] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). @ :0
+[  517800ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  519143ms] [LOG] [Fast Refresh] done in 1444ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787

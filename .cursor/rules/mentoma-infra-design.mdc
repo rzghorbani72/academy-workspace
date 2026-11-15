@@ -1,0 +1,31 @@
+---
+description: Mentoma production infra, DNS, and design direction from Claude export
+alwaysApply: true
+---
+
+# Mentoma Infrastructure & Design (persistent)
+
+## Production domains & routing
+
+- Official production domains: **mentoma.ir** and **mentoma.ir** (both owned; configure DNS/SSL for each).
+- Academy subdomains: `*.mentoma.ir` and/or `*.mentoma.ir` (e.g. `apple.mentoma.ir`).
+- **Hamravesh apps**: `web-academy.darkube.ir` (public site), `api-academy.darkube.ir` (API), `panel-academy.darkube.ir` (admin).
+- **Cloudflare DNS** (registrar NS → Cloudflare) — mirror on both domains:
+  - `@` / `www` → web app
+  - `api` → backend
+  - `dashboard` → admin panel
+  - `*.mentoma.ir` / `*.mentoma.ir` → web app (wildcard academy subdomains; **Proxy OFF** for wildcard SSL via ACME DNS challenge)
+- Block reserved subdomains at **app level**: `www`, `api`, `dashboard` — users cannot register academies with these slugs.
+
+## Design & brand direction
+
+- Position as **Academy Operating System** — authoritative, structured, infrastructure feel (not classroom-cute).
+- Marketing site: premium SaaS, Studyflow-inspired scroll storytelling; RTL Persian + English.
+- Template niches reference: Studyflow, Udemy, Masterclass, Skillshare, Domestika, CodeWithMosh — each template should feel like a real site with sample images in preview.
+- Logo: geometric/systematic mark; Latin **Mentoma** + Persian **منتوما**; favicon-safe at 32×32.
+- Competitor palette research baseline: Thinkific (~#3A1F3E plum, ~#F5EFE6, yellow ~#F5C23E), Teachable, Podia, Circle — always meet WCAG AA; support light/dark tokens.
+
+## Security & Iran market
+
+- All solutions must be production-ready: tenant isolation, server-side auth, no secrets in repo.
+- Consider Iran-specific constraints: local payment rails, SMS, RTL, manual subscription renewal UX.

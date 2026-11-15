@@ -1,0 +1,35 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "edusphere/app/globals.css"
+        ],
+        "createdAt": "2026-10-12T22:27:05.345Z",
+        "reason": "Existing named theme utility .text-gradient-theme; not part of the discount banner close button."
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "edusphere/app/globals.css"
+        ],
+        "createdAt": "2026-10-12T22:27:05.368Z",
+        "reason": "Prose blockquote quote rule (border-inline-start), not a card side accent. Pre-existing, untouched by the banner close button."
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "AdminPanel/components/legal/legal-document-page.tsx"
+        ],
+        "createdAt": "2026-10-14T11:15:47.863Z",
+        "reason": "Pre-existing blockquote rule (border-s-4) for quoted legal text, not a card accent. Left as designed."
+      }
+    ]
+  }
+}

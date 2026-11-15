@@ -1,0 +1,55 @@
+#!/usr/bin/env bash
+# wg-vpn — WireGuard Sweden VPN with kill switch and/or local proxy ports
+set -euo pipefail
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+# shellcheck source=lib/wg-vpn-lib.sh
+source "${SCRIPT_DIR}/lib/wg-vpn-lib.sh"
+
+usage() {
+  cat <<EOF
+Usage: $(basename "$0") <command>
+
+Commands:
+  connect            Full-tunnel + kill switch (whole system → Sweden)
+  disconnect         Stop full-tunnel
+  secure-connect     PROXY + kill switch (VS Code/Claude — NO IP leak)
+  secure-disconnect  Stop secure mode
+  proxy-connect      PROXY only, no kill switch (company VPN OK)
+  proxy-disconnect   Stop proxy-only
+  status / my-ip / proxy-env / proxy-info / recover / doctor
+
+Modes (one at a time):
+  wg-on / wg-off                 full system + kill switch
+  wg-secure-on / wg-secure-off   proxy + kill switch (for VS Code/Claude)
+  wg-proxy-on / wg-proxy-off     proxy only (company VPN OK)
+
+VS Code / Claude (zero leak):
+  wg-secure-on
+  # restart VS Code, Cursor, Claude
+  my-ip                          # must show sweden via proxy
+  # or: code-secure / cursor-secure / claude-secure
+EOF
+}
+
+main() {
+  local cmd="${1:-}"
+  case "$cmd" in
+    connect)           cmd_connect ;;
+    disconnect)        cmd_disconnect ;;
+    secure-connect)    cmd_secure_connect ;;
+    secure-disconnect) cmd_secure_disconnect ;;
+    proxy-connect)     cmd_proxy_connect ;;
+    proxy-disconnect)  cmd_proxy_disconnect ;;
+    status)            cmd_status ;;
+    my-ip)             cmd_my_ip ;;
+    proxy-env)         cmd_proxy_env ;;
+    proxy-info)       cmd_proxy_info ;;
+    recover)           cmd_recover ;;
+    doctor)            cmd_doctor ;;
+    -h|--help|help|"") usage; [[ -n "$cmd" ]] || exit 1 ;;
+    *) die "Unknown command: $cmd"; usage ;;
+  esac
+}
+
+main "$@"

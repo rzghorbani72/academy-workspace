@@ -1,0 +1,17 @@
+# Client config for Ubuntu → Sweden VPS
+# Copy to: sudo cp examples/wg0.conf.example /etc/wireguard/wg0.conf
+# Then replace the PASTE_* placeholders with real keys.
+#
+# IMPORTANT: Do NOT put iptables/nft kill-switch rules in PostUp/PostDown.
+# wg-vpn owns the kill switch and strips these hooks at runtime.
+
+[Interface]
+PrivateKey = PASTE_client_private.key_HERE
+Address = 10.8.0.2/24
+DNS = 1.1.1.1, 1.0.0.1
+
+[Peer]
+PublicKey = PASTE_server_public.key_HERE
+Endpoint = 82.115.8.126:443
+AllowedIPs = 0.0.0.0/0, ::/0
+PersistentKeepalive = 25

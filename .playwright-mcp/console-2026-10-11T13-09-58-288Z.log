@@ -1,0 +1,76 @@
+[     574ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[     611ms] [LOG] [HMR] connected @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[     768ms] [ERROR] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>
+      <RedirectBoundary>
+        <RedirectErrorBoundary router={{...}}>
+          <InnerLayoutRouter url="/contact?t..." tree={[...]} params={{}} cacheNode={{rsc:{...}, ...}} ...>
+            <SegmentViewNode type="page" pagePath="(platform)...">
+              <SegmentTrieNode>
+              <ContactPage>
+                <AcademyContactView>
+                  <AcademyStaticPageView>
+                    <main className="mx-auto w-...">
+                      <h1>
+                      ...
+                        <ContactComposer slug="demo-showcase" options={[...]} initialRecipientId="cmt4hzfsc0...">
+                          <div className="grid gap-1...">
+                            <div>
+                            <div className="rounded-(-...">
+                              <ContactMessageForm form={{...}} recipientName="سارا محمدی">
+                                <form onSubmit={function submit} className="grid gap-5">
+                                  <div>
+                                  <div>
+                                  <Field>
+                                  <Field>
+                                  <Field id="contact-body" label="متن پیام">
+                                    <div className="grid gap-1.5">
+                                      <_c>
+                                      <_c id="contact-body" required={true} minLength={2} maxLength={5000} rows={6} ...>
+                                        <textarea
+                                          ref={null}
+                                          minLength={2}
+                                          className="placeholder:text-muted flex min-h-28 w-full rounded-xl border bor..."
+                                          style={{
++                                           backgroundColor: "var(--theme-background)"
++                                           color: "var(--theme-foreground)"
+-                                           color: "var(--theme-foreground)"
++                                           caretColor: "var(--theme-foreground)"
+-                                           background-color: "var(--theme-background)"
+-                                           caret-color: "transparent"
+                                          }}
+                                          id="contact-body"
+                                          required={true}
+                                          maxLength={5000}
+                                          rows={6}
+                                          placeholder="سؤال یا درخواستتان را بنویسید…"
+                                          value=""
+                                          onChange={function onChange}
+                                        >
+                                  <input
+                                    type="text"
+                                    name="website"
+                                    tabIndex={-1}
+                                    autoComplete="off"
+                                    aria-hidden={true}
+                                    className="hidden"
+                                    value=""
+                                    onChange={function onChange}
+-                                   style={{caret-color:"transparent"}}
+                                  >
+                                  ...
+            ...
+          ...
+ @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:1064

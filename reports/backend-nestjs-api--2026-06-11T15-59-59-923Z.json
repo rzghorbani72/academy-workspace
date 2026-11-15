@@ -1,0 +1,43 @@
+{
+  "name": "Backend (NestJS API)",
+  "path": "Backend/",
+  "overallScore": 75,
+  "aspects": [
+    {
+      "name": "Security",
+      "score": 83,
+      "status": "ready"
+    },
+    {
+      "name": "Data Reliability",
+      "score": 100,
+      "status": "ready"
+    },
+    {
+      "name": "Uptime",
+      "score": 80,
+      "status": "ready"
+    },
+    {
+      "name": "Payments",
+      "score": 80,
+      "status": "ready"
+    },
+    {
+      "name": "Support",
+      "score": 75,
+      "status": "warning"
+    },
+    {
+      "name": "Code Quality",
+      "score": 56,
+      "status": "critical"
+    },
+    {
+      "name": "Testing",
+      "score": 50,
+      "status": "critical"
+    }
+  ],
+  "timestamp": "2026-06-11T15:59:59.923Z"
+}

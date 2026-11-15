@@ -1,0 +1,59 @@
+# Front-door nginx for STAGE "dev" (Hamravesh c11). Prod twin: router-nginx.prod.yaml (c13).
+# Only the 3 upstream lines and the map hostnames differ between the two files.
+# Academies live on *.dev.mentoma.ir (edusphere NEXT_PUBLIC_ACADEMY_DOMAIN=dev.mentoma.ir).
+configmap:
+    configmapItems:
+        nginx-router:
+            path: /etc/nginx/conf.d/default.conf
+            subPath: default.conf
+            value:
+                default.conf: |-
+                    upstream backend { server dev-api-academy.rzghorbani72.svc:3000; }
+                    upstream panel   { server dev-panel.rzghorbani72.svc:4000; }
+                    upstream web     { server dev-web.rzghorbani72.svc:5000; }
+
+                    map $host $app {
+                        api.dev.mentoma.ir    backend;
+                        panel.dev.mentoma.ir  panel;
+                        admin.dev.mentoma.ir  panel;
+                        default               web;
+                    }
+
+                    # TLS ends at the Hamravesh ingress, so keep the browser's https instead of nginx's http.
+                    map $http_x_forwarded_proto $forwarded_proto {
+                        ""       $scheme;
+                        default  $http_x_forwarded_proto;
+                    }
+
+                    # Real client IP from the ingress (TrafficLog, rate limits). Cluster-internal ranges only.
+                    set_real_ip_from 10.0.0.0/8;
+                    set_real_ip_from 172.16.0.0/12;
+                    real_ip_header X-Forwarded-For;
+                    real_ip_recursive on;
+
+                    server {
+                        listen 80 default_server;
+                        server_name _;
+                        client_max_body_size 100M;
+
+                        location = /nginx-health { return 200 "ok"; }
+
+                        error_page 413 = @413_json;
+                        location @413_json {
+                            default_type application/json;
+                            return 413 '{"statusCode":413,"code":"PAYLOAD_TOO_LARGE","message":"The uploaded file is larger than allowed. Please compress it or choose a smaller file and try again."}';
+                        }
+
+                        location / {
+                            proxy_pass http://$app;
+                            proxy_http_version 1.1;
+                            proxy_set_header Host $host;
+                            proxy_set_header X-Real-IP $remote_addr;
+                            proxy_set_header X-Forwarded-For $remote_addr;
+                            proxy_set_header X-Forwarded-Proto $forwarded_proto;
+                            proxy_set_header Connection "";
+                            proxy_connect_timeout 75s;
+                            proxy_read_timeout 300s;
+                            proxy_send_timeout 300s;
+                        }
+                    }

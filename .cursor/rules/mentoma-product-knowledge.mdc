@@ -1,0 +1,43 @@
+---
+description: Mentoma product decisions from Claude export — enrollment, templates, admin, payments
+alwaysApply: true
+---
+
+# Mentoma Product Knowledge (persistent)
+
+Source: Claude data export. Read with `project-context.md` for business constraints.
+
+## Enrollment & access model
+
+- **One-time** purchase per course, **subscription** (3/6/12 months) for tagged courses, and **bundles** (one-time package).
+- Enrollment choice (one-time vs subscription) belongs on the **course page**, not the marketing homepage hero.
+- **Live classes**: teacher sets class times + meeting links (Zoom/Meet); students reserve a slot; teachers grant lesson access per student/group or on a schedule tied to class times.
+
+## Admin panel — dual mode
+
+- **Platform Admin**: no academy selected on login; can switch into any academy's panel OR stay in admin mode for platform-wide data (public templates, gross payments).
+- **Academy Manager**: consumes platform templates; scoped to their academy.
+
+## Template system
+
+- **Admin** creates/overrides master templates (explicit Save). **Manager** gets an auto-customized copy with tokens: `{{academy_name}}`, `{{logo_url}}`, `{{primary_color}}`, `{{tagline}}` (Manager save auto after first confirmation).
+- Fullscreen template editor: live preview at real viewport scale; collapsible sidebars; instant updates.
+- Managers can **mix sections** across templates (one hero, one footer — header top, footer bottom); **dedicated templates** per academy (not visible to others).
+- Empty-data UX: fixed containers (e.g. 4-card hero) must not break when fewer courses exist; allow size tweaks inside the container.
+- Section cards must render **live HTML previews** (iframe `srcDoc` or Shadow DOM) — no style bleed.
+- API split: Admin `PATCH /templates/:id`; Manager `POST /templates/:id/copy`.
+
+## Payments (architecture — phase 2 ready)
+
+- Abstract **`PaymentProvider`** now — do not couple to one PSP.
+- **EU/global**: Stripe Connect Express. **MENA**: Paymob, Tap, PayTabs, Checkout.com.
+- v1 Iran: PayPing/Zarinpal only; subscriptions are **initiated renewals**, not auto-charged.
+- Payout v1: manager-level connected account; manual/internal teacher splits. Multi-destination automated splits = v2.
+
+## Commission (validated)
+
+- **Starter**: 8% commission. **Growth / Pro**: no commission. Do not redesign pricing without a critical reason.
+
+## Seeds & first deploy
+
+- Initial migration must seed enums, realistic sample data (academies, courses, seasons, lessons, articles), and **public templates** in DB from day one.

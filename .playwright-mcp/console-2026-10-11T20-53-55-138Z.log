@@ -1,0 +1,95 @@
+[     248ms] [LOG] %c Console Ninja extension is connected to Next.js browser, background: rgb(30,30,30); color: rgb(255,213,92) see https://tinyurl.com/2vt8jxzw for more info. @ :0
+[     256ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[     292ms] [LOG] [HMR] connected @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[     460ms] [ERROR] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). @ :0
+[    1093ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[    1737ms] [LOG] [Fast Refresh] done in 779ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[    1938ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[    2556ms] [LOG] [Fast Refresh] done in 719ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[   19965ms] [WARNING] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[   20313ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[   20365ms] [LOG] [Fast Refresh] done in 153ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[   22879ms] [WARNING] Image with src "/v1/images/fetch-image-by-id/cmuugbpak0008s0lbit9qlxsc" has a "loader" property that does not implement width. Please implement it or use the "unoptimized" property instead.
+Read more: https://nextjs.org/docs/messages/next-image-missing-loader-width @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[   23522ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[   23535ms] [LOG] [Fast Refresh] done in 113ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[   28893ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[   28935ms] [LOG] [Fast Refresh] done in 271ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[   99239ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[   99281ms] [LOG] [Fast Refresh] done in 142ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  161200ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  161382ms] [LOG] [Fast Refresh] done in 154ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  185145ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  185572ms] [LOG] [Fast Refresh] done in 312ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  197994ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  198412ms] [WARNING] [Fast Refresh] performing full reload
+
+Fast Refresh will perform a full reload when you edit a file that's imported by modules outside of the React rendering tree.
+You might have a file which exports a React component but also exports a value that is imported by a non-React component file.
+Consider migrating the non-React component export to a separate file and importing it into both files.
+
+It is also possible the parent component of the component you edited is a class component, which disables Fast Refresh.
+Fast Refresh requires at least one parent function component in your React tree. @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  198517ms] [LOG] [Fast Refresh] done in 518ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  198524ms] [LOG] [Fast Refresh] done in 625ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  198554ms] [LOG] [Fast Refresh] done in 625ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  198639ms] [LOG] [Fast Refresh] done in 625ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  198782ms] [LOG] [Fast Refresh] done in 625ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  198857ms] [LOG] [Fast Refresh] done in 625ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  199358ms] [LOG] [Client Instrumentation Hook] Slow execution detected: 24ms (Note: Code download overhead is not included in this measurement) @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:682
+[  199376ms] [LOG] %c Console Ninja extension is connected to Next.js browser, background: rgb(30,30,30); color: rgb(255,213,92) see https://tinyurl.com/2vt8jxzw for more info. @ :0
+[  199401ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  199496ms] [LOG] [HMR] connected @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  199775ms] [ERROR] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). @ :0
+[  199855ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  199970ms] [LOG] [Fast Refresh] done in 214ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  200840ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  201083ms] [WARNING] Image with src "/v1/images/fetch-image-by-id/cmuugbpak0008s0lbit9qlxsc" has a "loader" property that does not implement width. Please implement it or use the "unoptimized" property instead.
+Read more: https://nextjs.org/docs/messages/next-image-missing-loader-width @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  201164ms] [LOG] [Fast Refresh] done in 424ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  201830ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  201942ms] [LOG] [Fast Refresh] done in 212ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  202400ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  202881ms] [LOG] [Fast Refresh] done in 581ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  203196ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  203528ms] [LOG] [Fast Refresh] done in 640ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  206398ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  206834ms] [WARNING] [Fast Refresh] performing full reload
+
+Fast Refresh will perform a full reload when you edit a file that's imported by modules outside of the React rendering tree.
+You might have a file which exports a React component but also exports a value that is imported by a non-React component file.
+Consider migrating the non-React component export to a separate file and importing it into both files.
+
+It is also possible the parent component of the component you edited is a class component, which disables Fast Refresh.
+Fast Refresh requires at least one parent function component in your React tree. @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  206918ms] [LOG] [Fast Refresh] done in 619ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  206919ms] [LOG] [Fast Refresh] done in 619ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  207120ms] [LOG] [Fast Refresh] done in 619ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  207192ms] [LOG] [Fast Refresh] done in 619ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  207558ms] [LOG] [Fast Refresh] done in 619ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  208306ms] [LOG] [Fast Refresh] done in 619ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  208444ms] [LOG] [Fast Refresh] done in 619ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  209032ms] [LOG] [Client Instrumentation Hook] Slow execution detected: 23ms (Note: Code download overhead is not included in this measurement) @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:682
+[  209036ms] [LOG] %c Console Ninja extension is connected to Next.js browser, background: rgb(30,30,30); color: rgb(255,213,92) see https://tinyurl.com/2vt8jxzw for more info. @ :0
+[  209047ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  209078ms] [LOG] [HMR] connected @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  209586ms] [ERROR] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). @ :0
+[  210954ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  210984ms] [LOG] [Fast Refresh] done in 133ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  211189ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  211213ms] [WARNING] Image with src "/v1/images/fetch-image-by-id/cmuugbpak0008s0lbit9qlxsc" has a "loader" property that does not implement width. Please implement it or use the "unoptimized" property instead.
+Read more: https://nextjs.org/docs/messages/next-image-missing-loader-width @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  211727ms] [LOG] [Fast Refresh] done in 638ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  213592ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  213598ms] [LOG] [Fast Refresh] done in 106ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  285076ms] [ERROR] Failed to load resource: the server responded with a status of 400 (Bad Request) @ http://localhost:4000/fa/v1/access-grants:0
+[  357552ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  357661ms] [LOG] [Fast Refresh] done in 86ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  357850ms] [LOG] [Fast Refresh] done in 86ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  390371ms] [LOG] [Fast Refresh] done in 86ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  450410ms] [LOG] [Fast Refresh] done in 86ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  451298ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  451543ms] [LOG] [Fast Refresh] done in 337ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  451544ms] [LOG] [Fast Refresh] done in 337ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  451607ms] [LOG] [Fast Refresh] done in 337ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[  451681ms] [LOG] [Fast Refresh] done in 337ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787

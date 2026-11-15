@@ -1,0 +1,12 @@
+[     214ms] [LOG] [Client Instrumentation Hook] Slow execution detected: 20ms (Note: Code download overhead is not included in this measurement) @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:682
+[     218ms] [LOG] %c Console Ninja extension is connected to Next.js browser, background: rgb(30,30,30); color: rgb(255,213,92) see https://tinyurl.com/2vt8jxzw for more info. @ :0
+[     250ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[     318ms] [LOG] [HMR] connected @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[     384ms] [ERROR] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). @ :0
+[     415ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://localhost:4000/fa/v1/auth/me:0
+[     453ms] [LOG] {"event":"Auth","action":"AccessTokenExpired","level":"info","ts":"2026-10-11T20:52:05.137Z","app":"panel","env":"development","release":"dev"} @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[     506ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://localhost:4000/fa/v1/auth/refresh:0
+[     507ms] [WARNING] {"event":"Auth","action":"TokenRefreshRejected","level":"warn","ts":"2026-10-11T20:52:05.197Z","app":"panel","env":"development","release":"dev","status_code":401} @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[     508ms] [ERROR] {"event":"Api","action":"RequestFailed","level":"error","ts":"2026-10-11T20:52:05.198Z","app":"panel","env":"development","release":"dev","error_name":"ApiResponseError","error_message":"Token expired","error_stack":"ApiResponseError: Token expired\n    at ApiClient.request (http://localhost:4000/_next/static/chunks/_1ez576w._.js:3839:27)"} @ :0
+[     687ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787
+[     785ms] [LOG] [Fast Refresh] done in 198ms @ http://localhost:4000/_next/static/chunks/1k6b_next_dist_0acdue0._.js:787

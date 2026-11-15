@@ -1,0 +1,29 @@
+# Local Loki + Grafana for checking logs end to end:
+#   docker compose -f deploy/loki/docker-compose.yml up
+#   LOKI_URL=http://localhost:3100 npm run start:dev   (in Backend)
+#   Grafana: http://localhost:3001 (admin / admin) → Explore → {app="backend"}
+services:
+  loki:
+    image: grafana/loki:3.4.2
+    command: -config.file=/etc/loki/loki-config.yaml
+    ports:
+      - '3100:3100'
+    volumes:
+      - ./loki-config.yaml:/etc/loki/loki-config.yaml:ro
+      - loki-data:/loki
+
+  grafana:
+    image: grafana/grafana:11.6.0
+    ports:
+      - '3001:3000'
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: admin
+      GF_USERS_DEFAULT_THEME: dark
+    volumes:
+      - ../grafana/provisioning:/etc/grafana/provisioning:ro
+      - ../grafana/dashboards:/var/lib/grafana/dashboards:ro
+    depends_on:
+      - loki
+
+volumes:
+  loki-data:

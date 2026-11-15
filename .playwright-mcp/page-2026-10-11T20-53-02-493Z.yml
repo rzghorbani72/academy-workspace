@@ -1,0 +1,12 @@
+- generic [active] [ref=f2e1]:
+  - generic [ref=f2e6] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=f2e7]
+    - generic [ref=f2e11]:
+      - button "Open issues overlay" [ref=f2e12]:
+        - generic [ref=f2e13]:
+          - generic [aria-hidden] [ref=f2e14]: "0"
+          - generic [ref=f2e15]: "1"
+        - generic [ref=f2e16]: Issue
+      - button "Collapse issues badge" [ref=f2e17]
+  - alert [ref=f2e20]
+  - region "Notifications Alt+T"

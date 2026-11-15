@@ -1,0 +1,5 @@
+[     714ms] [LOG] [Client Instrumentation Hook] Slow execution detected: 18ms (Note: Code download overhead is not included in this measurement) @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:683
+[     727ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[     779ms] [LOG] [HMR] connected @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[    1025ms] [LOG] [Fast Refresh] rebuilding @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[    1266ms] [LOG] [Fast Refresh] done in 348ms @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788

@@ -1,0 +1,231 @@
+[     909ms] [LOG] [Client Instrumentation Hook] Slow execution detected: 30ms (Note: Code download overhead is not included in this measurement) @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:683
+[     920ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[    1001ms] [LOG] [HMR] connected @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[    1302ms] [ERROR] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>
+      <RedirectBoundary>
+        <RedirectErrorBoundary router={{...}}>
+          <InnerLayoutRouter url="/contact" tree={[...]} params={{}} cacheNode={{rsc:{...}, ...}} segmentPath={[...]} ...>
+            <SegmentViewNode type="page" pagePath="(platform)...">
+              <SegmentTrieNode>
+              <ContactPage>
+                <AcademyContactView>
+                  <AcademyStaticPageView>
+                    <main className="mx-auto w-...">
+                      <h1>
+                      ...
+                        <ContactComposer slug="demo-showcase" options={[...]} initialRecipientId={null}>
+                          <div className="grid gap-1...">
+                            ...
+                              <div className="mt-5 grid ...">
+                                <OptionRow selected={true} name="recipient" value="" checked={true} ...>
+                                  <label className="group rela...">
+                                    <input
+                                      type="radio"
+                                      className="sr-only"
+                                      name="recipient"
+                                      value=""
+                                      checked={true}
+                                      onChange={function onChange}
+-                                     style={{caret-color:"transparent"}}
+                                    >
+                                    ...
+                                <OptionRow selected={false} name="recipient" value="cmt4hzfmn0..." checked={false} ...>
+                                  <label className="group rela...">
+                                    <input
+                                      type="radio"
+                                      className="sr-only"
+                                      name="recipient"
+                                      value="cmt4hzfmn000348lbugvuezm5"
+                                      checked={false}
+                                      onChange={function onChange}
+-                                     style={{caret-color:"transparent"}}
+                                    >
+                                    ...
+                                <OptionRow selected={false} name="recipient" value="cmt4hzfsc0..." checked={false} ...>
+                                  <label className="group rela...">
+                                    <input
+                                      type="radio"
+                                      className="sr-only"
+                                      name="recipient"
+                                      value="cmt4hzfsc000b48lbunr3jmlq"
+                                      checked={false}
+                                      onChange={function onChange}
+-                                     style={{caret-color:"transparent"}}
+                                    >
+                                    ...
+                                <OptionRow selected={false} name="recipient" value="cmt4hzfx00..." checked={false} ...>
+                                  <label className="group rela...">
+                                    <input
+                                      type="radio"
+                                      className="sr-only"
+                                      name="recipient"
+                                      value="cmt4hzfx0000j48lb4uvapuau"
+                                      checked={false}
+                                      onChange={function onChange}
+-                                     style={{caret-color:"transparent"}}
+                                    >
+                                    ...
+                                <OptionRow selected={false} name="recipient" value="cmt4hzg140..." checked={false} ...>
+                                  <label className="group rela...">
+                                    <input
+                                      type="radio"
+                                      className="sr-only"
+                                      name="recipient"
+                                      value="cmt4hzg14000r48lbe230inrc"
+                                      checked={false}
+                                      onChange={function onChange}
+-                                     style={{caret-color:"transparent"}}
+                                    >
+                                    ...
+                            <div className="rounded-(-...">
+                              <ContactMessageForm form={{...}} recipientName="آکادمی زبا...">
+                                <form onSubmit={function submit} className="grid gap-5">
+                                  <div>
+                                  <div className="grid gap-5...">
+                                    <Field id="contact-name" label="نام شما">
+                                      <div className="grid gap-1.5">
+                                        <_c>
+                                        <_c id="contact-name" required={true} maxLength={120} autoComplete="name" ...>
+                                          <input
+                                            ref={null}
+                                            type="text"
+                                            minLength={2}
+                                            value=""
+                                            className="bg-surface placeholder:text-muted flex h-11 w-full rounded-xl b..."
+                                            style={{
++                                             backgroundColor: "var(--theme-surface)"
++                                             color: "var(--theme-foreground)"
+-                                             color: "var(--theme-foreground)"
+-                                             background-color: "var(--theme-surface)"
+-                                             caret-color: "transparent"
+                                            }}
+                                            id="contact-name"
+                                            required={true}
+                                            maxLength={120}
+                                            autoComplete="name"
+                                            onChange={function onChange}
+                                          >
+                                    <Field id="contact-phone" label="شماره موبایل" hint="برای پاسخ ...">
+                                      <div className="grid gap-1.5">
+                                        <_c>
+                                        <_c id="contact-phone" type="tel" inputMode="tel" dir="ltr" required={true} ...>
+                                          <input
+                                            ref={null}
+                                            type="tel"
+                                            minLength={5}
+                                            value=""
+                                            className="bg-surface placeholder:text-muted flex h-11 w-full rounded-xl b..."
+                                            style={{
++                                             backgroundColor: "var(--theme-surface)"
++                                             color: "var(--theme-foreground)"
+-                                             color: "var(--theme-foreground)"
+-                                             background-color: "var(--theme-surface)"
+-                                             caret-color: "transparent"
+                                            }}
+                                            id="contact-phone"
+                                            inputMode="tel"
+                                            dir="ltr"
+                                            required={true}
+                                            maxLength={30}
+                                            autoComplete="tel"
+                                            onChange={function onChange}
+                                          >
+                                        ...
+                                  <Field id="contact-email" label="ایمیل (اخت...">
+                                    <div className="grid gap-1.5">
+                                      <_c>
+                                      <_c id="contact-email" type="email" dir="ltr" maxLength={160} autoComplete="email" ...>
+                                        <input
+                                          ref={null}
+                                          type="email"
+                                          minLength={undefined}
+                                          value=""
+                                          className="bg-surface placeholder:text-muted flex h-11 w-full rounded-xl bor..."
+                                          style={{
++                                           backgroundColor: "var(--theme-surface)"
++                                           color: "var(--theme-foreground)"
+-                                           color: "var(--theme-foreground)"
+-                                           background-color: "var(--theme-surface)"
+-                                           caret-color: "transparent"
+                                          }}
+                                          id="contact-email"
+                                          dir="ltr"
+                                          maxLength={160}
+                                          autoComplete="email"
+                                          onChange={function onChange}
+                                        >
+                                  <Field id="contact-su..." label="موضوع">
+                                    <div className="grid gap-1.5">
+                                      <_c>
+                                      <_c id="contact-su..." required={true} maxLength={255} value="" ...>
+                                        <input
+                                          ref={null}
+                                          type="text"
+                                          minLength={2}
+                                          value=""
+                                          className="bg-surface placeholder:text-muted flex h-11 w-full rounded-xl bor..."
+                                          style={{
++                                           backgroundColor: "var(--theme-surface)"
++                                           color: "var(--theme-foreground)"
+-                                           color: "var(--theme-foreground)"
+-                                           background-color: "var(--theme-surface)"
+-                                           caret-color: "transparent"
+                                          }}
+                                          id="contact-subject"
+                                          required={true}
+                                          maxLength={255}
+                                          onChange={function onChange}
+                                        >
+                                  <Field id="contact-body" label="متن پیام">
+                                    <div className="grid gap-1.5">
+                                      <_c>
+                                      <_c id="contact-body" required={true} minLength={2} maxLength={5000} rows={6} ...>
+                                        <textarea
+                                          ref={null}
+                                          minLength={2}
+                                          className="placeholder:text-muted flex min-h-28 w-full rounded-xl border bor..."
+                                          style={{
++                                           backgroundColor: "var(--theme-background)"
++                                           color: "var(--theme-foreground)"
+-                                           color: "var(--theme-foreground)"
++                                           caretColor: "var(--theme-foreground)"
+-                                           background-color: "var(--theme-background)"
+-                                           caret-color: "transparent"
+                                          }}
+                                          id="contact-body"
+                                          required={true}
+                                          maxLength={5000}
+                                          rows={6}
+                                          placeholder="سؤال یا درخواستتان را بنویسید…"
+                                          value=""
+                                          onChange={function onChange}
+                                        >
+                                  <input
+                                    type="text"
+                                    name="website"
+                                    tabIndex={-1}
+                                    autoComplete="off"
+                                    aria-hidden={true}
+                                    className="hidden"
+                                    value=""
+                                    onChange={function onChange}
+-                                   style={{caret-color:"transparent"}}
+                                  >
+                                  ...
+            ...
+          ...
+ @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:1064
+[    6650ms] [WARNING] The resource http://demo-showcase.localhost:5000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://demo-showcase.localhost:5000/contact:0

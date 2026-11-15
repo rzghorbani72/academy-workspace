@@ -1,0 +1,76 @@
+[    1294ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[    1352ms] [LOG] [HMR] connected @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[    6735ms] [WARNING] The resource http://demo-showcase.localhost:5000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://demo-showcase.localhost:5000/about:0
+[    9899ms] [WARNING] The resource http://demo-showcase.localhost:5000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://demo-showcase.localhost:5000/about:0
+[   29905ms] [LOG] [Fast Refresh] rebuilding @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[   30362ms] [LOG] [Fast Refresh] done in 506ms @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[   30412ms] [LOG] [Fast Refresh] done in 506ms @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[   36216ms] [WARNING] The resource http://demo-showcase.localhost:5000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://demo-showcase.localhost:5000/about:0
+[   52079ms] [LOG] [Fast Refresh] done in 506ms @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[   81477ms] [WARNING] The resource http://demo-showcase.localhost:5000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://demo-showcase.localhost:5000/about:0
+[  102742ms] [LOG] [Fast Refresh] done in 506ms @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  130581ms] [LOG] [Fast Refresh] rebuilding @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  130913ms] [LOG] [Fast Refresh] done in 380ms @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  131181ms] [LOG] [Fast Refresh] done in 380ms @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  134356ms] [LOG] [Fast Refresh] rebuilding @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  134362ms] [WARNING] The resource http://demo-showcase.localhost:5000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://demo-showcase.localhost:5000/about:0
+[  134843ms] [LOG] [Fast Refresh] done in 542ms @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  134920ms] [LOG] [Fast Refresh] done in 542ms @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  138154ms] [WARNING] The resource http://demo-showcase.localhost:5000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://demo-showcase.localhost:5000/about:0
+[  146989ms] [LOG] [Fast Refresh] rebuilding @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  147060ms] [LOG] [Fast Refresh] done in 171ms @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  147551ms] [WARNING] The resource http://demo-showcase.localhost:5000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://demo-showcase.localhost:5000/about:0
+[  155892ms] [LOG] [Fast Refresh] rebuilding @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  156329ms] [LOG] [Fast Refresh] done in 450ms @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  156367ms] [LOG] [Fast Refresh] done in 450ms @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  159601ms] [WARNING] The resource http://demo-showcase.localhost:5000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://demo-showcase.localhost:5000/about:0
+[  166068ms] [WARNING] The resource http://demo-showcase.localhost:5000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://demo-showcase.localhost:5000/about:0
+[  173359ms] [LOG] [Fast Refresh] rebuilding @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  173715ms] [ERROR] ./components/academy/contact/academy-contact-view.tsx:6:1
+Error: Export memberName doesn't exist in target module
+  4 | ... from '@/compone...
+  5 | ...w } from '@/comp...
+> 6 | .../components/acad...
+    |    ^^^^^^^^^^^^^^^^^^^
+  7 | .../server-translat...
+  8 | ...pe LanguageCode ...
+  9 | ...ent, AcademyStat...
+
+The export memberName was not found in module [project]/components/academy/team/academy-team-roster.tsx [app-rsc] (ecmascript).
+Did you mean to import AcademyTeamRoster?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./components/academy/contact/academy-contact-view.tsx
+    ./app/(platform)/contact/page.tsx @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:1064
+[  173849ms] [ERROR] ./components/academy/contact/academy-contact-view.tsx:6:1
+Error: Export memberName doesn't exist in target module
+  4 | ... from '@/compone...
+  5 | ...w } from '@/comp...
+> 6 | .../components/acad...
+    |    ^^^^^^^^^^^^^^^^^^^
+  7 | .../server-translat...
+  8 | ...pe LanguageCode ...
+  9 | ...ent, AcademyStat...
+
+The export memberName was not found in module [project]/components/academy/team/academy-team-roster.tsx [app-rsc] (ecmascript).
+Did you mean to import AcademyTeamRoster?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./components/academy/contact/academy-contact-view.tsx
+    ./app/(platform)/contact/page.tsx @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:1064
+[  176827ms] [WARNING] The resource http://demo-showcase.localhost:5000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://demo-showcase.localhost:5000/about:0
+[  184501ms] [WARNING] The resource http://demo-showcase.localhost:5000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://demo-showcase.localhost:5000/about:0
+[  189723ms] [LOG] [Fast Refresh] rebuilding @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  190230ms] [LOG] [Fast Refresh] done in 570ms @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  190258ms] [LOG] [Fast Refresh] done in 570ms @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  193510ms] [WARNING] The resource http://demo-showcase.localhost:5000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://demo-showcase.localhost:5000/about:0
+[  201909ms] [WARNING] The resource http://demo-showcase.localhost:5000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://demo-showcase.localhost:5000/about:0
+[  204944ms] [LOG] [Fast Refresh] rebuilding @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  205086ms] [LOG] [Fast Refresh] done in 185ms @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  205179ms] [LOG] [Fast Refresh] done in 185ms @ http://demo-showcase.localhost:5000/_next/static/chunks/1q4c_next_dist_1wkywo2._.js:788
+[  208458ms] [WARNING] The resource http://demo-showcase.localhost:5000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://demo-showcase.localhost:5000/about:0
+[  218086ms] [WARNING] The resource http://demo-showcase.localhost:5000/fonts/vazirmatn.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://demo-showcase.localhost:5000/about:0

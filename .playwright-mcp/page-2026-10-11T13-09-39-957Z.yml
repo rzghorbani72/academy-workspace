@@ -1,0 +1,119 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - banner [ref=e5]:
+      - generic [ref=e7]:
+        - link "آکادمی زبان نمونه آموزشگاه زبان" [ref=e8] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e9]:
+            - generic [ref=e10]: آکادمی زبان نمونه
+            - generic [ref=e11]: آموزشگاه زبان
+        - navigation "ناوبری اصلی" [ref=e12]:
+          - link "خانه" [ref=e13] [cursor=pointer]:
+            - /url: /
+          - link "دوره‌ها" [ref=e14] [cursor=pointer]:
+            - /url: /courses
+          - link "تماس با ما" [ref=e15] [cursor=pointer]:
+            - /url: /account/support?new=1
+        - generic [ref=e16]:
+          - link "رزرو تعیین سطح رایگان" [ref=e18] [cursor=pointer]:
+            - /url: /courses
+          - link "ورود" [ref=e21] [cursor=pointer]:
+            - /url: /auth/login
+    - main [ref=e22]:
+      - main [ref=e24]:
+        - heading "تماس با ما" [level=1] [ref=e25]
+        - generic [ref=e27]:
+          - group "به چه کسی می‌نویسید؟" [ref=e29]:
+            - paragraph [ref=e31]: پیام شما فقط به همین شخص می‌رسد.
+            - generic [ref=e32]:
+              - generic [ref=e33] [cursor=pointer]:
+                - radio "آکادمی زبان نمونه مدیر آکادمی پاسخ می‌دهد" [ref=e34]
+                - generic [ref=e40]:
+                  - generic [ref=e41]: آکادمی زبان نمونه
+                  - generic [ref=e42]: مدیر آکادمی پاسخ می‌دهد
+              - generic [ref=e44] [cursor=pointer]:
+                - radio "مدیر نمونه مدیر آکادمی" [ref=e45]
+                - generic [aria-hidden] [ref=e46]: م.ن
+                - generic [ref=e47]:
+                  - generic [ref=e48]: مدیر نمونه
+                  - generic [ref=e49]: مدیر آکادمی
+              - generic [ref=e51] [cursor=pointer]:
+                - radio "سارا محمدی مدرس" [checked] [ref=e52]
+                - generic [aria-hidden] [ref=e53]: س.م
+                - generic [ref=e54]:
+                  - generic [ref=e55]: سارا محمدی
+                  - generic [ref=e56]: مدرس
+              - generic [ref=e60] [cursor=pointer]:
+                - radio "امیر کاظمی مدرس" [ref=e61]
+                - generic [aria-hidden] [ref=e62]: ا.ک
+                - generic [ref=e63]:
+                  - generic [ref=e64]: امیر کاظمی
+                  - generic [ref=e65]: مدرس
+              - generic [ref=e67] [cursor=pointer]:
+                - radio "نگار رستمی مدرس" [ref=e68]
+                - generic [aria-hidden] [ref=e69]: ن.ر
+                - generic [ref=e70]:
+                  - generic [ref=e71]: نگار رستمی
+                  - generic [ref=e72]: مدرس
+          - generic [ref=e75]:
+            - generic [ref=e76]:
+              - generic [ref=e77]: "گیرنده:"
+              - generic [ref=e78]: سارا محمدی
+            - generic [ref=e79]:
+              - generic [ref=e80]:
+                - generic [ref=e81]: نام شما
+                - textbox "نام شما" [ref=e82]
+              - generic [ref=e83]:
+                - generic [ref=e84]: شماره موبایل
+                - textbox "شماره موبایل" [ref=e85]
+                - paragraph [ref=e86]: برای پاسخ با شما تماس می‌گیرند
+            - generic [ref=e87]:
+              - generic [ref=e88]: ایمیل (اختیاری)
+              - textbox "ایمیل (اختیاری)" [ref=e89]
+            - generic [ref=e90]:
+              - generic [ref=e91]: موضوع
+              - textbox "موضوع" [ref=e92]
+            - generic [ref=e93]:
+              - generic [ref=e94]: متن پیام
+              - textbox "متن پیام" [ref=e95]:
+                - /placeholder: سؤال یا درخواستتان را بنویسید…
+            - button "ارسال پیام" [ref=e96] [cursor=pointer]
+        - complementary [ref=e103]:
+          - paragraph [ref=e111]:
+            - text: دانشجوی آکادمی هستید؟
+            - link "از بخش پشتیبانی حسابتان تیکت ثبت کنید" [ref=e112] [cursor=pointer]:
+              - /url: /account/support?new=1
+    - contentinfo [ref=e114]:
+      - generic [ref=e115]:
+        - generic [ref=e116]:
+          - generic [ref=e117]:
+            - paragraph [ref=e118]: آکادمی
+            - paragraph [ref=e119]: آموزشگاه زبان با کلاس‌های شش‌نفره، متن هر جلسه و بازخورد نوشتاری هر هفته.
+          - navigation "آموزش" [ref=e120]:
+            - heading "آموزش" [level=2] [ref=e121]
+            - list [ref=e122]:
+              - listitem [ref=e123]:
+                - link "همهٔ دوره‌ها" [ref=e124] [cursor=pointer]:
+                  - /url: /courses
+              - listitem [ref=e125]:
+                - link "وبلاگ" [ref=e126] [cursor=pointer]:
+                  - /url: /blog
+          - navigation "حساب کاربری" [ref=e127]:
+            - heading "حساب کاربری" [level=2] [ref=e128]
+            - list [ref=e129]:
+              - listitem [ref=e130]:
+                - link "ورود" [ref=e131] [cursor=pointer]:
+                  - /url: /auth/login
+              - listitem [ref=e132]:
+                - link "ثبت‌نام" [ref=e133] [cursor=pointer]:
+                  - /url: /auth/register
+              - listitem [ref=e134]:
+                - link "حساب من" [ref=e135] [cursor=pointer]:
+                  - /url: /account
+        - generic [ref=e136]:
+          - generic [ref=e137]: © ۱۴۰۵ آکادمی. تمام حقوق محفوظ است.
+          - generic [ref=e138]:
+            - text: © ۱۴۰۵ · قدرت‌گرفته از
+            - link "منتوما" [ref=e139] [cursor=pointer]:
+              - /url: https://mentoma.ir
+  - region "Notifications Alt+T"
