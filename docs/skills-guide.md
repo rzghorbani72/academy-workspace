@@ -1,6 +1,6 @@
 # Mentoma Skills Guide
 
-Agent skills live in `.claude/skills/`. In Cursor there is usually no shell binary — you **invoke them in chat**. A few support slash forms.
+Codex skills live in `.agents/skills/`; the original Claude copies remain in `.claude/skills/` for compatibility. In Cursor there is usually no shell binary — you **invoke them in chat**. A few support slash forms.
 
 ## How to run any skill
 
@@ -108,13 +108,13 @@ Skills marked **you must invoke** will not auto-load — say the name explicitly
 
 ## Per-app skill copies
 
-Some skills are also mirrored under app folders for local Claude context:
+Skills are mirrored under each app repo so Codex can load them when that repo is opened directly:
 
-- `Backend/.claude/skills/` — Nest, Prisma, logging, security, feature-toggle, founder-coach, commit-summary
-- `AdminPanel/.claude/skills/` — React, UI/UX, SEO, pixel-perfect, logging, react-feature, founder-coach
-- `edusphere/.claude/skills/` — same frontend set as AdminPanel
+- `Backend/.agents/skills/` — Nest, Prisma, logging, security, feature-toggle, founder-coach, commit-summary
+- `AdminPanel/.agents/skills/` — React, UI/UX, SEO, pixel-perfect, logging, react-feature, founder-coach
+- `edusphere/.agents/skills/` — same frontend set as AdminPanel
 
-Prefer the **root** `.claude/skills/` entry when working from the monorepo root.
+When working from the monorepo root, use `.agents/skills/`; when an app repo is opened directly, use its local `.agents/skills/` copy.
 
 ---
 
@@ -122,6 +122,7 @@ Prefer the **root** `.claude/skills/` entry when working from the monorepo root.
 
 | Path | Purpose |
 |---|---|
-| `.claude/skills/<name>/SKILL.md` | Skill instructions the agent loads |
+| `.agents/skills/<name>/SKILL.md` | Codex skill instructions |
+| `.claude/skills/<name>/SKILL.md` | Claude-compatible copy |
 | `docs/skills-guide.md` | This catalog (when / how to invoke) |
-| `CLAUDE.md` | Project coding + business rules (always on) |
+| `AGENTS.md` | Project coding + business rules (always on) |

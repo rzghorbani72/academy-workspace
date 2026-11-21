@@ -1,0 +1,15 @@
+[mcp_servers.playwright]
+command = "npx"
+args = ["-y", "@playwright/mcp@latest"]
+
+[mcp_servers.context7]
+command = "npx"
+args = ["-y", "@upstash/context7-mcp"]
+
+[mcp_servers.figma-dev-mode-mcp-server]
+url = "http://127.0.0.1:3845/mcp"
+
+[mcp_servers.postgres]
+command = "sh"
+args = ["-lc", "exec npx -y @modelcontextprotocol/server-postgres \"$DATABASE_URL\""]
+env_vars = ["DATABASE_URL"]
