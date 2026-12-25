@@ -1,0 +1,30 @@
+{
+  "Backend": {
+    "all_refs": 1276,
+    "head_reachable": 1246,
+    "head": "9e8c449d62e511b675df2a5c982c99136bdc48cd",
+    "earliest_date": "2024-08-24",
+    "latest_date": "2026-12-25"
+  },
+  "AdminPanel": {
+    "all_refs": 1457,
+    "head_reachable": 1419,
+    "head": "33cf36a6f1ec22993b2660f48e82b1c7be398e4b",
+    "earliest_date": "2023-11-02",
+    "latest_date": "2026-12-25"
+  },
+  "edusphere": {
+    "all_refs": 857,
+    "head_reachable": 828,
+    "head": "57f2a68d26f0290cb880c1da0049ed39e2536269",
+    "earliest_date": "2025-11-13",
+    "latest_date": "2026-12-25"
+  },
+  "workspace": {
+    "all_refs": 4,
+    "head_reachable": 4,
+    "head": "7829d25a47c9c1b84516bfed7629b038b2f72bde",
+    "earliest_date": "2026-11-15",
+    "latest_date": "2026-11-21"
+  }
+}
